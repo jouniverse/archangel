@@ -1,0 +1,87 @@
+/* ============================================================
+   ARCHANGEL — Design Tokens
+   ============================================================ */
+:root {
+  /* --- Surface / Background --- */
+  --color-bg:                #121318;
+  --color-bg-dim:            #0d0e13;
+  --color-surface-low:       #1a1b21;
+  --color-surface:           #1e1f25;
+  --color-surface-high:      #292a2f;
+  --color-surface-highest:   #34343a;
+
+  /* --- Primary (Cyan) --- */
+  --color-primary:           #00dbe9;
+  --color-primary-bright:    #dbfcff;
+  --color-primary-dim:       #004f54;
+
+  /* --- Secondary (Neon Green) --- */
+  --color-secondary:         #2ff801;
+  --color-secondary-bright:  #d7ffc5;
+  --color-secondary-dim:     #095300;
+
+  /* --- Tertiary (Warning Red) --- */
+  --color-danger:            #c0002b;
+  --color-danger-bright:     #ffcecc;
+
+  /* --- Text / On-surface --- */
+  --color-text:              #e3e1e9;
+  --color-text-muted:        #b9cacb;
+  --color-text-dim:          #849495;
+
+  /* --- Borders / Outlines --- */
+  --color-border:            #3b494b;
+  --color-border-active:     #00dbe9;
+
+  /* --- Glitch / Alert --- */
+  --color-error:             #ffb4ab;
+  --color-alert:             #ff6b35;
+
+  /* --- Typography --- */
+  --font-header:    'Space Grotesk', system-ui, sans-serif;
+  --font-body:      'Inter', system-ui, sans-serif;
+
+  /* --- Scale --- */
+  --text-xs:   10px;
+  --text-sm:   12px;
+  --text-base: 14px;
+  --text-md:   16px;
+  --text-lg:   20px;
+  --text-xl:   24px;
+  --text-2xl:  32px;
+  --text-3xl:  48px;
+
+  /* --- Spacing (4px grid) --- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* --- Layout --- */
+  --nav-height:   48px;
+  --hud-margin:   var(--space-8);
+  --module-gap:   var(--space-6);
+  --border-width: 1px;
+
+  /* --- Transitions --- */
+  --transition-fast:   80ms linear;
+  --transition-base:   160ms linear;
+  --transition-slow:   320ms linear;
+
+  /* --- Z-index layers --- */
+  --z-base:     0;
+  --z-module:   10;
+  --z-overlay:  20;
+  --z-nav:      30;
+  --z-modal:    40;
+  --z-cursor:   9999;
+
+  /* --- MapLibre container --- */
+  --map-filter: brightness(0.9) contrast(1.1) saturate(0.6) hue-rotate(180deg);
+}

@@ -1,0 +1,34 @@
+# OS generated files
+.DS_Store
+src/.DS_Store
+
+# IDE and editor files
+.vscode/
+.cursor/
+
+#  Dev files
+freezer/
+notes/
+scripts/
+
+# Python files
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Images
+imgs/extra-imgs/
+
+# Env files
+.env
+src/.env
+
+# Node modules and build files
+node_modules/
+src/node_modules/
+src/.next/
+src/tsconfig.tsbuildinfo
+

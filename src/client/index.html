@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARCHANGEL // OSINT INTELLIGENCE PLATFORM</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- MapLibre GL -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css"
+  />
+
+  <!-- App entry -->
+  <script type="module" src="/main.js"></script>
+</head>
+<body class="noise-bg">
+
+  <!-- Custom cursor -->
+  <div id="cursor" aria-hidden="true">
+    <div class="cursor__outer"></div>
+    <div class="cursor__inner"></div>
+    <div class="cursor__crosshair-h"></div>
+    <div class="cursor__crosshair-v"></div>
+  </div>
+
+  <!-- HUD Navigation -->
+  <nav class="hud-nav" id="hud-nav">
+    <div class="hud-nav__brand">
+      <div class="hud-nav__brand-mark">▲</div>
+      <span>Archangel</span>
+    </div>
+
+    <div class="hud-nav__links" role="navigation" aria-label="Main navigation">
+      <a href="#/" class="hud-nav__link glitch-hover" data-view="ghost">
+        <span class="hud-nav__link-num">01</span>
+        GHOST
+      </a>
+      <a href="#/search" class="hud-nav__link glitch-hover" data-view="sentinel">
+        <span class="hud-nav__link-num">02</span>
+        SENTINEL
+      </a>
+      <a href="#/analytics" class="hud-nav__link glitch-hover" data-view="oracle">
+        <span class="hud-nav__link-num">03</span>
+        ORACLE
+      </a>
+    </div>
+
+    <div class="hud-nav__sys">
+      <span class="hud-nav__status-dot" title="System online"></span>
+      <span id="sys-status" class="uppercase-label">SYS ONLINE</span>
+      <span id="sys-clock" class="hud-nav__clock"></span>
+    </div>
+  </nav>
+
+  <!-- View loading bar -->
+  <div id="view-loader" class="view-loader" aria-hidden="true" style="display:none">
+    <div class="view-loader__bar"></div>
+  </div>
+
+  <!-- Main app container — views are injected here -->
+  <main id="app" class="page">
+    <div id="view-root"></div>
+  </main>
+
+</body>
+</html>
