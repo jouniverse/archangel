@@ -100,8 +100,16 @@ export function normaliseWanted(item) {
     sex:          item.sex || '',
     status:       item.status || 'wanted',
     classification: item.person_classification || '',
-    charges:      item.description || item.details || '',
+    // Separate text fields — each displayed in its own block in Wraith
+    charges:      item.description || '',
     caution:      item.caution || '',
+    details:      item.details || '',
+    remarks:      item.remarks || '',
+    description:  item.description || '',
+    warningMessage: item.warning_message || '',
+    scarsAndMarks:  item.scars_and_marks || '',
+    aliases:      item.aliases || [],
+    subjects:     item.subjects || [],
     reward:       item.reward_text || '',
     rewardMax:    item.reward_max || 0,
     images:       (item.images || []).map(img => img.large || img.original || img.thumb).filter(Boolean),
@@ -117,5 +125,7 @@ export function normaliseWanted(item) {
     path:         item.path || '',
     modified:     item.modified || '',
     publication:  item.publication || '',
+    files:        item.files || [],
+    warrants:     [],
   };
 }

@@ -1,0 +1,341 @@
+iso2,iso3,numeric,cpi-name,hdx-location-code,hdx-location-name,world-bank-iso2,world-bank-name,world-bank-fragility,iban-iso-name,passport-iso,worldfactbook-name,worldfactbook-slug,unodc-name,google-lat-lon-name,worldfactbook-capital,world-bank-capital,flag,flag-link,latitude,longitude,world-bank-region,unodc-region,unodc-subregion,unodc-intermediate-region
+AW,ABW,533,,ABW,Aruba,AW,Aruba,,Aruba,,Aruba,aruba,Aruba,Aruba,Oranjestad,Oranjestad,🇦🇼,https://flagsapi.com/AW/flat/64.png,12.52111,-69.968338,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+AF,AFG,004,,AFG,Afghanistan,AF,Afghanistan,CONFLICT,Afghanistan,AF_AFG.png,Afghanistan,afghanistan,Afghanistan,Afghanistan,Kabul,Kabul,🇦🇫,https://flagsapi.com/AF/flat/64.png,33.93911,67.709953,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Southern Asia,
+AO,AGO,024,Angola,AGO,Angola,AO,Angola,,Angola,AO_AGO.jpeg,Angola,angola,Angola,Angola,Luanda,Luanda,🇦🇴,https://flagsapi.com/AO/flat/64.png,-11.202692,17.873887,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Middle Africa
+AI,AIA,660,,AIA,Anguilla,,,,Anguilla,,Anguilla,anguilla,Anguilla,Anguilla,The Valley,,🇦🇮,https://flagsapi.com/AI/flat/64.png,18.220554,-63.068615,,Americas,Latin America and the Caribbean,Caribbean
+AX,ALA,248,,ALA,Åland Islands,,,,Åland Islands,,,,,,Mariehamn,,,https://flagsapi.com/AX/flat/64.png,60.2237176,19.858735,,,,
+AL,ALB,008,Albania,ALB,Albania,AL,Albania,,Albania,AL_ALB.png,Albania,albania,Albania,Albania,Tirana,Tirane,🇦🇱,https://flagsapi.com/AL/flat/64.png,41.153332,20.168331,Europe & Central Asia,Europe,Southern Europe,
+AD,AND,020,,AND,Andorra,AD,Andorra,,Andorra,AD_AND.png,Andorra,andorra,Andorra,Andorra,Andorra la Vella,Andorra la Vella,🇦🇩,https://flagsapi.com/AD/flat/64.png,42.546245,1.601554,Europe & Central Asia,Europe,Southern Europe,
+AN,ANT,530,,,,,,,,,,,,Netherlands Antilles,,,,https://flagsapi.com/AN/flat/64.png,12.226079,-69.060087,,,,
+AE,ARE,784,United Arab Emirates,ARE,United Arab Emirates,AE,United Arab Emirates,,United Arab Emirates,AE_ARE.png,United Arab Emirates,united-arab-emirates,United Arab Emirates,United Arab Emirates,Abu Dhabi,Abu Dhabi,🇦🇪,https://flagsapi.com/AE/flat/64.png,23.424076,53.847818,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+AR,ARG,032,Argentina,ARG,Argentina,AR,Argentina,,Argentina,AR_ARG.jpeg,Argentina,argentina,Argentina,Argentina,Buenos Aires,Buenos Aires,🇦🇷,https://flagsapi.com/AR/flat/64.png,-38.416097,-63.616672,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+AM,ARM,051,Armenia,ARM,Armenia,AM,Armenia,,Armenia,AM_ARM.png,Armenia,armenia,Armenia,Armenia,Yerevan,Yerevan,🇦🇲,https://flagsapi.com/AM/flat/64.png,40.069099,45.038189,Europe & Central Asia,Asia,Western Asia,
+AS,ASM,016,,ASM,American Samoa,AS,American Samoa,,American Samoa,,American Samoa,american-samoa,American Samoa,American Samoa,Pago Pago,Pago Pago,🇦🇸,https://flagsapi.com/AS/flat/64.png,-14.270972,-170.132217,East Asia & Pacific,Oceania,Polynesia,
+AQ,ATA,010,,ATA,Antarctica,,,,Antarctica,,Antarctica,antarctica,,Antarctica,null,,🇦🇶,https://flagsapi.com/AQ/flat/64.png,-75.250973,-0.071389,,Antarctica,,
+TF,ATF,260,,ATF,French Southern Territories,,,,French Southern Territories (the),,French Southern and Antarctic Lands,french-southern-and-antarctic-lands,,French Southern Territories,Port-aux-Français,,🇹🇫,https://flagsapi.com/TF/flat/64.png,-49.280366,69.348557,,,,
+AG,ATG,028,,ATG,Antigua and Barbuda,AG,Antigua and Barbuda,,Antigua and Barbuda,AG_ATG.png,Antigua and Barbuda,antigua-and-barbuda,Antigua and Barbuda,Antigua and Barbuda,Saint John's,Saint John's,🇦🇬,https://flagsapi.com/AG/flat/64.png,17.060816,-61.796428,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+AU,AUS,036,Australia,AUS,Australia,AU,Australia,,Australia,AU_AUS.jpeg,Australia,australia,Australia,Australia,Canberra,Canberra,🇦🇺,https://flagsapi.com/AU/flat/64.png,-25.274398,133.775136,East Asia & Pacific,Oceania,Australia and New Zealand,
+AT,AUT,040,Austria,AUT,Austria,AT,Austria,,Austria,AT_AUT.png,Austria,austria,Austria,Austria,Vienna,Vienna,🇦🇹,https://flagsapi.com/AT/flat/64.png,47.516231,14.550072,Europe & Central Asia,Europe,Western Europe,
+AZ,AZE,031,Azerbaijan,AZE,Azerbaijan,AZ,Azerbaijan,,Azerbaijan,AZ_AZE.png,Azerbaijan,azerbaijan,Azerbaijan,Azerbaijan,Baku,Baku,🇦🇿,https://flagsapi.com/AZ/flat/64.png,40.143105,47.576927,Europe & Central Asia,Asia,Western Asia,
+,BAT,080,,,,,,,,,,,,,,,,,,,,,,
+BI,BDI,108,Burundi,BDI,Burundi,BI,Burundi,FRAGILITY,Burundi,BI_BDI.png,Burundi,burundi,Burundi,Burundi,Gitega,Bujumbura,🇧🇮,https://flagsapi.com/BI/flat/64.png,-3.373056,29.918886,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+BE,BEL,056,Belgium,BEL,Belgium,BE,Belgium,,Belgium,BE_BEL.jpeg,Belgium,belgium,Belgium,Belgium,Brussels,Brussels,🇧🇪,https://flagsapi.com/BE/flat/64.png,50.503887,4.469936,Europe & Central Asia,Europe,Western Europe,
+BJ,BEN,204,Benin,BEN,Benin,BJ,Benin,,Benin,BJ_BEN.png,Benin,benin,Benin,Benin,Porto-Novo,Porto-Novo,🇧🇯,https://flagsapi.com/BJ/flat/64.png,9.30769,2.315834,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+BQ,BES,535,,BES,"Bonaire, Sint Eustatius and Saba",,,,"Bonaire, Sint Eustatius and Saba",,,,"Bonaire, Sint Eustatius and Saba",,,,,https://flagsapi.com/BQ/flat/64.png,12.1683718,-68.308183,,Americas,Latin America and the Caribbean,Caribbean
+BF,BFA,854,Burkina Faso,BFA,Burkina Faso,BF,Burkina Faso,CONFLICT,Burkina Faso,BF_BFA.png,Burkina Faso,burkina-faso,Burkina Faso,Burkina Faso,Ouagadougou,Ouagadougou,🇧🇫,https://flagsapi.com/BF/flat/64.png,12.238333,-1.561593,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+BD,BGD,050,Bangladesh,BGD,Bangladesh,BD,Bangladesh,,Bangladesh,BD_BGD.png,Bangladesh,bangladesh,Bangladesh,Bangladesh,Dhaka,Dhaka,🇧🇩,https://flagsapi.com/BD/flat/64.png,23.684994,90.356331,South Asia,Asia,Southern Asia,
+BG,BGR,100,Bulgaria,BGR,Bulgaria,BG,Bulgaria,,Bulgaria,BG_BGR.jpeg,Bulgaria,bulgaria,Bulgaria,Bulgaria,Sofia,Sofia,🇧🇬,https://flagsapi.com/BG/flat/64.png,42.733883,25.48583,Europe & Central Asia,Europe,Eastern Europe,
+BH,BHR,048,Bahrain,BHR,Bahrain,BH,Bahrain,,Bahrain,BH_BHR.png,Bahrain,bahrain,Bahrain,Bahrain,Manama,Manama,🇧🇭,https://flagsapi.com/BH/flat/64.png,25.930414,50.637772,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+BS,BHS,044,Bahamas,BHS,Bahamas,BS,"Bahamas, The",,Bahamas,BS_BHS.png,Bahamas,bahamas,Bahamas,Bahamas,Nassau,Nassau,🇧🇸,https://flagsapi.com/BS/flat/64.png,25.03428,-77.39628,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+BA,BIH,070,Bosnia and Herzegovina,BIH,Bosnia and Herzegovina,BA,Bosnia and Herzegovina,,Bosnia and Herzegovina,BA_BIH.jpeg,Bosnia and Herzegovina,bosnia-and-herzegovina,Bosnia and Herzegovina,Bosnia and Herzegovina,Sarajevo,Sarajevo,🇧🇦,https://flagsapi.com/BA/flat/64.png,43.915886,17.679076,Europe & Central Asia,Europe,Southern Europe,
+BL,BLM,652,,BLM,Saint Barthélemy,,,,Saint Barthélemy,,Saint Barthélemy,saint-barth-lemy,Saint Barthélemy,,Gustavia,,🇧🇱,https://flagsapi.com/BL/flat/64.png,17.896664,-62.833513,,Americas,Latin America and the Caribbean,Caribbean
+BY,BLR,112,Belarus,BLR,Belarus,BY,Belarus,,Belarus,BY_BLR.png,Belarus,belarus,Belarus,Belarus,Minsk,Minsk,🇧🇾,https://flagsapi.com/BY/flat/64.png,53.709807,27.953389,Europe & Central Asia,Europe,Eastern Europe,
+,BLX,058,,,,,,,,,,,,,,,,,,,,,,
+BZ,BLZ,084,,BLZ,Belize,BZ,Belize,,Belize,BZ_BLZ.png,Belize,belize,Belize,Belize,Belmopan,Belmopan,🇧🇿,https://flagsapi.com/BZ/flat/64.png,17.189877,-88.49765,Latin America & Caribbean,Americas,Latin America and the Caribbean,Central America
+BM,BMU,060,,BMU,Bermuda,BM,Bermuda,,Bermuda,,Bermuda,bermuda,Bermuda,Bermuda,Hamilton,Hamilton,🇧🇲,https://flagsapi.com/BM/flat/64.png,32.321384,-64.75737,North America,Americas,Northern America,
+BO,BOL,068,Bolivia,BOL,Bolivia (Plurinational State of),BO,Bolivia,,Bolivia,BO_BOL.jpeg,Bolivia,bolivia,Bolivia (Plurinational State of),Bolivia,Sucre,La Paz,🇧🇴,https://flagsapi.com/BO/flat/64.png,-16.290154,-63.588653,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+BR,BRA,076,Brazil,BRA,Brazil,BR,Brazil,,Brazil,BR_BRA.jpeg,Brazil,brazil,Brazil,Brazil,Brasília,Brasilia,🇧🇷,https://flagsapi.com/BR/flat/64.png,-14.235004,-51.92528,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+BB,BRB,052,Barbados,BRB,Barbados,BB,Barbados,,Barbados,BB_BRB.png,Barbados,barbados,Barbados,Barbados,Bridgetown,Bridgetown,🇧🇧,https://flagsapi.com/BB/flat/64.png,13.193887,-59.543198,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+BN,BRN,096,,BRN,Brunei Darussalam,BN,Brunei Darussalam,,Brunei Darussalam,BN_BRN.png,Brunei,brunei,Brunei Darussalam,Brunei,Bandar Seri Begawan,Bandar Seri Begawan,🇧🇳,https://flagsapi.com/BN/flat/64.png,4.535277,114.727669,East Asia & Pacific,Asia,South-eastern Asia,
+BT,BTN,064,Bhutan,BTN,Bhutan,BT,Bhutan,,Bhutan,BT_BTN.png,Bhutan,bhutan,Bhutan,Bhutan,Thimphu,Thimphu,🇧🇹,https://flagsapi.com/BT/flat/64.png,27.514162,90.433601,South Asia,Asia,Southern Asia,
+BV,BVT,074,,BVT,Bouvet Island,,,,Bouvet Island,,Bouvet Island,bouvet-island,,Bouvet Island,null,,🇧🇻,https://flagsapi.com/BV/flat/64.png,-54.423199,3.413194,,,,
+BW,BWA,072,Botswana,BWA,Botswana,BW,Botswana,,Botswana,BW_BWA.jpeg,Botswana,botswana,Botswana,Botswana,Gaborone,Gaborone,🇧🇼,https://flagsapi.com/BW/flat/64.png,-22.328474,24.684866,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Southern Africa
+CF,CAF,140,Central African Republic,CAF,Central African Republic,CF,Central African Republic,CONFLICT,Central African Republic,CF_CAF.png,Central African Republic,central-african-republic,Central African Republic,Central African Republic,Bangui,Bangui,🇨🇫,https://flagsapi.com/CF/flat/64.png,6.611111,20.939444,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Middle Africa
+CA,CAN,124,Canada,CAN,Canada,CA,Canada,,Canada,CA_CAN.jpeg,Canada,canada,Canada,Canada,Ottawa,Ottawa,🇨🇦,https://flagsapi.com/CA/flat/64.png,56.130366,-106.346771,North America,Americas,Northern America,
+CC,CCK,166,,CCK,Cocos (Keeling) Islands,,,,Cocos (Keeling) Islands (the),,Cocos (Keeling) Islands,cocos-keeling-islands,,Cocos [Keeling] Islands,West Island,,🇨🇨,https://flagsapi.com/CC/flat/64.png,-12.164165,96.870956,,,,
+,CHA,,,,,,,,,,,,Channel Island,,,,,,49.3467928,-2.3752147,,Europe,Northern Europe,
+CH,CHE,756,Switzerland,CHE,Switzerland,CH,Switzerland,,Switzerland,CH_CHE.png,Switzerland,switzerland,Switzerland,Switzerland,Bern,Bern,🇨🇭,https://flagsapi.com/CH/flat/64.png,46.818188,8.227512,Europe & Central Asia,Europe,Western Europe,
+CL,CHL,152,Chile,CHL,Chile,CL,Chile,,Chile,CL_CHL.png,Chile,chile,Chile,Chile,Santiago,Santiago,🇨🇱,https://flagsapi.com/CL/flat/64.png,-35.675147,-71.542969,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+CN,CHN,156,China,CHN,China,CN,China,,China,CN_CHN.jpeg,China,china,China,China,Beijing,Beijing,🇨🇳,https://flagsapi.com/CN/flat/64.png,35.86166,104.195397,East Asia & Pacific,Asia,Eastern Asia,
+CI,CIV,384,Cote d'Ivoire,CIV,Côte d'Ivoire,CI,Cote d'Ivoire,,Ivory Coast,CI_CIV.png,Ivory Coast,ivory-coast,Côte d’Ivoire,Côte d'Ivoire,Yamoussoukro,Yamoussoukro,🇨🇮,https://flagsapi.com/CI/flat/64.png,7.539989,-5.54708,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+CM,CMR,120,Cameroon,CMR,Cameroon,CM,Cameroon,CONFLICT,Cameroon,CM_CMR.png,Cameroon,cameroon,Cameroon,Cameroon,Yaoundé,Yaounde,🇨🇲,https://flagsapi.com/CM/flat/64.png,7.369722,12.354722,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Middle Africa
+CD,COD,180,Democratic Republic of Congo,COD,Democratic Republic of the Congo,CD,"Congo, Dem. Rep.",CONFLICT,Congo Dem Rep,CD_COD.png,DR Congo,dr-congo,Democratic Republic of the Congo,Congo [DRC],Kinshasa,Kinshasa,🇨🇩,https://flagsapi.com/CD/flat/64.png,-4.038333,21.758664,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Middle Africa
+CG,COG,178,Congo,COG,Congo,CG,"Congo, Rep.",FRAGILITY,Congo,CG_COG.png,Republic of the Congo,republic-of-the-congo,Congo,Congo [Republic],Brazzaville,Brazzaville,🇨🇬,https://flagsapi.com/CG/flat/64.png,-0.228021,15.827659,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Middle Africa
+CK,COK,184,,COK,Cook Islands,,,,Cook Islands (the),,Cook Islands,cook-islands,Cook Islands,Cook Islands,Avarua,,🇨🇰,https://flagsapi.com/CK/flat/64.png,-21.236736,-159.777671,,Oceania,Polynesia,
+CO,COL,170,Colombia,COL,Colombia,CO,Colombia,,Colombia,CO_COL.jpeg,Colombia,colombia,Colombia,Colombia,Bogotá,Bogota,🇨🇴,https://flagsapi.com/CO/flat/64.png,4.570868,-74.297333,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+KM,COM,174,Comoros,COM,Comoros,KM,Comoros,FRAGILITY,Comoros (the),KM_COM.png,Comoros,comoros,Comoros,Comoros,Moroni,Moroni,🇰🇲,https://flagsapi.com/KM/flat/64.png,-11.875001,43.872219,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+CV,CPV,132,Cape Verde,CPV,Cabo Verde,CV,Cabo Verde,,Cabo Verde,CV_CPV.png,Cape Verde,cape-verde,Cabo Verde,Cape Verde,Praia,Praia,🇨🇻,https://flagsapi.com/CV/flat/64.png,16.002082,-24.013197,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+CR,CRI,188,Costa Rica,CRI,Costa Rica,CR,Costa Rica,,Costa Rica,CR_CRI.png,Costa Rica,costa-rica,Costa Rica,Costa Rica,San José,San Jose,🇨🇷,https://flagsapi.com/CR/flat/64.png,9.748917,-83.753428,Latin America & Caribbean,Americas,Latin America and the Caribbean,Central America
+CU,CUB,192,Cuba,CUB,Cuba,CU,Cuba,,Cuba,CU_CUB.png,Cuba,cuba,Cuba,Cuba,Havana,Havana,🇨🇺,https://flagsapi.com/CU/flat/64.png,21.521757,-77.781167,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+CW,CUW,531,,CUW,Curaçao,CW,Curacao,,Curaçao,,Curaçao,cura-ao,Curaçao,,Willemstad,Willemstad,🇨🇼,https://flagsapi.com/CW/flat/64.png,12.176378,-68.984055,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+CX,CXR,162,,CXR,Christmas Island,,,,Christmas Island,,Christmas Island,christmas-island,,Christmas Island,Flying Fish Cove,,🇨🇽,https://flagsapi.com/CX/flat/64.png,-10.447525,105.690449,,,,
+KY,CYM,136,,CYM,Cayman Islands,KY,Cayman Islands,,Cayman Islands (the),,Cayman Islands,cayman-islands,Cayman Islands,Cayman Islands,George Town,George Town,🇰🇾,https://flagsapi.com/KY/flat/64.png,19.513469,-80.566956,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+CY,CYP,196,Cyprus,CYP,Cyprus,CY,Cyprus,,Cyprus,CY_CYP.png,Cyprus,cyprus,Cyprus,Cyprus,Nicosia,Nicosia,🇨🇾,https://flagsapi.com/CY/flat/64.png,35.126413,33.429859,Europe & Central Asia,Asia,Western Asia,
+CZ,CZE,203,Czechia,CZE,Czechia,CZ,Czechia,,Czechia,CZ_CZE.png,Czechia,czechia,Czechia,Czech Republic,Prague,Prague,🇨🇿,https://flagsapi.com/CZ/flat/64.png,49.817492,15.472962,Europe & Central Asia,Europe,Eastern Europe,
+DE,DEU,276,Germany,DEU,Germany,DE,Germany,,Germany,DE_DEU.jpeg,Germany,germany,Germany,Germany,Berlin,Berlin,🇩🇪,https://flagsapi.com/DE/flat/64.png,51.165691,10.451526,Europe & Central Asia,Europe,Western Europe,
+DJ,DJI,262,Djibouti,DJI,Djibouti,DJ,Djibouti,,Djibouti,DJ_DJI.png,Djibouti,djibouti,Djibouti,Djibouti,Djibouti,Djibouti,🇩🇯,https://flagsapi.com/DJ/flat/64.png,11.825138,42.590275,"Middle East, North Africa, Afghanistan & Pakistan",Africa,Sub-Saharan Africa,Eastern Africa
+DM,DMA,212,Dominica,DMA,Dominica,DM,Dominica,,Dominica,DM_DMA.png,Dominica,dominica,Dominica,Dominica,Roseau,Roseau,🇩🇲,https://flagsapi.com/DM/flat/64.png,15.414999,-61.370976,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+DK,DNK,208,Denmark,DNK,Denmark,DK,Denmark,,Denmark,DK_DNK.png,Denmark,denmark,Denmark,Denmark,Copenhagen,Copenhagen,🇩🇰,https://flagsapi.com/DK/flat/64.png,56.26392,9.501785,Europe & Central Asia,Europe,Northern Europe,
+DO,DOM,214,Dominican Republic,DOM,Dominican Republic,DO,Dominican Republic,,Dominican Republic,DO_DOM.jpeg,Dominican Republic,dominican-republic,Dominican Republic,Dominican Republic,Santo Domingo,Santo Domingo,🇩🇴,https://flagsapi.com/DO/flat/64.png,18.735693,-70.162651,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+DZ,DZA,012,Algeria,DZA,Algeria,DZ,Algeria,,Algeria,DZ_DZA.png,Algeria,algeria,Algeria,Algeria,Algiers,Algiers,🇩🇿,https://flagsapi.com/DZ/flat/64.png,28.033886,1.659626,"Middle East, North Africa, Afghanistan & Pakistan",Africa,Northern Africa,
+EC,ECU,218,Ecuador,ECU,Ecuador,EC,Ecuador,,Ecuador,EC_ECU.png,Ecuador,ecuador,Ecuador,Ecuador,Quito,Quito,🇪🇨,https://flagsapi.com/EC/flat/64.png,-1.831239,-78.183406,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+EG,EGY,818,Egypt,EGY,Egypt,EG,"Egypt, Arab Rep.",,Egypt,EG_EGY.jpeg,Egypt,egypt,Egypt,Egypt,Cairo,Cairo,🇪🇬,https://flagsapi.com/EG/flat/64.png,26.820553,30.802498,"Middle East, North Africa, Afghanistan & Pakistan",Africa,Northern Africa,
+ER,ERI,232,Eritrea,ERI,Eritrea,ER,Eritrea,FRAGILITY,Eritrea,ER_ERI.png,Eritrea,eritrea,Eritrea,Eritrea,Asmara,Asmara,🇪🇷,https://flagsapi.com/ER/flat/64.png,15.179384,39.782334,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+EH,ESH,732,,ESH,Western Sahara,,,,Western Sahara,,Western Sahara,western-sahara,Western Sahara,Western Sahara,El Aaiún,,🇪🇭,https://flagsapi.com/EH/flat/64.png,24.215527,-12.885834,,Africa,Northern Africa,
+ES,ESP,724,Spain,ESP,Spain,ES,Spain,,Spain,ES_ESP.jpeg,Spain,spain,Spain,Spain,Madrid,Madrid,🇪🇸,https://flagsapi.com/ES/flat/64.png,40.463667,-3.74922,Europe & Central Asia,Europe,Southern Europe,
+EE,EST,233,Estonia,EST,Estonia,EE,Estonia,,Estonia,EE_EST.png,Eesti,eesti,Estonia,Estonia,Tallinn,Tallinn,🇪🇪,https://flagsapi.com/EE/flat/64.png,58.595272,25.013607,Europe & Central Asia,Europe,Northern Europe,
+ET,ETH,231,Ethiopia,ETH,Ethiopia,ET,Ethiopia,CONFLICT,Ethiopia,ET_ETH.png,Ethiopia,ethiopia,Ethiopia,Ethiopia,Addis Ababa,Addis Ababa,🇪🇹,https://flagsapi.com/ET/flat/64.png,9.145,40.489673,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+FI,FIN,246,Finland,FIN,Finland,FI,Finland,,Finland,FI_FIN.jpeg,Finland,finland,Finland,Finland,Helsinki,Helsinki,🇫🇮,https://flagsapi.com/FI/flat/64.png,61.92411,25.748151,Europe & Central Asia,Europe,Northern Europe,
+FJ,FJI,242,Fiji,FJI,Fiji,FJ,Fiji,,Fiji,FJ_FJI.png,Fiji,fiji,Fiji,Fiji,Suva,Suva,🇫🇯,https://flagsapi.com/FJ/flat/64.png,-16.578193,179.414413,East Asia & Pacific,Oceania,Melanesia,
+FK,FLK,238,,FLK,Falkland Islands (Malvinas),,,,Falkland Islands (the) [Malvinas],,Falkland Islands,falkland-islands,Falkland Islands (Malvinas),Falkland Islands [Islas Malvinas],Stanley,,🇫🇰,https://flagsapi.com/FK/flat/64.png,-51.796253,-59.523613,,Americas,Latin America and the Caribbean,South America
+FR,FRA,250,France,FRA,France,FR,France,,France,FR_FRA.jpeg,France,france,France,France,Paris,Paris,🇫🇷,https://flagsapi.com/FR/flat/64.png,46.227638,2.213749,Europe & Central Asia,Europe,Western Europe,
+FO,FRO,234,,FRO,Faroe Islands,FO,Faroe Islands,,Faroe Islands (the),,Faroe Islands,faroe-islands,Faroe Islands,Faroe Islands,Tórshavn,Torshavn,🇫🇴,https://flagsapi.com/FO/flat/64.png,61.892635,-6.911806,Europe & Central Asia,Europe,Northern Europe,
+FM,FSM,583,,FSM,Micronesia (Federated States of),FM,"Micronesia, Fed. Sts.",FRAGILITY,Micronesia,FM_FSM.png,Micronesia,micronesia,Micronesia (Federated States of),Micronesia,Palikir,Palikir,🇫🇲,https://flagsapi.com/FM/flat/64.png,7.425554,150.550812,East Asia & Pacific,Oceania,Micronesia,
+GA,GAB,266,Gabon,GAB,Gabon,GA,Gabon,,Gabon,GA_GAB.png,Gabon,gabon,Gabon,Gabon,Libreville,Libreville,🇬🇦,https://flagsapi.com/GA/flat/64.png,-0.803689,11.609444,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Middle Africa
+GZ,GAZ,274,,,,,,,,,,,,Gaza Strip,,,,https://flagsapi.com/GZ/flat/64.png,31.354676,34.308825,,,,
+GB,GBR,826,United Kingdom,GBR,United Kingdom of Great Britain and Northern Ireland,GB,United Kingdom,,United Kingdom,GB_GBR.jpeg,United Kingdom,united-kingdom,United Kingdom of Great Britain and Northern Ireland,United Kingdom,London,London,🇬🇧,https://flagsapi.com/GB/flat/64.png,55.378051,-3.435973,Europe & Central Asia,Europe,Northern Europe,
+,GBR_E,,,,,,,,,,,,England,,,,,,,,,Europe,Northern Europe,
+,GBR_E_W,,,,,,,,,,,,England and Wales,,,,,,,,,Europe,Northern Europe,
+,GBR_NI,,,,,,,,,,,,Northern Ireland,,,,,,,,,Europe,Northern Europe,
+,GBR_S,,,,,,,,,,,,Scotland,,,,,,,,,Europe,Northern Europe,
+GE,GEO,268,Georgia,GEO,Georgia,GE,Georgia,,Georgia,GE_GEO.png,Georgia,georgia,Georgia,Georgia,Tbilisi,Tbilisi,🇬🇪,https://flagsapi.com/GE/flat/64.png,42.315407,43.356892,Europe & Central Asia,Asia,Western Asia,
+GG,GGY,831,,GGY,Guernsey,,,,Guernsey,,Guernsey,guernsey,Guernsey,Guernsey,St. Peter Port,,🇬🇬,https://flagsapi.com/GG/flat/64.png,49.465691,-2.585278,,Europe,Northern Europe,
+GH,GHA,288,Ghana,GHA,Ghana,GH,Ghana,,Ghana,GH_GHA.png,Ghana,ghana,Ghana,Ghana,Accra,Accra,🇬🇭,https://flagsapi.com/GH/flat/64.png,7.946527,-1.023194,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+GI,GIB,292,,GIB,Gibraltar,GI,Gibraltar,,Gibraltar,,Gibraltar,gibraltar,Gibraltar,Gibraltar,Gibraltar,,🇬🇮,https://flagsapi.com/GI/flat/64.png,36.137741,-5.345374,Europe & Central Asia,Europe,Southern Europe,
+GN,GIN,324,Guinea,GIN,Guinea,GN,Guinea,,Guinea,GN_GIN.png,Guinea,guinea,Guinea,Guinea,Conakry,Conakry,🇬🇳,https://flagsapi.com/GN/flat/64.png,9.945587,-9.696645,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+GP,GLP,312,,GLP,Guadeloupe,,,,Guadeloupe,,,,Guadeloupe,Guadeloupe,,,,https://flagsapi.com/GP/flat/64.png,16.995971,-62.067641,,Americas,Latin America and the Caribbean,Caribbean
+GM,GMB,270,Gambia,GMB,Gambia,GM,"Gambia, The",,Gambia (the),GM_GMB.png,Gambia,gambia,Gambia,Gambia,Banjul,Banjul,🇬🇲,https://flagsapi.com/GM/flat/64.png,13.443182,-15.310139,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+GW,GNB,624,Guinea-Bissau,GNB,Guinea-Bissau,GW,Guinea-Bissau,FRAGILITY,Guinea-Bissau,GW_GNB.png,Guinea-Bissau,guinea-bissau,Guinea-Bissau,Guinea-Bissau,Bissau,Bissau,🇬🇼,https://flagsapi.com/GW/flat/64.png,11.803749,-15.180413,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+GQ,GNQ,226,Equatorial Guinea,GNQ,Equatorial Guinea,GQ,Equatorial Guinea,,Equatorial Guinea,GQ_GNQ.png,Equatorial Guinea,equatorial-guinea,Equatorial Guinea,Equatorial Guinea,Ciudad de la Paz,Malabo,🇬🇶,https://flagsapi.com/GQ/flat/64.png,1.650801,10.267895,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Middle Africa
+GR,GRC,300,Greece,GRC,Greece,GR,Greece,,Greece,GR_GRC.png,Greece,greece,Greece,Greece,Athens,Athens,🇬🇷,https://flagsapi.com/GR/flat/64.png,39.074208,21.824312,Europe & Central Asia,Europe,Southern Europe,
+GD,GRD,308,Grenada,GRD,Grenada,GD,Grenada,,Grenada,GD_GRD.png,Grenada,grenada,Grenada,Grenada,St. George's,Saint George's,🇬🇩,https://flagsapi.com/GD/flat/64.png,12.262776,-61.604171,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+GL,GRL,304,,GRL,Greenland,GL,Greenland,,Greenland,,Greenland,greenland,Greenland,Greenland,Nuuk,Nuuk,🇬🇱,https://flagsapi.com/GL/flat/64.png,71.706936,-42.604303,Europe & Central Asia,Americas,Northern America,
+GT,GTM,320,Guatemala,GTM,Guatemala,GT,Guatemala,,Guatemala,GT_GTM.jpeg,Guatemala,guatemala,Guatemala,Guatemala,Guatemala City,Guatemala City,🇬🇹,https://flagsapi.com/GT/flat/64.png,15.783471,-90.230759,Latin America & Caribbean,Americas,Latin America and the Caribbean,Central America
+GF,GUF,254,,GUF,French Guiana,,,,French Guiana,,,,French Guiana,French Guiana,,,,https://flagsapi.com/GF/flat/64.png,3.933889,-53.125782,,Americas,Latin America and the Caribbean,South America
+GU,GUM,316,,GUM,Guam,GU,Guam,,Guam,,Guam,guam,Guam,Guam,Hagåtña,Agana,🇬🇺,https://flagsapi.com/GU/flat/64.png,13.444304,144.793731,East Asia & Pacific,Oceania,Micronesia,
+GY,GUY,328,Guyana,GUY,Guyana,GY,Guyana,,Guyana,GY_GUY.png,Guyana,guyana,Guyana,Guyana,Georgetown,Georgetown,🇬🇾,https://flagsapi.com/GY/flat/64.png,4.860416,-58.93018,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+HK,HKG,344,Hong Kong,HKG,"China, Hong Kong Special Administrative Region",HK,"Hong Kong SAR, China",,Hong Kong,HK_HKG.png,Hong Kong,hong-kong,"China, Hong Kong Special Administrative Region",Hong Kong,City of Victoria,,🇭🇰,https://flagsapi.com/HK/flat/64.png,22.396428,114.109497,East Asia & Pacific,Asia,Eastern Asia,
+HM,HMD,334,,HMD,Heard Island and McDonald Islands,,,,Heard Island and McDonald Islands,,Heard Island and McDonald Islands,heard-island-and-mcdonald-islands,,Heard Island and McDonald Islands,null,,🇭🇲,https://flagsapi.com/HM/flat/64.png,-53.08181,73.504158,,,,
+HN,HND,340,Honduras,HND,Honduras,HN,Honduras,,Honduras,HN_HND.png,Honduras,honduras,Honduras,Honduras,Tegucigalpa,Tegucigalpa,🇭🇳,https://flagsapi.com/HN/flat/64.png,15.199999,-86.241905,Latin America & Caribbean,Americas,Latin America and the Caribbean,Central America
+HR,HRV,191,Croatia,HRV,Croatia,HR,Croatia,,Croatia,HR_HRV.jpeg,Croatia,croatia,Croatia,Croatia,Zagreb,Zagreb,🇭🇷,https://flagsapi.com/HR/flat/64.png,45.1,15.2,Europe & Central Asia,Europe,Southern Europe,
+HT,HTI,332,Haiti,HTI,Haiti,HT,Haiti,CONFLICT,Haiti,HT_HTI.png,Haiti,haiti,Haiti,Haiti,Port-au-Prince,Port-au-Prince,🇭🇹,https://flagsapi.com/HT/flat/64.png,18.971187,-72.285215,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+HU,HUN,348,Hungary,HUN,Hungary,HU,Hungary,,Hungary,HU_HUN.png,Hungary,hungary,Hungary,Hungary,Budapest,Budapest,🇭🇺,https://flagsapi.com/HU/flat/64.png,47.162494,19.503304,Europe & Central Asia,Europe,Eastern Europe,
+ID,IDN,360,Indonesia,IDN,Indonesia,ID,Indonesia,,Indonesia,ID_IDN.jpeg,Indonesia,indonesia,Indonesia,Indonesia,Jakarta,Jakarta,🇮🇩,https://flagsapi.com/ID/flat/64.png,-0.789275,113.921327,East Asia & Pacific,Asia,South-eastern Asia,
+IM,IMN,833,,IMN,Isle of Man,IM,Isle of Man,,Isle of Man,,Isle of Man,isle-of-man,Isle of Man,Isle of Man,Douglas,Douglas,🇮🇲,https://flagsapi.com/IM/flat/64.png,54.236107,-4.548056,Europe & Central Asia,Europe,Northern Europe,
+IN,IND,356,India,IND,India,IN,India,,India,IN_IND.png,India,india,India,India,New Delhi,New Delhi,🇮🇳,https://flagsapi.com/IN/flat/64.png,20.593684,78.96288,South Asia,Asia,Southern Asia,
+IO,IOT,086,,IOT,British Indian Ocean Territory,IQ,Iraq,CONFLICT,British Indian Ocean Territory (the),,British Indian Ocean Territory,british-indian-ocean-territory,,British Indian Ocean Territory,Diego Garcia,Baghdad,🇮🇴,https://flagsapi.com/IO/flat/64.png,-6.343194,71.876519,"Middle East, North Africa, Afghanistan & Pakistan",,,
+IE,IRL,372,Ireland,IRL,Ireland,IE,Ireland,,Ireland,IE_IRL.jpeg,Ireland,ireland,Ireland,Ireland,Dublin,Dublin,🇮🇪,https://flagsapi.com/IE/flat/64.png,53.41291,-8.24389,Europe & Central Asia,Europe,Northern Europe,
+IR,IRN,364,Iran,IRN,Iran (Islamic Republic of),IR,"Iran, Islamic Rep.",,Iran,IR_IRN.jpeg,Iran,iran,Iran (Islamic Republic of),Iran,Tehran,Tehran,🇮🇷,https://flagsapi.com/IR/flat/64.png,32.427908,53.688046,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Southern Asia,
+IQ,IRQ,368,Iraq,IRQ,Iraq,,,,Iraq,IQ_IRQ.png,Iraq,iraq,Iraq,Iraq,Baghdad,,🇮🇶,https://flagsapi.com/IQ/flat/64.png,33.223191,43.679291,,Asia,Western Asia,
+,IRQ_C,,,,,,,,,,,,Iraq (Central Iraq),,,,,,,,,Asia,Western Asia,
+,IRQ_KRI,,,,,,,,,,,,Iraq (Kurdistan Region),,,,,,,,,Asia,Western Asia,
+IS,ISL,352,Iceland,ISL,Iceland,IS,Iceland,,Iceland,IS_ISL.png,Iceland,iceland,Iceland,Iceland,Reykjavik,Reykjavik,🇮🇸,https://flagsapi.com/IS/flat/64.png,64.963051,-19.020835,Europe & Central Asia,Europe,Northern Europe,
+IL,ISR,376,Israel,ISR,Israel,IL,Israel,,Israel,IL_ISR.png,Israel,israel,Israel,Israel,Jerusalem,,🇮🇱,https://flagsapi.com/IL/flat/64.png,31.046051,34.851612,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+IT,ITA,380,Italy,ITA,Italy,IT,Italy,,Italy,IT_ITA.jpeg,Italy,italy,Italy,Italy,Rome,Rome,🇮🇹,https://flagsapi.com/IT/flat/64.png,41.87194,12.56738,Europe & Central Asia,Europe,Southern Europe,
+JM,JAM,388,Jamaica,JAM,Jamaica,JM,Jamaica,,Jamaica,JM_JAM.png,Jamaica,jamaica,Jamaica,Jamaica,Kingston,Kingston,🇯🇲,https://flagsapi.com/JM/flat/64.png,18.109581,-77.297508,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+JE,JEY,832,,JEY,Jersey,,,,Jersey,,Jersey,jersey,Jersey,Jersey,Saint Helier,,🇯🇪,https://flagsapi.com/JE/flat/64.png,49.214439,-2.13125,,Europe,Northern Europe,
+JO,JOR,400,Jordan,JOR,Jordan,JO,Jordan,,Jordan,JO_JOR.png,Jordan,jordan,Jordan,Jordan,Amman,Amman,🇯🇴,https://flagsapi.com/JO/flat/64.png,30.585164,36.238414,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+JP,JPN,392,Japan,JPN,Japan,JP,Japan,,Japan,JP_JPN.png,Japan,japan,Japan,Japan,Tokyo,Tokyo,🇯🇵,https://flagsapi.com/JP/flat/64.png,36.204824,138.252924,East Asia & Pacific,Asia,Eastern Asia,
+KZ,KAZ,398,Kazakhstan,KAZ,Kazakhstan,KZ,Kazakhstan,,Kazakhstan,KZ_KAZ.png,Kazakhstan,kazakhstan,Kazakhstan,Kazakhstan,Astana,Astana,🇰🇿,https://flagsapi.com/KZ/flat/64.png,48.019573,66.923684,Europe & Central Asia,Asia,Central Asia,
+KE,KEN,404,Kenya,KEN,Kenya,KE,Kenya,,Kenya,KE_KEN.png,Kenya,kenya,Kenya,Kenya,Nairobi,Nairobi,🇰🇪,https://flagsapi.com/KE/flat/64.png,-0.023559,37.906193,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+KG,KGZ,417,Kyrgyzstan,KGZ,Kyrgyzstan,KG,Kyrgyz Republic,,Kyrgyzstan,KG_KGZ.png,Kyrgyzstan,kyrgyzstan,Kyrgyzstan,Kyrgyzstan,Bishkek,Bishkek,🇰🇬,https://flagsapi.com/KG/flat/64.png,41.20438,74.766098,Europe & Central Asia,Asia,Central Asia,
+KH,KHM,116,Cambodia,KHM,Cambodia,KH,Cambodia,,Cambodia,KH_KHM.png,Cambodia,cambodia,Cambodia,Cambodia,Phnom Penh,Phnom Penh,🇰🇭,https://flagsapi.com/KH/flat/64.png,12.565679,104.990963,East Asia & Pacific,Asia,South-eastern Asia,
+KI,KIR,296,,KIR,Kiribati,KI,Kiribati,FRAGILITY,Kiribati,KI_KIR.png,Kiribati,kiribati,Kiribati,Kiribati,South Tarawa,Tarawa,🇰🇮,https://flagsapi.com/KI/flat/64.png,-3.370417,-168.734039,East Asia & Pacific,Oceania,Micronesia,
+KN,KNA,659,,KNA,Saint Kitts and Nevis,KN,St. Kitts and Nevis,,Saint Kitts and Nevis,KN_KNA.png,Saint Kitts and Nevis,saint-kitts-and-nevis,Saint Kitts and Nevis,Saint Kitts and Nevis,Basseterre,Basseterre,🇰🇳,https://flagsapi.com/KN/flat/64.png,17.357822,-62.782998,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+KR,KOR,410,South Korea,KOR,Republic of Korea,KR,"Korea, Rep.",,South Korea,KR_KOR.png,South Korea,south-korea,Republic of Korea,South Korea,Seoul,Seoul,🇰🇷,https://flagsapi.com/KR/flat/64.png,35.907757,127.766922,East Asia & Pacific,Asia,Eastern Asia,
+KW,KWT,414,Kuwait,KWT,Kuwait,KW,Kuwait,,Kuwait,KW_KWT.png,Kuwait,kuwait,Kuwait,Kuwait,Kuwait City,Kuwait City,🇰🇼,https://flagsapi.com/KW/flat/64.png,29.31166,47.481766,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+LA,LAO,418,Laos,LAO,Lao People's Democratic Republic,LA,Lao PDR,,Laos,LA_LAO.png,Laos,laos,Lao People's Democratic Republic,Laos,Vientiane,Vientiane,🇱🇦,https://flagsapi.com/LA/flat/64.png,19.85627,102.495496,East Asia & Pacific,Asia,South-eastern Asia,
+LB,LBN,422,Lebanon,LBN,Lebanon,LB,Lebanon,CONFLICT,Lebanon,LB_LBN.png,Lebanon,lebanon,Lebanon,Lebanon,Beirut,Beirut,🇱🇧,https://flagsapi.com/LB/flat/64.png,33.854721,35.862285,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+LR,LBR,430,Liberia,LBR,Liberia,LR,Liberia,,Liberia,LR_LBR.png,Liberia,liberia,Liberia,Liberia,Monrovia,Monrovia,🇱🇷,https://flagsapi.com/LR/flat/64.png,6.428055,-9.429499,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+LY,LBY,434,Libya,LBY,Libya,LY,Libya,FRAGILITY,Libya,LY_LBY.png,Libya,libya,Libya,Libya,Tripoli,Tripoli,🇱🇾,https://flagsapi.com/LY/flat/64.png,26.3351,17.228331,"Middle East, North Africa, Afghanistan & Pakistan",Africa,Northern Africa,
+LC,LCA,662,Saint Lucia,LCA,Saint Lucia,LC,St. Lucia,,Saint Lucia,LC_LCA.png,Saint Lucia,saint-lucia,Saint Lucia,Saint Lucia,Castries,Castries,🇱🇨,https://flagsapi.com/LC/flat/64.png,13.909444,-60.978893,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+LI,LIE,438,,LIE,Liechtenstein,LI,Liechtenstein,,Liechtenstein,LI_LIE.png,Liechtenstein,liechtenstein,Liechtenstein,Liechtenstein,Vaduz,Vaduz,🇱🇮,https://flagsapi.com/LI/flat/64.png,47.166,9.555373,Europe & Central Asia,Europe,Western Europe,
+LK,LKA,144,Sri Lanka,LKA,Sri Lanka,LK,Sri Lanka,,Sri Lanka,LK_LKA.png,Sri Lanka,sri-lanka,Sri Lanka,Sri Lanka,Sri Jayawardenepura Kotte,Colombo,🇱🇰,https://flagsapi.com/LK/flat/64.png,7.873054,80.771797,South Asia,Asia,Southern Asia,
+LS,LSO,426,Lesotho,LSO,Lesotho,LS,Lesotho,,Lesotho,LS_LSO.png,Lesotho,lesotho,Lesotho,Lesotho,Maseru,Maseru,🇱🇸,https://flagsapi.com/LS/flat/64.png,-29.609988,28.233608,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Southern Africa
+LT,LTU,440,Lithuania,LTU,Lithuania,LT,Lithuania,,Lithuania,LT_LTU.png,Lithuania,lithuania,Lithuania,Lithuania,Vilnius,Vilnius,🇱🇹,https://flagsapi.com/LT/flat/64.png,55.169438,23.881275,Europe & Central Asia,Europe,Northern Europe,
+LU,LUX,442,Luxembourg,LUX,Luxembourg,LU,Luxembourg,,Luxembourg,LU_LUX.jpeg,Luxembourg,luxembourg,Luxembourg,Luxembourg,Luxembourg,Luxembourg,🇱🇺,https://flagsapi.com/LU/flat/64.png,49.815273,6.129583,Europe & Central Asia,Europe,Western Europe,
+LV,LVA,428,Latvia,LVA,Latvia,LV,Latvia,,Latvia,LV_LVA.png,Latvia,latvia,Latvia,Latvia,Riga,Riga,🇱🇻,https://flagsapi.com/LV/flat/64.png,56.879635,24.603189,Europe & Central Asia,Europe,Northern Europe,
+MO,MAC,446,,MAC,"China, Macao Special Administrative Region",MO,"Macao SAR, China",,Macao,MO_MAC.png,Macau,macau,"China, Macao Special Administrative Region",Macau,null,,🇲🇴,https://flagsapi.com/MO/flat/64.png,22.198745,113.543873,East Asia & Pacific,Asia,Eastern Asia,
+MF,MAF,663,,MAF,Saint Martin (French part),MF,St. Martin (French part),,Saint Martin (French part),,Saint Martin,saint-martin,Saint Martin (French Part),,Marigot,Marigot,🇲🇫,https://flagsapi.com/MF/flat/64.png,18.105327,-63.040543,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+MA,MAR,504,Morocco,MAR,Morocco,MA,Morocco,,Morocco,MA_MAR.png,Morocco,morocco,Morocco,Morocco,Rabat,Rabat,🇲🇦,https://flagsapi.com/MA/flat/64.png,31.791702,-7.09262,"Middle East, North Africa, Afghanistan & Pakistan",Africa,Northern Africa,
+MC,MCO,492,,MCO,Monaco,MC,Monaco,,Monaco,MC_MCO.png,Monaco,monaco,Monaco,Monaco,Monaco,Monaco,🇲🇨,https://flagsapi.com/MC/flat/64.png,43.750298,7.412841,Europe & Central Asia,Europe,Western Europe,
+MD,MDA,498,Moldova,MDA,Republic of Moldova,MD,Moldova,,Moldova,MD_MDA.png,Moldova,moldova,Republic of Moldova,Moldova,Chișinău,Chisinau,🇲🇩,https://flagsapi.com/MD/flat/64.png,47.411631,28.369885,Europe & Central Asia,Europe,Eastern Europe,
+MG,MDG,450,Madagascar,MDG,Madagascar,MG,Madagascar,,Madagascar,MG_MDG.png,Madagascar,madagascar,Madagascar,Madagascar,Antananarivo,Antananarivo,🇲🇬,https://flagsapi.com/MG/flat/64.png,-18.766947,46.869107,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+MV,MDV,462,Maldives,MDV,Maldives,MV,Maldives,,Maldives,MV_MDV.png,Maldives,maldives,Maldives,Maldives,Malé,Male,🇲🇻,https://flagsapi.com/MV/flat/64.png,3.202778,73.22068,South Asia,Asia,Southern Asia,
+MX,MEX,484,Mexico,MEX,Mexico,MX,Mexico,,Mexico,MX_MEX.jpeg,Mexico,mexico,Mexico,Mexico,Mexico City,Mexico City,🇲🇽,https://flagsapi.com/MX/flat/64.png,23.634501,-102.552784,Latin America & Caribbean,Americas,Latin America and the Caribbean,Central America
+MH,MHL,584,,MHL,Marshall Islands,MH,Marshall Islands,FRAGILITY,Marshall Islands,MH_MHL.png,Marshall Islands,marshall-islands,Marshall Islands,Marshall Islands,Majuro,Majuro,🇲🇭,https://flagsapi.com/MH/flat/64.png,7.131474,171.184478,East Asia & Pacific,Oceania,Micronesia,
+MK,MKD,807,North Macedonia,MKD,North Macedonia,MK,North Macedonia,,North Macedonia,MK_MKD.png,North Macedonia,north-macedonia,North Macedonia,,Skopje,Skopje,🇲🇰,https://flagsapi.com/MK/flat/64.png,41.6795112,21.6659639,Europe & Central Asia,Europe,Southern Europe,
+ML,MLI,466,Mali,MLI,Mali,ML,Mali,CONFLICT,Mali,ML_MLI.png,Mali,mali,Mali,Mali,Bamako,Bamako,🇲🇱,https://flagsapi.com/ML/flat/64.png,17.570692,-3.996166,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+MT,MLT,470,Malta,MLT,Malta,MT,Malta,,Malta,MT_MLT.png,Malta,malta,Malta,Malta,Valletta,Valletta,🇲🇹,https://flagsapi.com/MT/flat/64.png,35.937496,14.375416,"Middle East, North Africa, Afghanistan & Pakistan",Europe,Southern Europe,
+MM,MMR,104,Myanmar,MMR,Myanmar,MM,Myanmar,CONFLICT,Myanmar,MM_MMR.png,Myanmar,myanmar,Myanmar,Myanmar [Burma],Naypyidaw,Naypyidaw,🇲🇲,https://flagsapi.com/MM/flat/64.png,21.913965,95.956223,East Asia & Pacific,Asia,South-eastern Asia,
+ME,MNE,499,Montenegro,MNE,Montenegro,ME,Montenegro,,Montenegro,ME_MNE.png,Montenegro,montenegro,Montenegro,Montenegro,Podgorica,Podgorica,🇲🇪,https://flagsapi.com/ME/flat/64.png,42.708678,19.37439,Europe & Central Asia,Europe,Southern Europe,
+MN,MNG,496,Mongolia,MNG,Mongolia,MN,Mongolia,,Mongolia,MN_MNG.png,Mongolia,mongolia,Mongolia,Mongolia,Ulan Bator,Ulaanbaatar,🇲🇳,https://flagsapi.com/MN/flat/64.png,46.862496,103.846656,East Asia & Pacific,Asia,Eastern Asia,
+MP,MNP,580,,MNP,Northern Mariana Islands,MP,Northern Mariana Islands,,Northern Mariana Islands (the),,Northern Mariana Islands,northern-mariana-islands,Northern Mariana Islands,Northern Mariana Islands,Saipan,Saipan,🇲🇵,https://flagsapi.com/MP/flat/64.png,17.33083,145.38469,East Asia & Pacific,Oceania,Micronesia,
+MZ,MOZ,508,Mozambique,MOZ,Mozambique,MZ,Mozambique,CONFLICT,Mozambique,MZ_MOZ.png,Mozambique,mozambique,Mozambique,Mozambique,Maputo,Maputo,🇲🇿,https://flagsapi.com/MZ/flat/64.png,-18.665695,35.529562,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+MR,MRT,478,Mauritania,MRT,Mauritania,MR,Mauritania,,Mauritania,MR_MRT.png,Mauritania,mauritania,Mauritania,Mauritania,Nouakchott,Nouakchott,🇲🇷,https://flagsapi.com/MR/flat/64.png,21.00789,-10.940835,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+MS,MSR,500,,MSR,Montserrat,,,,Montserrat,,Montserrat,montserrat,Montserrat,Montserrat,Plymouth,,🇲🇸,https://flagsapi.com/MS/flat/64.png,16.742498,-62.187366,,Americas,Latin America and the Caribbean,Caribbean
+MQ,MTQ,474,,MTQ,Martinique,,,,Martinique,,,,Martinique,Martinique,,,,https://flagsapi.com/MQ/flat/64.png,14.641528,-61.024174,,Americas,Latin America and the Caribbean,Caribbean
+MU,MUS,480,Mauritius,MUS,Mauritius,MU,Mauritius,,Mauritius,MU_MUS.png,Mauritius,mauritius,Mauritius,Mauritius,Port Louis,Port Louis,🇲🇺,https://flagsapi.com/MU/flat/64.png,-20.348404,57.552152,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+MW,MWI,454,Malawi,MWI,Malawi,MW,Malawi,,Malawi,MW_MWI.png,Malawi,malawi,Malawi,Malawi,Lilongwe,Lilongwe,🇲🇼,https://flagsapi.com/MW/flat/64.png,-13.254308,34.301525,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+MY,MYS,458,Malaysia,MYS,Malaysia,MY,Malaysia,,Malaysia,MY_MYS.jpeg,Malaysia,malaysia,Malaysia,Malaysia,Kuala Lumpur,Kuala Lumpur,🇲🇾,https://flagsapi.com/MY/flat/64.png,4.210484,101.975766,East Asia & Pacific,Asia,South-eastern Asia,
+YT,MYT,175,,MYT,Mayotte,,,,Mayotte,,,,Mayotte,Mayotte,,,,https://flagsapi.com/YT/flat/64.png,-12.8275,45.166244,,Africa,Sub-Saharan Africa,Eastern Africa
+NA,NAM,516,Namibia,NAM,Namibia,NA,Namibia,,Namibia,NA_NAM.png,Namibia,namibia,Namibia,Namibia,Windhoek,Windhoek,🇳🇦,https://flagsapi.com/NA/flat/64.png,-22.95764,18.49041,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Southern Africa
+NC,NCL,540,,NCL,New Caledonia,NC,New Caledonia,,New Caledonia,,New Caledonia,new-caledonia,New Caledonia,New Caledonia,Nouméa,Noum'ea,🇳🇨,https://flagsapi.com/NC/flat/64.png,-20.904305,165.618042,East Asia & Pacific,Oceania,Melanesia,
+NE,NER,562,Niger,NER,Niger,NE,Niger,CONFLICT,Niger (the),NE_NER.png,Niger,niger,Niger,Niger,Niamey,Niamey,🇳🇪,https://flagsapi.com/NE/flat/64.png,17.607789,8.081666,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+NF,NFK,574,,NFK,Norfolk Island,,,,Norfolk Island,,Norfolk Island,norfolk-island,,Norfolk Island,Kingston,,🇳🇫,https://flagsapi.com/NF/flat/64.png,-29.040835,167.954712,,,,
+NG,NGA,566,Nigeria,NGA,Nigeria,NG,Nigeria,,Nigeria,NG_NGA.jpeg,Nigeria,nigeria,Nigeria,Nigeria,Abuja,Abuja,🇳🇬,https://flagsapi.com/NG/flat/64.png,9.081999,8.675277,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+NI,NIC,558,Nicaragua,NIC,Nicaragua,NI,Nicaragua,,Nicaragua,NI_NIC.jpeg,Nicaragua,nicaragua,Nicaragua,Nicaragua,Managua,Managua,🇳🇮,https://flagsapi.com/NI/flat/64.png,12.865416,-85.207229,Latin America & Caribbean,Americas,Latin America and the Caribbean,Central America
+NU,NIU,570,,NIU,Niue,,,,Niue,,Niue,niue,Niue,Niue,Alofi,,🇳🇺,https://flagsapi.com/NU/flat/64.png,-19.054445,-169.867233,,Oceania,Polynesia,
+NL,NLD,528,Netherlands,NLD,Netherlands (Kingdom of the),NL,Netherlands,,Netherlands (the),NL_NLD.jpeg,Netherlands,netherlands,Netherlands (Kingdom of the),Netherlands,Amsterdam,Amsterdam,🇳🇱,https://flagsapi.com/NL/flat/64.png,52.132633,5.291266,Europe & Central Asia,Europe,Western Europe,
+NO,NOR,578,Norway,NOR,Norway,NO,Norway,,Norway,NO_NOR.jpeg,Norway,norway,Norway,Norway,Oslo,Oslo,🇳🇴,https://flagsapi.com/NO/flat/64.png,60.472024,8.468946,Europe & Central Asia,Europe,Northern Europe,
+NP,NPL,524,Nepal,NPL,Nepal,NP,Nepal,,Nepal,NP_NPL.jpeg,Nepal,nepal,Nepal,Nepal,Kathmandu,Kathmandu,🇳🇵,https://flagsapi.com/NP/flat/64.png,28.394857,84.124008,South Asia,Asia,Southern Asia,
+NR,NRU,520,,NRU,Nauru,NR,Nauru,,Nauru,NR_NRU.png,Nauru,nauru,Nauru,Nauru,Yaren,Yaren District,🇳🇷,https://flagsapi.com/NR/flat/64.png,-0.522778,166.931503,East Asia & Pacific,Oceania,Micronesia,
+NZ,NZL,554,New Zealand,NZL,New Zealand,NZ,New Zealand,,New Zealand,NZ_NZL.png,New Zealand,new-zealand,New Zealand,New Zealand,Wellington,Wellington,🇳🇿,https://flagsapi.com/NZ/flat/64.png,-40.900557,174.885971,East Asia & Pacific,Oceania,Australia and New Zealand,
+OM,OMN,512,Oman,OMN,Oman,OM,Oman,,Oman,OM_OMN.png,Oman,oman,Oman,Oman,Muscat,Muscat,🇴🇲,https://flagsapi.com/OM/flat/64.png,21.512583,55.923255,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+PK,PAK,586,Pakistan,PAK,Pakistan,PK,Pakistan,,Pakistan,PK_PAK.jpeg,Pakistan,pakistan,Pakistan,Pakistan,Islamabad,Islamabad,🇵🇰,https://flagsapi.com/PK/flat/64.png,30.375321,69.345116,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Southern Asia,
+PA,PAN,591,Panama,PAN,Panama,PA,Panama,,Panama,PA_PAN.jpeg,Panama,panama,Panama,Panama,Panama City,Panama City,🇵🇦,https://flagsapi.com/PA/flat/64.png,8.537981,-80.782127,Latin America & Caribbean,Americas,Latin America and the Caribbean,Central America
+PN,PCN,612,,PCN,Pitcairn,,,,Pitcairn,,Pitcairn Islands,pitcairn-islands,,Pitcairn Islands,Adamstown,,🇵🇳,https://flagsapi.com/PN/flat/64.png,-24.703615,-127.439308,,,,
+PE,PER,604,Peru,PER,Peru,PE,Peru,,Peru,PE_PER.jpeg,Peru,peru,Peru,Peru,Lima,Lima,🇵🇪,https://flagsapi.com/PE/flat/64.png,-9.189967,-75.015152,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+PH,PHL,608,Philippines,PHL,Philippines,PH,Philippines,,Philippines,PH_PHL.png,Philippines,philippines,Philippines,Philippines,Manila,Manila,🇵🇭,https://flagsapi.com/PH/flat/64.png,12.879721,121.774017,East Asia & Pacific,Asia,South-eastern Asia,
+PW,PLW,585,,PLW,Palau,PW,Palau,,Palau,PW_PLW.png,Palau,palau,Palau,Palau,Ngerulmud,Koror,🇵🇼,https://flagsapi.com/PW/flat/64.png,7.51498,134.58252,East Asia & Pacific,Oceania,Micronesia,
+PG,PNG,598,Papua New Guinea,PNG,Papua New Guinea,PG,Papua New Guinea,FRAGILITY,Papua New Guinea,PG_PNG.png,Papua New Guinea,papua-new-guinea,Papua New Guinea,Papua New Guinea,Port Moresby,Port Moresby,🇵🇬,https://flagsapi.com/PG/flat/64.png,-6.314993,143.95555,East Asia & Pacific,Oceania,Melanesia,
+PL,POL,616,Poland,POL,Poland,PL,Poland,,Poland,PL_POL.jpeg,Poland,poland,Poland,Poland,Warsaw,Warsaw,🇵🇱,https://flagsapi.com/PL/flat/64.png,51.919438,19.145136,Europe & Central Asia,Europe,Eastern Europe,
+PR,PRI,630,,PRI,Puerto Rico,PR,Puerto Rico (US),,Puerto Rico,,Puerto Rico,puerto-rico,Puerto Rico,Puerto Rico,San Juan,San Juan,🇵🇷,https://flagsapi.com/PR/flat/64.png,18.220833,-66.590149,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+KP,PRK,408,North Korea,PRK,Democratic People's Republic of Korea,KP,"Korea, Dem. People's Rep.",,North Korea,KP_PRK.jpeg,North Korea,north-korea,45.1,North Korea,Pyongyang,Pyongyang,🇰🇵,https://flagsapi.com/KP/flat/64.png,40.339852,127.510093,East Asia & Pacific,Asia,Eastern Asia,
+PT,PRT,620,Portugal,PRT,Portugal,PT,Portugal,,Portugal,PT_PRT.jpeg,Portugal,portugal,Portugal,Portugal,Lisbon,Lisbon,🇵🇹,https://flagsapi.com/PT/flat/64.png,39.399872,-8.224454,Europe & Central Asia,Europe,Southern Europe,
+PY,PRY,600,Paraguay,PRY,Paraguay,PY,Paraguay,,Paraguay,PY_PRY.png,Paraguay,paraguay,Paraguay,Paraguay,Asunción,Asuncion,🇵🇾,https://flagsapi.com/PY/flat/64.png,-23.442503,-58.443832,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+PS,PSE,275,,PSE,State of Palestine,PS,West Bank and Gaza,CONFLICT,Palestine,PS_PSE.png,Palestine,palestine,State of Palestine,Palestinian Territories,Ramallah,,🇵🇸,https://flagsapi.com/PS/flat/64.png,31.952162,35.233154,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+PF,PYF,258,,PYF,French Polynesia,PF,French Polynesia,,French Polynesia,,French Polynesia,french-polynesia,French Polynesia,French Polynesia,Papeetē,Papeete,🇵🇫,https://flagsapi.com/PF/flat/64.png,-17.679742,-149.406843,East Asia & Pacific,Oceania,Polynesia,
+QA,QAT,634,Qatar,QAT,Qatar,QA,Qatar,,Qatar,QA_QAT.png,Qatar,qatar,Qatar,Qatar,Doha,Doha,🇶🇦,https://flagsapi.com/QA/flat/64.png,25.354826,51.183884,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+RE,REU,638,,REU,Réunion,,,,Réunion,,,,Réunion,Réunion,,,,https://flagsapi.com/RE/flat/64.png,-21.115141,55.536384,,Africa,Sub-Saharan Africa,Eastern Africa
+RO,ROU,642,Romania,ROU,Romania,RO,Romania,,Romania,RO_ROU.jpeg,Romania,romania,Romania,Romania,Bucharest,Bucharest,🇷🇴,https://flagsapi.com/RO/flat/64.png,45.943161,24.96676,Europe & Central Asia,Europe,Eastern Europe,
+RU,RUS,643,Russia,RUS,Russian Federation,RU,Russian Federation,,Russia,RU_RUS.jpeg,Russia,russia,Russian Federation,Russia,Moscow,Moscow,🇷🇺,https://flagsapi.com/RU/flat/64.png,61.52401,105.318756,Europe & Central Asia,Europe,Eastern Europe,
+RW,RWA,646,Rwanda,RWA,Rwanda,RW,Rwanda,,Rwanda,RW_RWA.png,Rwanda,rwanda,Rwanda,Rwanda,Kigali,Kigali,🇷🇼,https://flagsapi.com/RW/flat/64.png,-1.940278,29.873888,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+SA,SAU,682,Saudi Arabia,SAU,Saudi Arabia,SA,Saudi Arabia,,Saudi Arabia,SA_SAU.jpeg,Saudi Arabia,saudi-arabia,Saudi Arabia,Saudi Arabia,Riyadh,Riyadh,🇸🇦,https://flagsapi.com/SA/flat/64.png,23.885942,45.079162,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+SD,SDN,729,Sudan,SDN,Sudan,SD,Sudan,CONFLICT,Sudan,SD_SDN.png,Sudan,sudan,Sudan,Sudan,Khartoum,Khartoum,🇸🇩,https://flagsapi.com/SD/flat/64.png,12.862807,30.217636,Sub-Saharan Africa,Africa,Northern Africa,
+SN,SEN,686,Senegal,SEN,Senegal,SN,Senegal,,Senegal,SN_SEN.png,Senegal,senegal,Senegal,Senegal,Dakar,Dakar,🇸🇳,https://flagsapi.com/SN/flat/64.png,14.497401,-14.452362,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+SG,SGP,702,Singapore,SGP,Singapore,SG,Singapore,,Singapore,SG_SGP.png,Singapore,singapore,Singapore,Singapore,Singapore,Singapore,🇸🇬,https://flagsapi.com/SG/flat/64.png,1.352083,103.819836,East Asia & Pacific,Asia,South-eastern Asia,
+GS,SGS,239,,SGS,South Georgia and the South Sandwich Islands,,,,South Georgia and the South Sandwich Islands,,South Georgia,south-georgia,,South Georgia and the South Sandwich Islands,King Edward Point,,🇬🇸,https://flagsapi.com/GS/flat/64.png,-54.429579,-36.587909,,,,
+SH,SHN,654,,SHN,Saint Helena,,,,"Saint Helena, Ascension and Tristan da Cunha",,"Saint Helena, Ascension and Tristan da Cunha",saint-helena-ascension-and-tristan-da-cunha,Saint Helena,Saint Helena,Jamestown,,🇸🇭,https://flagsapi.com/SH/flat/64.png,-24.143474,-10.030696,,Africa,Sub-Saharan Africa,Middle Africa
+SJ,SJM,744,,SJM,Svalbard and Jan Mayen Islands,,,,Svalbard and Jan Mayen,,Svalbard and Jan Mayen,svalbard-and-jan-mayen,,Svalbard and Jan Mayen,Longyearbyen,,🇸🇯,https://flagsapi.com/SJ/flat/64.png,77.553604,23.670272,,,,
+SB,SLB,090,Solomon Islands,SLB,Solomon Islands,SB,Solomon Islands,FRAGILITY,Solomon Islands,SB_SLB.png,Solomon Islands,solomon-islands,Solomon Islands,Solomon Islands,Honiara,Honiara,🇸🇧,https://flagsapi.com/SB/flat/64.png,-9.64571,160.156194,East Asia & Pacific,Oceania,Melanesia,
+SL,SLE,694,Sierra Leone,SLE,Sierra Leone,SL,Sierra Leone,,Sierra Leone,SL_SLE.png,Sierra Leone,sierra-leone,Sierra Leone,Sierra Leone,Freetown,Freetown,🇸🇱,https://flagsapi.com/SL/flat/64.png,8.460555,-11.779889,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+SV,SLV,222,El Salvador,SLV,El Salvador,SV,El Salvador,,El Salvador,SV_SLV.png,El Salvador,el-salvador,El Salvador,El Salvador,San Salvador,San Salvador,🇸🇻,https://flagsapi.com/SV/flat/64.png,13.794185,-88.89653,Latin America & Caribbean,Americas,Latin America and the Caribbean,Central America
+SM,SMR,674,,SMR,San Marino,SM,San Marino,,San Marino,SM_SMR.png,San Marino,san-marino,San Marino,San Marino,City of San Marino,San Marino,🇸🇲,https://flagsapi.com/SM/flat/64.png,43.94236,12.457777,Europe & Central Asia,Europe,Southern Europe,
+SO,SOM,706,Somalia,SOM,Somalia,SO,"Somalia, Fed. Rep.",CONFLICT,Somalia,SO_SOM.png,Somalia,somalia,Somalia,Somalia,Mogadishu,Mogadishu,🇸🇴,https://flagsapi.com/SO/flat/64.png,5.152149,46.199616,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+PM,SPM,666,,SPM,Saint Pierre and Miquelon,,,,Saint Pierre and Miquelon,,Saint Pierre and Miquelon,saint-pierre-and-miquelon,Saint Pierre and Miquelon,Saint Pierre and Miquelon,Saint-Pierre,,🇵🇲,https://flagsapi.com/PM/flat/64.png,46.941936,-56.27111,,Americas,Northern America,
+RS,SRB,688,Serbia,SRB,Serbia,RS,Serbia,,Serbia,RS_SRB.jpeg,Serbia,serbia,Serbia,Serbia,Belgrade,Belgrade,🇷🇸,https://flagsapi.com/RS/flat/64.png,44.016521,21.005859,Europe & Central Asia,Europe,Southern Europe,
+SS,SSD,728,South Sudan,SSD,South Sudan,SS,South Sudan,CONFLICT,South Sudan,SS_SSD.png,South Sudan,south-sudan,South Sudan,,Juba,Juba,🇸🇸,https://flagsapi.com/SS/flat/64.png,7.11046335,30.1394179,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+ST,STP,678,Sao Tome and Principe,STP,Sao Tome and Principe,ST,Sao Tome and Principe,FRAGILITY,Sao Tome and Principe,ST_STP.png,São Tomé and Príncipe,s-o-tom-and-pr-ncipe,Sao Tome and Principe,São Tomé and Príncipe,São Tomé,Sao Tome,🇸🇹,https://flagsapi.com/ST/flat/64.png,0.18636,6.613081,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Middle Africa
+SR,SUR,740,Suriname,SUR,Suriname,SR,Suriname,,Suriname,SR_SUR.png,Suriname,suriname,Suriname,Suriname,Paramaribo,Paramaribo,🇸🇷,https://flagsapi.com/SR/flat/64.png,3.919305,-56.027783,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+SK,SVK,703,Slovakia,SVK,Slovakia,SK,Slovak Republic,,Slovakia,SK_SVK.png,Slovakia,slovakia,Slovakia,Slovakia,Bratislava,Bratislava,🇸🇰,https://flagsapi.com/SK/flat/64.png,48.669026,19.699024,Europe & Central Asia,Europe,Eastern Europe,
+SI,SVN,705,Slovenia,SVN,Slovenia,SI,Slovenia,,Slovenia,SI_SVN.png,Slovenia,slovenia,Slovenia,Slovenia,Ljubljana,Ljubljana,🇸🇮,https://flagsapi.com/SI/flat/64.png,46.151241,14.995463,Europe & Central Asia,Europe,Southern Europe,
+SE,SWE,752,Sweden,SWE,Sweden,SE,Sweden,,Sweden,SE_SWE.png,Sweden,sweden,Sweden,Sweden,Stockholm,Stockholm,🇸🇪,https://flagsapi.com/SE/flat/64.png,60.128161,18.643501,Europe & Central Asia,Europe,Northern Europe,
+SZ,SWZ,748,Eswatini,SWZ,Eswatini,SZ,Eswatini,,Eswatini,SZ_SWZ.png,Eswatini,eswatini,Eswatini,Swaziland,Mbabane,Mbabane,🇸🇿,https://flagsapi.com/SZ/flat/64.png,-26.529357,31.505742,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Southern Africa
+SX,SXM,534,,SXM,Sint Maarten (Dutch part),SX,Sint Maarten (Dutch part),,Sint Maarten (Dutch part),,Sint Maarten,sint-maarten,Sint Maarten (Dutch part),,Philipsburg,Philipsburg,🇸🇽,https://flagsapi.com/SX/flat/64.png,18.022201,-63.0343136,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+SC,SYC,690,Seychelles,SYC,Seychelles,SC,Seychelles,,Seychelles,SC_SYC.png,Seychelles,seychelles,Seychelles,Seychelles,Victoria,Victoria,🇸🇨,https://flagsapi.com/SC/flat/64.png,-4.679574,55.491977,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+SY,SYR,760,Syria,SYR,Syrian Arab Republic,SY,Syrian Arab Republic,CONFLICT,Syria,SY_SYR.jpeg,Syria,syria,Syrian Arab Republic,Syria,Damascus,Damascus,🇸🇾,https://flagsapi.com/SY/flat/64.png,34.802075,38.996815,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+TC,TCA,796,,TCA,Turks and Caicos Islands,TC,Turks and Caicos Islands,,Turks and Caicos Islands (the),,Turks and Caicos Islands,turks-and-caicos-islands,Turks and Caicos Islands,Turks and Caicos Islands,Cockburn Town,Grand Turk,🇹🇨,https://flagsapi.com/TC/flat/64.png,21.694025,-71.797928,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+TD,TCD,148,Chad,TCD,Chad,TD,Chad,FRAGILITY,Chad,TD_TCD.png,Chad,chad,Chad,Chad,N'Djamena,N'Djamena,🇹🇩,https://flagsapi.com/TD/flat/64.png,15.454166,18.732207,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Middle Africa
+TG,TGO,768,Togo,TGO,Togo,TG,Togo,,Togo,TG_TGO.png,Togo,togo,Togo,Togo,Lomé,Lome,🇹🇬,https://flagsapi.com/TG/flat/64.png,8.619543,0.824782,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Western Africa
+TH,THA,764,Thailand,THA,Thailand,TH,Thailand,,Thailand,TH_THA.jpeg,Thailand,thailand,Thailand,Thailand,Bangkok,Bangkok,🇹🇭,https://flagsapi.com/TH/flat/64.png,15.870032,100.992541,East Asia & Pacific,Asia,South-eastern Asia,
+TJ,TJK,762,Tajikistan,TJK,Tajikistan,TJ,Tajikistan,,Tajikistan,TJ_TJK.png,Tajikistan,tajikistan,Tajikistan,Tajikistan,Dushanbe,Dushanbe,🇹🇯,https://flagsapi.com/TJ/flat/64.png,38.861034,71.276093,Europe & Central Asia,Asia,Central Asia,
+TK,TKL,772,,TKL,Tokelau,,,,Tokelau,,Tokelau,tokelau,Tokelau,Tokelau,Fakaofo,,🇹🇰,https://flagsapi.com/TK/flat/64.png,-8.967363,-171.855881,,Oceania,Polynesia,
+TM,TKM,795,Turkmenistan,TKM,Turkmenistan,TM,Turkmenistan,,Turkmenistan,TM_TKM.png,Turkmenistan,turkmenistan,Turkmenistan,Turkmenistan,Ashgabat,Ashgabat,🇹🇲,https://flagsapi.com/TM/flat/64.png,38.969719,59.556278,Europe & Central Asia,Asia,Central Asia,
+TL,TLS,626,East Timor,TLS,Timor-Leste,TL,Timor-Leste,FRAGILITY,Timor-Leste,TL_TLS.png,Timor-Leste,timor-leste,Timor-Leste,Timor-Leste,Dili,Dili,🇹🇱,https://flagsapi.com/TL/flat/64.png,-8.874217,125.727539,East Asia & Pacific,Asia,South-eastern Asia,
+TO,TON,776,,TON,Tonga,TO,Tonga,,Tonga,TO_TON.png,Tonga,tonga,Tonga,Tonga,Nuku'alofa,Nuku'alofa,🇹🇴,https://flagsapi.com/TO/flat/64.png,-21.178986,-175.198242,East Asia & Pacific,Oceania,Polynesia,
+TT,TTO,780,Trinidad and Tobago,TTO,Trinidad and Tobago,TT,Trinidad and Tobago,,Trinidad and Tobago,TT_TTO.png,Trinidad and Tobago,trinidad-and-tobago,Trinidad and Tobago,Trinidad and Tobago,Port of Spain,Port-of-Spain,🇹🇹,https://flagsapi.com/TT/flat/64.png,10.691803,-61.222503,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+TN,TUN,788,Tunisia,TUN,Tunisia,TN,Tunisia,,Tunisia,TN_TUN.png,Tunisia,tunisia,Tunisia,Tunisia,Tunis,Tunis,🇹🇳,https://flagsapi.com/TN/flat/64.png,33.886917,9.537499,"Middle East, North Africa, Afghanistan & Pakistan",Africa,Northern Africa,
+TR,TUR,792,Turkey,TUR,Türkiye,TR,Turkiye,,Turkey,TR_TUR.jpeg,Turkey,turkey,Türkiye,Turkey,Ankara,Ankara,🇹🇷,https://flagsapi.com/TR/flat/64.png,38.963745,35.243322,Europe & Central Asia,Asia,Western Asia,
+TV,TUV,798,,TUV,Tuvalu,TV,Tuvalu,FRAGILITY,Tuvalu,TV_TUV.png,Tuvalu,tuvalu,Tuvalu,Tuvalu,Funafuti,Funafuti,🇹🇻,https://flagsapi.com/TV/flat/64.png,-7.109535,177.64933,East Asia & Pacific,Oceania,Polynesia,
+TW,TWN,158,Taiwan,TWN,Taiwan (Province of China),,,,Taiwan,TW_TWN.png,Taiwan,taiwan,"China, Taiwan Province of China",Taiwan,Taipei,,🇹🇼,https://flagsapi.com/TW/flat/64.png,23.69781,120.960515,,Asia,Eastern Asia,
+TZ,TZA,834,Tanzania,TZA,United Republic of Tanzania,TZ,Tanzania,,Tanzania,TZ_TZA.jpeg,Tanzania,tanzania,United Republic of Tanzania,Tanzania,Dodoma,Dodoma,🇹🇿,https://flagsapi.com/TZ/flat/64.png,-6.369028,34.888822,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+UG,UGA,800,Uganda,UGA,Uganda,UG,Uganda,,Uganda,UG_UGA.png,Uganda,uganda,Uganda,Uganda,Kampala,Kampala,🇺🇬,https://flagsapi.com/UG/flat/64.png,1.373333,32.290275,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+UA,UKR,804,Ukraine,UKR,Ukraine,UA,Ukraine,CONFLICT,Ukraine,UA_UKR.png,Ukraine,ukraine,Ukraine,Ukraine,Kyiv,Kiev,🇺🇦,https://flagsapi.com/UA/flat/64.png,48.379433,31.16558,Europe & Central Asia,Europe,Eastern Europe,
+UM,UMI,581,,UMI,United States Minor Outlying Islands,US,United States,,United States Minor Outlying Islands (the),,,,,U.S. Minor Outlying Islands,,Washington D.C.,,https://flagsapi.com/UM/flat/64.png,,,North America,,,
+UY,URY,858,Uruguay,URY,Uruguay,UY,Uruguay,,Uruguay,UY_URY.png,Uruguay,uruguay,Uruguay,Uruguay,Montevideo,Montevideo,🇺🇾,https://flagsapi.com/UY/flat/64.png,-32.522779,-55.765835,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+US,USA,840,United States,USA,United States of America,,,,United States of America,US_USA.png,United States,united-states,United States of America,United States,"Washington, D.C.",,🇺🇸,https://flagsapi.com/US/flat/64.png,37.09024,-95.712891,,Americas,Northern America,
+UZ,UZB,860,Uzbekistan,UZB,Uzbekistan,UZ,Uzbekistan,,Uzbekistan,UZ_UZB.png,Uzbekistan,uzbekistan,Uzbekistan,Uzbekistan,Tashkent,Tashkent,🇺🇿,https://flagsapi.com/UZ/flat/64.png,41.377491,64.585262,Europe & Central Asia,Asia,Central Asia,
+VA,VAT,336,,VAT,Holy See,,,,Vatican City,VA_VAT.png,Vatican City,vatican-city,Holy See,Vatican City,Vatican City,,🇻🇦,https://flagsapi.com/VA/flat/64.png,41.902916,12.453389,,Europe,Southern Europe,
+VC,VCT,670,Saint Vincent and the Grenadines,VCT,Saint Vincent and the Grenadines,VC,St. Vincent and the Grenadines,,Saint Vincent and the Grenadines,VC_VCT.png,Saint Vincent and the Grenadines,saint-vincent-and-the-grenadines,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,Kingstown,Kingstown,🇻🇨,https://flagsapi.com/VC/flat/64.png,12.984305,-61.287228,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+VE,VEN,862,Venezuela,VEN,Venezuela (Bolivarian Republic of),VE,"Venezuela, RB",FRAGILITY,Venezuela,VE_VEN.png,Venezuela,venezuela,Venezuela (Bolivarian Republic of),Venezuela,Caracas,Caracas,🇻🇪,https://flagsapi.com/VE/flat/64.png,6.42375,-66.58973,Latin America & Caribbean,Americas,Latin America and the Caribbean,South America
+VG,VGB,092,,VGB,British Virgin Islands,VG,British Virgin Islands,,Virgin Islands (British),,British Virgin Islands,british-virgin-islands,British Virgin Islands,British Virgin Islands,Road Town,Road Town,🇻🇬,https://flagsapi.com/VG/flat/64.png,18.420695,-64.639968,Latin America & Caribbean,Americas,Latin America and the Caribbean,Caribbean
+VI,VIR,850,,VIR,United States Virgin Islands,VI,Virgin Islands (U.S.),,Virgin Islands (U.S.),,United States Virgin Islands,united-states-virgin-islands,United States Virgin Islands,U.S. Virgin Islands,Charlotte Amalie,Charlotte Amalie,🇻🇮,https://flagsapi.com/VI/flat/64.png,18.335765,-64.896335,Latin America & Caribbean,,,
+VN,VNM,704,Vietnam,VNM,Viet Nam,VN,Viet Nam,,Viet Nam,VN_VNM.png,Vietnam,vietnam,Viet Nam,Vietnam,Hanoi,Hanoi,🇻🇳,https://flagsapi.com/VN/flat/64.png,14.058324,108.277199,East Asia & Pacific,Asia,South-eastern Asia,
+VU,VUT,548,Vanuatu,VUT,Vanuatu,VU,Vanuatu,,Vanuatu,VU_VUT.png,Vanuatu,vanuatu,Vanuatu,Vanuatu,Port Vila,Port-Vila,🇻🇺,https://flagsapi.com/VU/flat/64.png,-15.376706,166.959158,East Asia & Pacific,Oceania,Melanesia,
+WF,WLF,876,,WLF,Wallis and Futuna Islands,,,,Wallis and Futuna,,Wallis and Futuna,wallis-and-futuna,Wallis and Futuna Islands,Wallis and Futuna,Mata-Utu,,🇼🇫,https://flagsapi.com/WF/flat/64.png,-13.768752,-177.156097,,Oceania,Polynesia,
+WS,WSM,882,,WSM,Samoa,WS,Samoa,,Samoa,WS_WSM.png,Samoa,samoa,Samoa,Samoa,Apia,Apia,🇼🇸,https://flagsapi.com/WS/flat/64.png,-13.759029,-172.104629,East Asia & Pacific,Oceania,Polynesia,
+XK,XXK,926,Kosovo,,,XK,Kosovo,FRAGILITY,,XK_XKX.png,Kosovo,kosovo,Kosovo (under UNSC res. 1244),Kosovo,Pristina,Pristina,🇽🇰,https://flagsapi.com/XK/flat/64.png,42.602636,20.902977,Europe & Central Asia,Europe,Southern Europe,
+YE,YEM,887,Yemen,YEM,Yemen,YE,"Yemen, Rep.",CONFLICT,Yemen,YE_YEM.jpeg,Yemen,yemen,Yemen,Yemen,Sana'a,Sana'a,🇾🇪,https://flagsapi.com/YE/flat/64.png,15.552727,48.516388,"Middle East, North Africa, Afghanistan & Pakistan",Asia,Western Asia,
+ZA,ZAF,710,South Africa,ZAF,South Africa,ZA,South Africa,,South Africa,ZA_ZAF.jpeg,South Africa,south-africa,South Africa,South Africa,Pretoria,Pretoria,🇿🇦,https://flagsapi.com/ZA/flat/64.png,-30.559482,22.937506,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Southern Africa
+ZM,ZMB,894,Zambia,ZMB,Zambia,ZM,Zambia,,Zambia,ZM_ZMB.png,Zambia,zambia,Zambia,Zambia,Lusaka,Lusaka,🇿🇲,https://flagsapi.com/ZM/flat/64.png,-13.133897,27.849332,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+ZW,ZWE,716,Zimbabwe,ZWE,Zimbabwe,ZW,Zimbabwe,FRAGILITY,Zimbabwe,ZW_ZWE.png,Zimbabwe,zimbabwe,Zimbabwe,Zimbabwe,Harare,Harare,🇿🇼,https://flagsapi.com/ZW/flat/64.png,-19.015438,29.154857,Sub-Saharan Africa,Africa,Sub-Saharan Africa,Eastern Africa
+,,,,,,JG,Channel Islands,,,,,,,,,,,,,,Europe & Central Asia,,,
+,,,,,,,,,,,XO,xo,,,null,,,,,,,Oceans,,
+,,,,,,,,,,,XQ,xq,,,null,,,,,,,Oceans,,
+,,,,,,,,,,,XX,xx,,,null,,,,,,,World,,
+,,,,,,,,,,,ZH,zh,,,null,,,,,,,Oceans,,
+,,,,,,,,,,,ZN,zn,,,null,,,,,,,Oceans,,
+,,,,,,,,,,,OO,oo,,,null,,,,,,,Oceans,,
+,,,,,,1A,Arab World,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,1W,World,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,4E,East Asia & Pacific (excluding high income),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,6F,"IDA countries classified as fragile situations, excluding Sub-Saharan Africa",,,,,,,,,,,,,,Aggregates,,,
+,,,,,,6N,"IDA countries not classified as fragile situations, excluding Sub-Saharan Africa",,,,,,,,,,,,,,Aggregates,,,
+,,,,,,6X,Non-resource rich Sub-Saharan Africa countries,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,7E,Europe & Central Asia (excluding high income),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,8S,South Asia,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,A4,Sub-Saharan Africa excluding South Africa,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,A5,Sub-Saharan Africa excluding South Africa and Nigeria,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,A9,Africa,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,B1,IBRD countries classified as high income,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,B2,Latin America & the Caribbean (IBRD-only countries),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,B3,"Middle East, North Africa, Afghanistan & Pakistan (IBRD only)",,,,,,,,,,,,,,Aggregates,,,
+,,,,,,B4,East Asia & Pacific (IBRD-only countries),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,B6,Sub-Saharan Africa (IBRD-only countries),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,B7,Europe & Central Asia (IBRD-only countries),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,B8,Central Europe and the Baltics,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,C4,East Asia and the Pacific (IFC classification),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,C5,Europe and Central Asia (IFC classification),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,C6,Latin America and the Caribbean (IFC classification),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,C7,Middle East and North Africa (IFC classification),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,C8,South Asia (IFC classification),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,C9,Sub-Saharan Africa (IFC classification),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,D2,Latin America & the Caribbean (IDA-eligible countries),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,D3,"Middle East, North Africa, Afghanistan & Pakistan (IDA total)",,,,,,,,,,,,,,Aggregates,,,
+,,,,,,D4,East Asia & Pacific (IDA-eligible countries),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,D5,South Asia (IDA-eligible countries),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,D6,Sub-Saharan Africa (IDA-eligible countries),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,D7,Europe & Central Asia (IDA-eligible countries),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,EU,European Union,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,F1,Fragile and conflict affected situations,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,F6,IDA countries in Sub-Saharan Africa classified as fragile situations,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,M1,Middle East (developing only),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,M2,North Africa,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,N6,IDA countries in Sub-Saharan Africa not classified as fragile situations,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,OE,OECD members,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,S1,Small states,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,S2,Pacific island small states,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,S3,Caribbean small states,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,S4,Other small states,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,V1,Pre-demographic dividend,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,V2,Early-demographic dividend,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,V3,Late-demographic dividend,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,V4,Post-demographic dividend,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XC,Euro area,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XD,High income,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XE,Heavily indebted poor countries (HIPC),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XF,IBRD only,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XG,IDA total,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XH,IDA blend,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XI,IDA only,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XJ,Latin America & Caribbean (excluding high income),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XL,Least developed countries: UN classification,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XM,Low income,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XN,Lower middle income,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XO,Low & middle income,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XP,Middle income,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XQ,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XT,Upper middle income,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XU,North America,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,XY,Not classified,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,Z4,East Asia & Pacific,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,Z7,Europe & Central Asia,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,ZB,"IBRD, including blend",,,,,,,,,,,,,,Aggregates,,,
+,,,,,,ZF,Sub-Saharan Africa (excluding high income),,,,,,,,,,,,,,Aggregates,,,
+,,,,,,ZG,Sub-Saharan Africa,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,ZH,Africa Eastern and Southern,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,ZI,Africa Western and Central,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,ZJ,Latin America & Caribbean,,,,,,,,,,,,,,Aggregates,,,
+,,,,,,ZQ,"Middle East, North Africa, Afghanistan & Pakistan",,,,,,,,,,,,,,Aggregates,,,
+,,,,,,ZT,IDA & IBRD total,,,,,,,,,,,,,,Aggregates,,,

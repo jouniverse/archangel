@@ -122,6 +122,10 @@ export function normaliseNotice(notice, noticeType = 'red') {
   const rawId  = notice.entity_id || '';
   const name   = [notice.forename, notice.name].filter(Boolean).join(' ') || 'UNKNOWN';
 
+  // Charges text — from arrest_warrants (Red notices); empty for Yellow/UN
+  const chargesText = (notice.arrest_warrants || [])
+    .map(w => w.charge).filter(Boolean).join('; ');
+
   return {
     source:       'interpol',
     noticeType,
@@ -134,7 +138,7 @@ export function normaliseNotice(notice, noticeType = 'red') {
     sex:          notice.sex_id || '',
     status:       'wanted',
     classification: noticeType.toUpperCase() + ' NOTICE',
-    charges:      notice.distinguishing_marks || '',
+    charges:      chargesText,
     caution:      '',
     reward:       '',
     rewardMax:    0,
@@ -142,12 +146,39 @@ export function normaliseNotice(notice, noticeType = 'red') {
     thumbnail:    notice._links?.thumbnail?.href || '',
     countries:    notice.nationalities || [],
     placeOfBirth: notice.place_of_birth || '',
-    hair:         notice.hair_id || '',
-    eyes:         notice.eyes_colors_id?.join(', ') || '',
-    height:       notice.height ? `${notice.height} cm` : '',
+    hair:         (notice.hairs_id || []).join(', '),
+    eyes:         (notice.eyes_colors_id || []).join(', '),
+    height:       notice.height ? `${notice.height} m` : '',
     weight:       notice.weight ? `${notice.weight} kg` : '',
     warrants:     notice.arrest_warrants || [],
     languages:    notice.languages_spoken_ids || [],
+    aliases:      notice.aliases || [],
+    distinguishingMarks: notice.distinguishing_marks || '',
+    // Yellow-notice-specific (missing person)
+    dateOfEvent:      notice.date_of_event || '',
+    countriesLikely:  notice.countries_likely_to_be_visited || [],
+    issuingCountry:   notice.issuing_country || notice.country || '',
+    birthName:        notice.birth_name || '',
+    placeOfEvent:     notice.place || '',
+    // UN-notice-specific
+    summary:          notice.summary || '',
+    unReference:      notice.un_reference || '',
+    unResolution:     notice.un_resolution || '',
+    profession:       notice.profession || '',
+    // UN id-endpoint extras (associates, addresses, identity documents)
+    associates:        notice.associates        || [],
+    adresses:          notice.adresses          || [],   // API typo: 'adresses' not 'addresses'
+    identityDocuments: notice.identity_documents || [],
     _links:       notice._links || {},
   };
+}
+
+/**
+ * Get the server-side Interpol by-nationality cache.
+ * Returns { built, stale, rows: [{iso2, notice_type, total, error}] }
+ */
+export async function getInterpolNationality() {
+  const res = await fetch('/api/data/interpol-nationality');
+  if (!res.ok) return { built: null, rows: [] };
+  return res.json();
 }

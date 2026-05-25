@@ -18,15 +18,45 @@ const DARK_STYLE = {
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
       maxzoom: 19,
     },
+    'countries': {
+      type: 'geojson',
+      data: 'https://raw.githubusercontent.com/datasets/geo-countries/master/data/countries.geojson',
+    },
   },
   layers: [
+    // Dark background — fills the canvas before any tiles load
+    {
+      id: 'background',
+      type: 'background',
+      paint: { 'background-color': '#0a0c14' },
+    },
+    // OSM tiles at reduced opacity for a dark tactical look
+    // (no CSS filter — that would also distort country border colours)
     {
       id: 'osm-raster',
       type: 'raster',
       source: 'osm-tiles',
+      paint: { 'raster-opacity': 0.02 },
+    },
+    // Subtle country fill
+    {
+      id: 'country-fill',
+      type: 'fill',
+      source: 'countries',
       paint: {
-        'raster-opacity': 1,
-        // CSS filter on the canvas element will handle darkening
+        'fill-color': 'rgba(0, 219, 233, 0.05)',
+        'fill-antialias': true,
+      },
+    },
+    // Visible cyan country borders
+    {
+      id: 'country-outline',
+      type: 'line',
+      source: 'countries',
+      paint: {
+        'line-color': '#00dbe9',
+        'line-width': 0.8,
+        'line-opacity': 0.55,
       },
     },
   ],
@@ -64,15 +94,6 @@ export function mountMap(container) {
     attributionControl: false,
   });
 
-  // Apply CSS dark/teal filter over the canvas
-  map.once('load', () => {
-    const canvas = container.querySelector('canvas.maplibregl-canvas');
-    if (canvas) {
-      canvas.style.filter =
-        'grayscale(1) invert(1) hue-rotate(170deg) brightness(0.45) contrast(1.6) saturate(1.8)';
-    }
-  });
-
   // Disable right-click context menu on map
   container.addEventListener('contextmenu', e => e.preventDefault());
 
@@ -89,7 +110,7 @@ export function mountMap(container) {
 }
 
 /**
- * Add fugitive markers to the map.
+ * Add fugitive markers to the map, colour-coded by data source.
  * @param {maplibregl.Map} map
  * @param {Array<{subject, lng, lat}>} locations
  */
@@ -101,19 +122,35 @@ export function addFugitiveMarkers(map, locations) {
   locations.forEach(({ subject, lng, lat }) => {
     if (!lng || !lat) return;
 
+    // Source-specific colour coding
+    let dotColor, pulseClass;
+    if (subject.source === 'fbi') {
+      dotColor = '#3b82f6'; pulseClass = '';           // blue
+    } else if (subject.noticeType === 'red') {
+      dotColor = '#c0002b'; pulseClass = 'pulse-danger'; // red
+    } else if (subject.noticeType === 'yellow') {
+      dotColor = '#f0a500'; pulseClass = '';           // amber
+    } else if (subject.noticeType === 'un') {
+      dotColor = '#00dbe9'; pulseClass = '';           // cyan
+    } else {
+      dotColor = '#c0002b'; pulseClass = 'pulse-danger';
+    }
+
     const el = document.createElement('div');
     el.className = 'map-marker';
     el.setAttribute('aria-label', `Marker: ${subject.name}`);
-    el.innerHTML = `<div class="map-marker__dot pulse-danger"></div>`;
+    el.innerHTML = `<div class="map-marker__dot ${pulseClass}" style="background:${dotColor};box-shadow:0 0 6px ${dotColor}88"></div>`;
     el.title = subject.name;
+
+    const srcKey = subject.noticeType ? `${subject.source}_${subject.noticeType}` : subject.source;
 
     const popup = new maplibregl.Popup({ closeButton: false, className: 'map-popup' })
       .setHTML(`
         <div class="map-popup__inner">
-          <span class="uppercase-label text-danger" style="font-size:10px">${subject.source?.toUpperCase()}</span>
+          <span class="uppercase-label" style="font-size:10px;color:${dotColor}">${subject.noticeType ? subject.noticeType.toUpperCase() + ' NOTICE' : (subject.source || '').toUpperCase()}</span>
           <p class="mono" style="margin:2px 0;font-size:11px">${escapeHtml(subject.name)}</p>
           ${subject.nationality ? `<span class="text-muted" style="font-size:10px">${escapeHtml(subject.nationality)}</span>` : ''}
-          <a href="#/profile/${subject.source}/${encodeURIComponent(subject.id)}" style="display:block;margin-top:4px;font-size:10px;color:var(--color-primary)">VIEW FILE →</a>
+          <a href="#/profile/${srcKey}/${encodeURIComponent(subject.id)}" style="display:block;margin-top:4px;font-size:10px;color:var(--color-primary)">VIEW FILE →</a>
         </div>
       `);
 

@@ -16,6 +16,26 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* ── Custom Scrollbar ──────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-secondary);
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-primary) var(--color-bg);
+}
+
 body {
   background-color: var(--color-bg);
   color: var(--color-text);
@@ -137,5 +157,6 @@ input, select, textarea {
 .text-primary   { color: var(--color-primary); }
 .text-secondary { color: var(--color-secondary); }
 .text-danger    { color: var(--color-danger); }
+.text-danger-bright { color: var(--color-danger-bright); }
 .text-muted     { color: var(--color-text-muted); }
 .text-dim       { color: var(--color-text-dim); }

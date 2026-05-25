@@ -30,13 +30,25 @@ async function apiFetch(url) {
 }
 
 /**
- * Get full crime stats object.
+ * Get full crime stats object (crime datasets only — no drug data).
  * @returns {Promise<object>} { homicide: [], violent_crime: [], ... }
  */
 export async function getCrimeStats() {
   return apiFetch(`${BASE}/crime-stats`);
 }
 
+/**
+ * Get drug stats object (drug datasets only — separate from crime data).
+ * Populated by: npm run convert-drug-data → drug-stats.json
+ * @returns {Promise<{drug_prevalence: [], drug_trends: [], drug_seizures: [], drug_labs: [], drug_crimes: []}>}
+ */
+export async function getDrugStats() {
+  return apiFetch(`${BASE}/drug-stats`);
+}
+
+export async function getTraffickingStats() {
+  return apiFetch(`${BASE}/trafficking-stats`);
+}
 /**
  * Get crime data filtered to a single country.
  * @param {string} iso3  ISO 3166-1 alpha-3 code
@@ -53,6 +65,22 @@ export async function getCountryCrimeData(iso3) {
 export async function getCategories() {
   const res = await apiFetch(`${BASE}/categories`);
   return res.categories || [];
+}
+
+/**
+ * Get UNODC region mapping for all countries.
+ * @returns {Promise<{[iso3: string]: {region: string, subregion: string, intermediateRegion: string}}>}
+ */
+export async function getUnodcRegions() {
+  return apiFetch(`${BASE}/unodc-regions`);
+}
+
+/**
+ * Get national drug prevalence data (8 drug groups, all countries).
+ * @returns {Promise<{[drug: string]: Array}>}
+ */
+export async function getDrugPrevalenceNational() {
+  return apiFetch(`${BASE}/drug-prevalence-national`);
 }
 
 // ── Utility helpers ────────────────────────────────────────────

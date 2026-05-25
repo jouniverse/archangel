@@ -67,6 +67,12 @@ async function navigate() {
     a.classList.toggle('is-active', a.dataset.view === matched.view);
   });
 
+  // Update WRAITH nav link href when visiting a profile
+  const wraithNavLink = document.getElementById('nav-wraith');
+  if (wraithNavLink && matched.view === 'wraith') {
+    wraithNavLink.href = hash;
+  }
+
   // Clear view root and mount new view
   viewRoot.innerHTML = '';
   viewRoot.classList.remove('view-transition');

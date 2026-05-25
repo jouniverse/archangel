@@ -51,7 +51,11 @@ function onMouseLeaveInteractive() {
   isHovering = false;
 }
 
-function onMouseLeaveWindow() {
+function onMouseLeaveWindow(e) {
+  // Guard against false triggers (e.g. from WebGL canvas cursor:none transitions on macOS).
+  // A real window-exit event has coordinates outside the viewport.
+  const x = e.clientX, y = e.clientY;
+  if (x >= 0 && y >= 0 && x <= window.innerWidth && y <= window.innerHeight) return;
   if (cursorEl) cursorEl.style.opacity = '0';
 }
 
@@ -109,7 +113,8 @@ export function initCursor() {
   crossH  = cursorEl.querySelector('.cursor__crosshair-h');
   crossV  = cursorEl.querySelector('.cursor__crosshair-v');
 
-  document.addEventListener('mousemove', onMouseMove);
+  // Use capture:true so the handler fires even when MapLibre stops event bubbling
+  document.addEventListener('mousemove', onMouseMove, { capture: true, passive: true });
   document.addEventListener('mousedown', onMouseDown);
   document.addEventListener('mouseup',   onMouseUp);
   document.addEventListener('mouseleave', onMouseLeaveWindow);
@@ -120,7 +125,7 @@ export function initCursor() {
 }
 
 export function destroyCursor() {
-  document.removeEventListener('mousemove', onMouseMove);
+  document.removeEventListener('mousemove', onMouseMove, { capture: true });
   document.removeEventListener('mousedown', onMouseDown);
   document.removeEventListener('mouseup',   onMouseUp);
   if (rafId) cancelAnimationFrame(rafId);

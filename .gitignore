@@ -9,7 +9,7 @@ src/.DS_Store
 #  Dev files
 freezer/
 notes/
-scripts/
+test/
 
 # Python files
 venv/

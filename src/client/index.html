@@ -21,6 +21,7 @@
     rel="stylesheet"
     href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css"
   />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
   <!-- App entry -->
   <script type="module" src="/main.js"></script>
@@ -38,7 +39,7 @@
   <!-- HUD Navigation -->
   <nav class="hud-nav" id="hud-nav">
     <div class="hud-nav__brand">
-      <div class="hud-nav__brand-mark">▲</div>
+      <div class="hud-nav__brand-mark"><img src="/assets/archangel-logo-primary.svg" alt="Archangel" /></div>
       <span>Archangel</span>
     </div>
 
@@ -51,8 +52,12 @@
         <span class="hud-nav__link-num">02</span>
         SENTINEL
       </a>
-      <a href="#/analytics" class="hud-nav__link glitch-hover" data-view="oracle">
+      <a href="#/" class="hud-nav__link glitch-hover" data-view="wraith" id="nav-wraith">
         <span class="hud-nav__link-num">03</span>
+        WRAITH
+      </a>
+      <a href="#/analytics" class="hud-nav__link glitch-hover" data-view="oracle">
+        <span class="hud-nav__link-num">04</span>
         ORACLE
       </a>
     </div>

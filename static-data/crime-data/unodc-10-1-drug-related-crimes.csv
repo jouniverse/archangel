@@ -1,0 +1,1237 @@
+Region,SubRegion,Country,campaign,Year,Type of offence,Drug,Calculated total,Reported total,Males,Females,Adults,Juveniles,Unknown/Other/ Third/Intersex,Specify year if other,Adults: 18 and older,Juveniles: under 18 years old,msCode
+Africa,West and Central Africa,Ghana,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,0,,,,0,0,,,Yes,Yes,GHA
+Europe,Western and Central Europe,Gibraltar,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,0,0,,,,,,,Yes,Yes,GIB
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2021,2021,Other drug-related offences,Any Illicit drugs,0,0,,,0,,,,Yes,Yes,MAC
+Americas,South America,Venezuela (Bolivarian Republic of),ARQ2022,2022,Other drug-related offences,Any Illicit drugs,0,0,,,0,,,,Yes,Yes,VEN
+Europe,Western and Central Europe,Gibraltar,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,0,0,0,0,0,0,,,Yes,Yes,GIB
+Africa,West and Central Africa,Ghana,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,0,0,0,0,0,0,,,Yes,Yes,GHA
+Americas,South America,Uruguay,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,0,0,0,0,0,0,0,,Yes,Yes,URY
+Americas,South America,Uruguay,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,0,0,0,0,0,0,0,,Yes,Yes,URY
+Europe,Western and Central Europe,Andorra,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,0,0,0,0,0,0,0,,Yes,Yes,AND
+Europe,Western and Central Europe,Holy See,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,0,0,0,0,0,0,0,,Yes,Yes,VAT
+Europe,Western and Central Europe,Holy See,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,0,0,0,0,0,0,0,,Yes,Yes,VAT
+Europe,Western and Central Europe,Holy See,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,0,0,0,0,0,0,0,,Yes,Yes,VAT
+Europe,Western and Central Europe,Holy See,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,0,0,0,0,0,0,0,,Yes,Yes,VAT
+Europe,Western and Central Europe,Holy See,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,0,0,0,0,0,0,0,,Yes,Yes,VAT
+Americas,South America,Venezuela (Bolivarian Republic of),HIST2019,2019,Offences related to drug use and/or drug possession,Non-specified,1,1,,,,,,,,Yes,VEN
+Africa,West and Central Africa,Togo,HIST2019,2019,Offences related to drug trafficking,Opioids,1,1,,,,,,,,Yes,TGO
+Europe,South-Eastern Europe,Bulgaria,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,1,1,,1,,,,,,Yes,BGR
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,1,1,0,1,,,,,,Yes,GIB
+Africa,West and Central Africa,Senegal,HIST2019,2019,Offences related to drug trafficking,ATS,1,1,1,,,,,,,Yes,SEN
+Africa,West and Central Africa,Senegal,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,1,1,1,,,,,,,Yes,SEN
+Africa,West and Central Africa,Senegal,HIST2019,2019,Offences related to drug use and/or drug possession,Non-specified,1,1,1,,,,,,,Yes,SEN
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,1,1,1,0,,,,,,Yes,CHN
+Africa,East Africa,Kenya,HIST2019,2019,Offences related to drug trafficking,Other miscellaneous,1,1,1,0,,,,,,Yes,KEN
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug trafficking,Pharmaceutical opioids,1,1,1,0,,,,,,Yes,CZE
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug use and/or drug possession,Pharmaceutical opioids,1,1,1,0,,,,,,Yes,CZE
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,Synthetic cathinones,1,1,1,0,,,,,,Yes,BRN
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug use and/or drug possession,Ecstasy-type substances,1,1,1,0,1,0,,,,21,HKG
+Europe,Western and Central Europe,Iceland,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,1,1,1,0,1,0,0,,Yes,Yes,ISL
+Europe,Western and Central Europe,Holy See,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,1,1,1,0,1,0,0,,Yes,Yes,VAT
+Africa,East Africa,Kenya,HIST2019,2019,Offences related to drug trafficking,ATS,2,1,1,1,,,,,,Yes,KEN
+Africa,West and Central Africa,Togo,HIST2019,2019,Offences related to drug trafficking,ATS,2,2,,,,,,,,Yes,TGO
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2022,2022,Other drug-related offences,Any Illicit drugs,2,2,,,2,,,,Yes,Yes,MAC
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,2,2,0,2,,,,,,Yes,ARG
+Europe,South-Eastern Europe,Bulgaria,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,2,2,2,,,,,,,Yes,BGR
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug trafficking,Opioids,2,2,2,,,,,,,Yes,SLV
+Asia,Near and Middle East/ South-West Asia,Lebanon,HIST2019,2019,Offences related to drug use and/or drug possession,Other substances not under int. control,2,2,2,,,,,,,Yes,LBN
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2020,2020,Other drug-related offences,Any Illicit drugs,2,2,2,,2,,,,Yes,Yes,MAC
+Americas,Central America,Belize,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,2,2,2,,2,,,,Yes,Yes,BLZ
+Africa,Southern Africa,Zambia,HIST2019,2019,Offences related to drug trafficking,ATS,2,2,2,0,,,,,,Yes,ZMB
+Africa,Southern Africa,Zambia,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,2,2,2,0,,,,,,Yes,ZMB
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,2,2,2,0,,,,,,under 16,CYP
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,2,2,2,0,,,,,,Yes,LUX
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug trafficking,Opioids,2,2,2,0,,,,,,Yes,ARG
+Europe,Western and Central Europe,Czechia,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,2,2,2,0,1,1,,,Yes,Yes,CZE
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,3,3,1,2,,,,,,Yes,BRN
+Asia,South Asia,Bhutan,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,3,3,2,1,3,,,,Yes,Yes,BTN
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug trafficking,Ecstasy-type substances,3,3,3,,,,,,,Yes,GIB
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,Solvents and inhalants,3,3,3,,,,,,,,BRN
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,3,3,3,0,,,,,,Yes,PRT
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug use and/or drug possession,Plant-based NPS,3,3,3,0,,,,,,Yes,BEL
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug trafficking,Plant-based NPS,3,3,3,0,,,,,,Yes,CZE
+Europe,Western and Central Europe,Czechia,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,4,4,2,2,4,,,,Yes,Yes,CZE
+Europe,Western and Central Europe,Luxembourg,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,4,4,3,,3,0,1,,Yes,Yes,LUX
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,4,4,4,,,,,,,Yes,GIB
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,4,4,4,0,,,,,,Yes,HUN
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,Benzodiazepines,5,5,4,1,,,,,,Yes,BRN
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,5,5,4,1,,,,,,Yes,PRT
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug trafficking,Other Plant-based substances,5,5,4,1,,,,,,Yes,PRT
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,Other substances not under int. control,5,5,4,1,,,,,,,BRN
+Europe,Western and Central Europe,Latvia,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,5,5,4,1,4,1,,,Yes,Yes,LVA
+Europe,Western and Central Europe,Italy,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,5,5,4,1,5,,,,Yes,Yes,ITA
+Europe,Western and Central Europe,Italy,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,5,5,4,1,5,,,,Yes,Yes,ITA
+Africa,West and Central Africa,Ghana,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,5,5,4,1,5,0,,,Yes,Yes,GHA
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug use and/or drug possession,Methamphetamine,5,5,5,,,,,,,Yes,SLV
+Asia,East and South-East Asia,Japan,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,6,6,,,,,,,,20,JPN
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2023,2023,Other drug-related offences,Any Illicit drugs,6,6,,,6,0,,,Yes,Yes,MAC
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug use and/or drug possession,Other Plant-based substances,6,6,2,4,,,,,,Yes,PRT
+Asia,East and South-East Asia,Indonesia,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,6,6,4,2,,,,,,Yes,IDN
+Americas,South America,Bolivia (Plurinational State of),ARQ2021,2021,Other drug-related offences,Any Illicit drugs,6,6,5,0,6,0,1,,Yes,Yes,BOL
+Europe,Western and Central Europe,Latvia,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,6,6,5,1,6,0,,,Yes,Yes,LVA
+Europe,South-Eastern Europe,Bulgaria,HIST2019,2019,Offences related to drug trafficking,ATS,6,6,6,,,,,,,Yes,BGR
+Europe,Western and Central Europe,Italy,HIST2019,2019,Offences related to drug trafficking,GBL,6,6,6,0,,,,,,,ITA
+Europe,Western and Central Europe,Czechia,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,7,7,3,4,7,,,,Yes,Yes,CZE
+Europe,Western and Central Europe,Italy,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,7,7,4,3,7,,,,Yes,Yes,ITA
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug trafficking,ATS,7,7,5,2,,,,,,Yes,GIB
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug use and/or drug possession,Ecstasy-type substances,7,7,5,2,,,,,,Yes,GIB
+Americas,South America,Peru,ARQ2021,2020,Other drug-related offences,Any Illicit drugs,7,7,5,2,7,0,0,,Yes,Yes,PER
+Africa,East Africa,Kenya,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,7,7,7,0,,,,,,Yes,KEN
+Asia,East and South-East Asia,Indonesia,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,8,8,3,5,,,,,,Yes,IDN
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug trafficking,Opioids,8,8,5,3,,,,,,Yes,NZL
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug trafficking,Methamphetamine,8,8,8,,,,,,,Yes,SLV
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug use and/or drug possession,Other substances not under int. control,8,8,8,0,,,,,,Yes,DZA
+Europe,Western and Central Europe,Gibraltar,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,9,0,,,9,,,,Yes,Yes,GIB
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug trafficking,ATS,9,9,5,4,,,,,,under 16,CYP
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug trafficking,Plant-based NPS,9,9,5,4,,,,,,Yes,PRT
+Asia,South Asia,India,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,9,9,9,0,,,,,,Yes,IND
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug trafficking,Opioids,10,10,8,2,,,,,,Yes,HUN
+Americas,Central America,Belize,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,10,10,8,2,10,,,,Yes,Yes,BLZ
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,10,10,9,1,,,,,,under 16,CYP
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug use and/or drug possession,Pharmaceutical opioids,10,10,9,1,,,,,,Yes,CHN
+Africa,West and Central Africa,Togo,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,11,,,11,,,,,,Yes,TGO
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,11,11,9,2,,,,,,Yes,BRN
+Asia,East and South-East Asia,Brunei Darussalam,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,11,11,9,2,11,0,0,,Yes,Yes,BRN
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,11,11,10,1,,,,,,Yes,GIB
+Europe,South-Eastern Europe,Bulgaria,HIST2019,2019,Offences related to drug trafficking,Benzodiazepines,12,12,4,8,,,,,,Yes,BGR
+Africa,West and Central Africa,Central African Republic,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,12,12,4,8,,,,,Yes,Yes,CAF
+Africa,East Africa,Mauritius,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,12,12,7,5,11,1,,,Yes,Yes,MUS
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug trafficking,Plant-based NPS,12,12,8,1,,,,,,Yes,BEL
+Europe,Western and Central Europe,Czechia,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,12,12,9,3,12,0,,,Yes,Yes,CZE
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,12,12,10,2,,,,,,Yes,CZE
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,12,12,12,,,,,,,Yes,GIB
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug trafficking,Opioids,12,12,12,0,,,,,,Yes,DZA
+Europe,Eastern Europe,Republic of Moldova,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,12,12,12,0,,,0,,Yes,Yes,MDA
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug trafficking,Benzodiazepines,13,13,11,2,,,,,,Yes,BRN
+Americas,South America,Chile,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,13,13,11,2,12,1,0,,Yes,Yes,CHL
+Europe,Eastern Europe,Republic of Moldova,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,13,13,13,0,13,0,,,Yes,Yes,MDA
+Europe,Western and Central Europe,Greece,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,14,14,,,,,,,,Yes,GRC
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug trafficking,Multiple Drugs,14,14,13,1,,,,,,under 16,CYP
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug use and/or drug possession,Multiple Drugs,14,14,13,1,,,,,,under 16,CYP
+Europe,South-Eastern Europe,Bulgaria,HIST2019,2019,Offences related to drug trafficking,Opioids,14,14,14,,,,,,,Yes,BGR
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug trafficking,ATS,14,14,14,0,,,,,,Yes,LUX
+Africa,West and Central Africa,Togo,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,15,5,5,0,15,0,,,Yes,Yes,TGO
+Africa,West and Central Africa,Guinea-Bissau,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,15,12,15,0,12,0,,,Yes,Yes,GNB
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug trafficking,Multiple Drugs,15,15,12,3,,,,,,Yes,BRN
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,16,16,,,,,,,,Yes,GIB
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug trafficking,Opioids,16,16,12,4,,,,,,Yes,EST
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug trafficking,Non-specified,16,16,14,2,,,,,,Yes,HUN
+Europe,South-Eastern Europe,Bulgaria,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,16,16,15,1,,,,,,Yes,BGR
+Americas,North America,Mexico,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,16,16,16,0,,,,,,Yes,MEX
+Africa,East Africa,Mauritius,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,17,17,12,5,17,0,,,Yes,Yes,MUS
+Africa,East Africa,Mauritius,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,17,17,15,2,17,0,,,Yes,Yes,MUS
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,17,17,17,0,,,,,,Yes,LUX
+Americas,South America,Venezuela (Bolivarian Republic of),HIST2019,2019,Offences related to drug trafficking,Opioids,17,17,17,0,,,,,,Yes,VEN
+Europe,Western and Central Europe,Gibraltar,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,17,17,17,0,17,0,,,Yes,Yes,GIB
+Europe,Western and Central Europe,Luxembourg,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,18,8,5,,13,0,13,,Yes,Yes,LUX
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,Multiple Drugs,18,18,16,2,,,,,,Yes,BRN
+Europe,Western and Central Europe,Andorra,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,18,18,16,2,18,,,,Yes,Yes,AND
+Africa,Southern Africa,Mozambique,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,19,19,17,2,,,,,Yes,Yes,MOZ
+Europe,Western and Central Europe,Andorra,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,20,20,18,2,20,0,,,,Yes,AND
+Asia,East and South-East Asia,Indonesia,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,20,20,19,1,,,,,Yes,Yes,IDN
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,21,21,,,21,,,,Yes,Yes,MAC
+Europe,Western and Central Europe,Luxembourg,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,21,21,12,9,16,5,,,Yes,Yes,LUX
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug trafficking,Other stimulants,21,21,16,5,,,,,,Yes,NZL
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug trafficking,Other substances not under int. control,21,21,17,4,,,,,,Yes,HUN
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,21,21,20,1,,,,,,Yes,CHN
+Africa,East Africa,Mauritius,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,22,,18,4,22,,,,Yes,Yes,MUS
+Europe,Western and Central Europe,Malta,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,22,21,20,2,16,5,,,Yes,Yes,MLT
+Europe,Western and Central Europe,Andorra,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,22,22,18,4,22,0,,,Yes,Yes,AND
+Asia,East and South-East Asia,Brunei Darussalam,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,22,22,19,3,22,0,,,Yes,Yes,BRN
+Europe,Western and Central Europe,Malta,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,23,23,19,4,23,0,,,Yes,Yes,MLT
+Europe,Western and Central Europe,Andorra,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,23,23,21,2,23,0,0,,Yes,Yes,AND
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,23,23,22,1,,,,,,Yes,HUN
+Americas,South America,Chile,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,24,23,17,5,21,1,2,,Yes,Yes,CHL
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,24,24,17,7,,,,,,,BRN
+Americas,South America,Ecuador,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,24,24,19,5,,,,,,Yes,ECU
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug trafficking,Ecstasy-type substances,24,24,22,2,18,6,,,,21,HKG
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug trafficking,Sedatives and tranquillizers,25,25,14,11,,,,,,Yes,NZL
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,25,25,23,2,,,,,,Yes,NZL
+Africa,West and Central Africa,Togo,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,25,25,24,1,25,0,,,91,1,TGO
+Europe,South-Eastern Europe,Bulgaria,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,26,0,0,0,26,0,,,Yes,18,BGR
+Europe,Western and Central Europe,Slovakia,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,26,25,,,21,5,,,Yes,Yes,SVK
+Europe,Western and Central Europe,Gibraltar,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,26,26,,,26,,,,Yes,Yes,GIB
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,26,26,19,7,,,,,,Yes,BRN
+Europe,Western and Central Europe,Malta,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,26,26,21,5,26,0,0,,Yes,Yes,MLT
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,26,26,23,3,,,,,,Yes,CZE
+Europe,Eastern Europe,Republic of Moldova,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,26,26,24,2,25,1,,,Yes,Yes,MDA
+Americas,Central America,El Salvador,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,26,26,24,2,25,1,,,Yes,Yes,SLV
+Africa,North Africa,Egypt,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,27,27,,,,,,,,,EGY
+Americas,South America,Ecuador,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,27,27,,,27,,,,Yes,Yes,ECU
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,27,27,22,2,25,2,,,,Yes,GIB
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug trafficking,ATS,27,27,23,4,,,,,,Yes,BRN
+Europe,South-Eastern Europe,Bosnia and Herzegovina,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,27,27,26,1,27,,,,,Yes,BIH
+Europe,Western and Central Europe,Gibraltar,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,28,28,25,3,27,0,,,Yes,Yes,GIB
+Africa,West and Central Africa,Ghana,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,29,,26,3,29,0,,,Yes,Yes,GHA
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,29,29,19,10,,,,,,Yes,NZL
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,30,30,,,30,0,,,Yes,Yes,MAC
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,30,30,30,0,,,,,,Yes,DZA
+Asia,East and South-East Asia,Japan,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,31,31,,,,,,,,20,JPN
+Africa,West and Central Africa,Ghana,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,31,31,27,4,31,0,,,Yes,Yes,GHA
+Europe,Western and Central Europe,Malta,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,32,32,19,13,32,0,,,Yes,Yes,MLT
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,32,32,27,5,,,,,,Yes,EST
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,32,32,27,5,,,,,,Yes,HUN
+Africa,Southern Africa,Namibia,ARQ2021,2020,Offences related to drug trafficking,Any Illicit drugs,32,32,31,1,32,,,,Yes,Yes,NAM
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,33,33,21,12,33,,,,Yes,Yes,MAC
+Americas,South America,Ecuador,HIST2019,2019,Offences related to drug trafficking,Opioids,33,33,27,6,,,,,,Yes,ECU
+Africa,West and Central Africa,Ghana,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,33,33,31,2,33,0,,,Yes,Yes,GHA
+Europe,Eastern Europe,Republic of Moldova,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,34,34,28,6,,,,,,Yes,MDA
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,34,34,29,5,34,0,,,,Yes,BRN
+Africa,West and Central Africa,Senegal,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,34,34,33,1,,,,,,Yes,SEN
+Africa,West and Central Africa,Senegal,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,34,34,33,1,,,,,,Yes,SEN
+Asia,East and South-East Asia,Myanmar,HIST2019,2019,Offences related to drug use and/or drug possession,Ketamine and phencyclidine-type substances,35,19,29,6,,,,,,,MMR
+Europe,Western and Central Europe,Luxembourg,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,35,35,31,4,28,7,0,,Yes,Yes,LUX
+Americas,South America,Bolivia (Plurinational State of),ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,35,35,32,3,26,9,0,,Yes,Yes,BOL
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,38,38,25,13,,,,,,Yes,NZL
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,38,38,33,5,,,,,,Yes,NZL
+Africa,West and Central Africa,Ghana,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,39,39,30,9,39,,,,Yes,Yes,GHA
+Europe,Western and Central Europe,Malta,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,39,39,32,7,36,3,0,,Yes,Yes,MLT
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,39,39,38,1,,,,,,Yes,HUN
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,41,41,,,41,,,,Yes,Yes,MAC
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,42,42,38,2,,,,,,Yes,CHN
+Americas,Central America,El Salvador,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,42,42,40,2,41,1,,,Yes,Yes,SLV
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug trafficking,Crack,43,43,35,8,,,,,,Yes,SLV
+Asia,East and South-East Asia,Indonesia,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,44,44,36,8,,,,,,Yes,IDN
+Europe,Western and Central Europe,Finland,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,44,44,38,6,44,0,,,Yes,Yes,FIN
+Africa,Southern Africa,Zambia,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,45,45,5,40,,,,,,Yes,ZMB
+Africa,East Africa,Kenya,HIST2019,2019,Offences related to drug trafficking,Opioids,45,45,29,15,,,,,,Yes,KEN
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug use and/or drug possession,Other stimulants,45,45,32,13,,,,,,Yes,NZL
+Europe,Western and Central Europe,Finland,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,45,45,42,3,45,0,,,Yes,Yes,FIN
+Africa,Southern Africa,Namibia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,46,46,42,4,,,,,Yes,Yes,NAM
+Africa,West and Central Africa,Togo,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,47,47,29,18,46,1,,,91,1,TGO
+Africa,North Africa,Algeria,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,47,47,47,,47,,,,Yes,Yes,DZA
+Africa,West and Central Africa,Ghana,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,48,48,38,10,48,,,,Yes,Yes,GHA
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug trafficking,Opioids,48,48,43,5,,,,,,Yes,LUX
+Asia,East and South-East Asia,Brunei Darussalam,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,49,49,48,1,49,0,,,Yes,Yes,BRN
+Americas,South America,Venezuela (Bolivarian Republic of),HIST2019,2019,Offences related to drug trafficking,ATS,50,50,38,12,,,,,,Yes,VEN
+Americas,South America,Ecuador,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,50,50,46,4,,,,,,Yes,ECU
+Europe,South-Eastern Europe,Bulgaria,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,51,51,41,10,51,,,,,Yes,BGR
+Africa,Southern Africa,Zambia,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,51,51,46,5,,,,,,Yes,ZMB
+Africa,North Africa,Algeria,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,53,53,53,0,53,0,,,Yes,Yes,DZA
+Americas,South America,Venezuela (Bolivarian Republic of),ARQ2023,2023,Other drug-related offences,Any Illicit drugs,53,53,53,0,53,0,0,,Yes,Yes,VEN
+Africa,North Africa,Algeria,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,54,54,54,,48,6,,,Yes,Yes,DZA
+Americas,Central America,El Salvador,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,55,55,53,2,45,10,,,Yes,Yes,SLV
+Americas,South America,Bolivia (Plurinational State of),ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,56,54,40,7,54,2,9,,Yes,Yes,BOL
+Asia,Near and Middle East/ South-West Asia,Saudi Arabia,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,57,57,53,4,57,0,0,,Yes,Yes,SAU
+Europe,Western and Central Europe,Malta,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,58,58,48,10,55,3,,,Yes,Yes,MLT
+Europe,Western and Central Europe,Switzerland,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,58,58,50,8,51,7,0,,Yes,Yes,CHE
+Europe,Western and Central Europe,Switzerland,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,58,58,54,4,52,6,0,,Yes,Yes,CHE
+Europe,Western and Central Europe,Finland,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,59,59,47,12,58,1,,,Yes,Yes,FIN
+Europe,South-Eastern Europe,Serbia,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,59,59,53,6,54,5,,,Yes,Yes,SRB
+Asia,East and South-East Asia,Brunei Darussalam,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,61,61,50,11,61,,,,20 and above,19 and below,BRN
+Europe,Western and Central Europe,Finland,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,61,61,52,9,61,0,,,Yes,Yes,FIN
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,61,61,55,6,,,,,,under 16,CYP
+Americas,Central America,El Salvador,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,61,61,57,4,58,3,,,Yes,Yes,SLV
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,63,63,54,9,,,,,,under 16,CYP
+Europe,Western and Central Europe,Latvia,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,63,63,55,8,62,1,,,Yes,Yes,LVA
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug trafficking,ATS,63,63,56,7,,,,,,Yes,PRT
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,63,63,57,6,,,,,,Yes,LUX
+Africa,West and Central Africa,Togo,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,64,9,9,0,60,4,,,Yes,Yes,TGO
+Americas,Central America,Guatemala,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,64,64,59,5,,,,,,Yes,GTM
+Americas,South America,Bolivia (Plurinational State of),ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,64,64,60,4,61,3,0,,Yes,Yes,BOL
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug use and/or drug possession,Other NPS,65,65,58,7,,,,,,Yes,HUN
+Europe,Eastern Europe,Belarus,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,66,66,62,4,66,0,,,Yes,Yes,BLR
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,66,66,64,2,,,,,,Yes,EST
+Africa,North Africa,Algeria,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,66,66,66,0,66,0,,,Yes,Yes,DZA
+Asia,East and South-East Asia,"China, Macao SAR",HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,67,67,50,17,67,,,,,16,MAC
+Africa,West and Central Africa,Chad,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,68,68,61,7,68,,,,Yes,Yes,TCD
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug use and/or drug possession,Sedatives and tranquillizers,69,69,50,19,,,,,,Yes,NZL
+Asia,East and South-East Asia,Brunei Darussalam,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,69,69,54,15,69,0,0,,Yes,Yes,BRN
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,69,69,61,8,,,,,,Yes,CZE
+Europe,South-Eastern Europe,Serbia,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,70,70,,,61,9,,,Yes,Yes,SRB
+Asia,East and South-East Asia,Brunei Darussalam,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,70,70,58,12,70,,,,Yes,Yes,BRN
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug trafficking,Opioids,70,70,62,8,,,,,,Yes,PRT
+Europe,Western and Central Europe,Gibraltar,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,71,38,34,4,71,0,,,Yes,Yes,GIB
+Europe,South-Eastern Europe,Serbia,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,72,72,59,6,58,7,,,Yes,Yes,SRB
+Africa,West and Central Africa,Togo,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,73,73,61,12,73,,,,Yes,Yes,TGO
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,73,73,68,5,,,,,,Yes,EST
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,73,73,73,,,,,,,Yes,EST
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,74,74,,,74,,,,Yes,Yes,MAC
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,74,74,60,14,,,,,,Yes,SLV
+Europe,Eastern Europe,Belarus,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,74,74,65,9,73,1,,,Yes,Yes,BLR
+Europe,South-Eastern Europe,Serbia,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,75,75,67,8,68,7,,,Yes,Yes,SRB
+Asia,Central Asia and Transcaucasia,Tajikistan,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,75,75,75,,75,,,,Yes,Yes,TJK
+Americas,Central America,Honduras,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,76,76,69,7,70,6,0,,Yes,Yes,HND
+Americas,South America,Bolivia (Plurinational State of),ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,77,77,69,7,65,12,1,,Yes,Yes,BOL
+Europe,South-Eastern Europe,Bosnia and Herzegovina,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,78,78,,,,,,,Yes,Yes,BIH
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug use and/or drug possession,Ketamine and phencyclidine-type substances,78,78,58,20,71,7,,,,21,HKG
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug use and/or drug possession,Sedatives and tranquillizers,78,78,70,8,,,,,,Yes,CHN
+Europe,South-Eastern Europe,North Macedonia,HIST2019,2019,Offences related to drug trafficking,ATS,78,78,74,4,,,,,,Yes,MKD
+Africa,West and Central Africa,Togo,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,78,78,75,3,78,,,,,Yes,TGO
+Asia,Central Asia and Transcaucasia,Armenia,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,79,79,79,0,79,0,,,Yes,Yes,ARM
+Asia,East and South-East Asia,Japan,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,80,80,,,,,,,,20,JPN
+Asia,Central Asia and Transcaucasia,Tajikistan,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,80,80,,,79,1,,,Yes,Yes,TJK
+Asia,Near and Middle East/ South-West Asia,Lebanon,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,85,85,84,1,,,,,,Yes,LBN
+Asia,Near and Middle East/ South-West Asia,State of Palestine,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,85,85,85,0,85,0,,,Yes,Yes,PSE
+Europe,Western and Central Europe,Andorra,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,86,86,79,7,86,0,,,Yes,Yes,AND
+Americas,Central America,Honduras,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,87,87,56,31,87,0,0,,Yes,Yes,HND
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,87,87,71,16,,,,,,under 16,CYP
+Asia,East and South-East Asia,Indonesia,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,88,88,,,,,,,Yes,Yes,IDN
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug trafficking,Opioids,89,89,69,20,,,,,,Yes,CZE
+Africa,East Africa,Kenya,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,90,90,,,,,,,Yes,Yes,KEN
+Europe,Western and Central Europe,Italy,HIST2019,2019,Offences related to drug trafficking,Ketamine and phencyclidine-type substances,90,90,76,14,,,,,,,ITA
+Europe,Western and Central Europe,Malta,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,90,90,76,14,90,0,0,,Yes,Yes,MLT
+Asia,Central Asia and Transcaucasia,Tajikistan,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,90,90,90,,90,,,,Yes,Yes,TJK
+Asia,Central Asia and Transcaucasia,Tajikistan,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,91,91,88,3,90,,,,Yes,Yes,TJK
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,92,92,,,91,1,,,Yes,Yes,MAC
+Africa,Southern Africa,Angola,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,92,92,89,3,87,5,0,,Yes,Yes,AGO
+Asia,Central Asia and Transcaucasia,Tajikistan,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,93,93,,,93,,,,Yes,Yes,TJK
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,93,93,65,28,,,,,,Yes,NZL
+Asia,Near and Middle East/ South-West Asia,Lebanon,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,94,94,93,1,,,,,,Yes,LBN
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,96,96,91,5,,,,,,Yes,SLV
+Africa,Southern Africa,Zambia,HIST2019,2019,Offences related to drug trafficking,Opioids,96,96,91,5,,,,,,Yes,ZMB
+Europe,South-Eastern Europe,North Macedonia,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,97,97,92,5,,,,,,Yes,MKD
+Europe,Eastern Europe,Belarus,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,98,98,86,11,,2,,,Yes,Yes,BLR
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,100,100,,,100,,,,Yes,Yes,MAC
+Asia,Near and Middle East/ South-West Asia,State of Palestine,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,100,100,100,0,100,0,,,Yes,Yes,PSE
+Europe,Eastern Europe,Republic of Moldova,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,102,102,88,14,100,2,,,Yes,Yes,MDA
+Europe,Western and Central Europe,France,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,105,105,,,105,,,,,Yes,FRA
+Africa,Southern Africa,Angola,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,105,105,102,3,100,5,0,,Yes,Yes,AGO
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,106,106,102,4,,,,,,Yes,DZA
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug use and/or drug possession,Cocaine-type,107,107,93,14,95,12,,,,21,HKG
+Americas,South America,Uruguay,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,108,107,90,18,105,0,0,,Yes,Yes,URY
+Europe,South-Eastern Europe,North Macedonia,HIST2019,2019,Offences related to drug trafficking,Opioids,108,108,99,9,,,,,,Yes,MKD
+Africa,Southern Africa,Namibia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,108,108,100,8,108,0,,,Yes,Yes,NAM
+Europe,South-Eastern Europe,Bulgaria,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,109,71,14,57,109,0,,,Yes,18,BGR
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,109,109,89,15,,,,,,Yes,BEL
+Europe,Western and Central Europe,Slovenia,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,109,109,98,11,93,16,,,Yes,Yes,SVN
+Europe,Eastern Europe,Republic of Moldova,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,109,109,102,7,106,3,,,Yes,Yes,MDA
+Asia,East and South-East Asia,Philippines,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,109,109,104,5,109,,,,Yes,Yes,PHL
+Asia,Near and Middle East/ South-West Asia,State of Palestine,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,109,109,108,1,91,3,,,Yes,Yes,PSE
+Africa,West and Central Africa,Central African Republic,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,110,110,109,1,,,,,Yes,Yes,CAF
+Europe,Western and Central Europe,Slovenia,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,111,111,97,14,88,23,,,Yes,Yes,SVN
+Africa,West and Central Africa,Cameroon,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,112,,110,2,,,,,Yes,Yes,CMR
+Europe,Western and Central Europe,Slovenia,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,113,,99,14,91,22,,,Yes,Yes,SVN
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,114,114,98,16,,,,,,Yes,PRT
+Europe,Western and Central Europe,Malta,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,114,114,101,13,112,2,,,Yes,Yes,MLT
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug use and/or drug possession,Crack,114,114,105,9,,,,,,Yes,SLV
+Africa,Southern Africa,Zambia,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,115,115,110,5,,,,,,Yes,ZMB
+Europe,Western and Central Europe,Malta,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,117,117,96,21,117,,,,Yes,Yes,MLT
+Africa,Southern Africa,Namibia,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,117,117,110,7,,,,,Yes,Yes,NAM
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,118,118,112,6,,,,,,Yes,LUX
+Asia,East and South-East Asia,"China, Macao SAR",ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,119,119,86,33,113,6,,,Yes,Yes,MAC
+Africa,Southern Africa,Zambia,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,120,120,117,3,120,0,,,Yes,Yes,ZMB
+Americas,Central America,Panama,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,120,120,120,,120,,,,,Yes,PAN
+Asia,Central Asia and Transcaucasia,Tajikistan,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,121,121,121,,121,,,,Yes,Yes,TJK
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,122,122,116,6,,,,,,Yes,CZE
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug trafficking,Heroin,126,126,103,23,122,4,,,,21,HKG
+Americas,Central America,Guatemala,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,126,126,107,19,,,,,,Yes,GTM
+Africa,West and Central Africa,Cameroon,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,127,67,66,61,,,,,Yes,Yes,CMR
+Africa,Southern Africa,South Africa,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,129,,119,10,66,,,,Yes,Yes,ZAF
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug trafficking,ATS,131,131,115,16,,,,,,Yes,EST
+Asia,Near and Middle East/ South-West Asia,State of Palestine,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,132,132,132,,,,,,Yes,Yes,PSE
+Asia,Central Asia and Transcaucasia,Armenia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,133,133,119,14,130,3,,,,Yes,ARM
+Asia,South Asia,Sri Lanka,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,133,133,129,4,,,,,Yes,Yes,LKA
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug trafficking,Other substances not under int. control,134,134,110,22,,,,,,Yes,BEL
+Asia,Central Asia and Transcaucasia,Armenia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,134,134,123,11,134,0,,,Yes,Yes,ARM
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug use and/or drug possession,Non-specified,135,135,109,26,,,,,,Yes,NZL
+Africa,Southern Africa,Zambia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,135,135,133,2,114,21,,,Yes,Yes,ZMB
+Europe,Western and Central Europe,Iceland,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,139,139,110,29,139,0,,,,Yes,ISL
+Africa,Southern Africa,South Africa,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,140,,,,140,,,,Yes,Yes,ZAF
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug trafficking,ATS,140,140,112,28,,,,,,Yes,ARG
+Europe,Eastern Europe,Republic of Moldova,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,141,141,133,8,137,4,,,Yes,Yes,MDA
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,141,141,137,4,,,,,,Yes,GIB
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug trafficking,Non-specified,142,142,119,23,,,,,,Yes,NZL
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,143,143,121,21,,,,,,Yes,BEL
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug use and/or drug possession,Hallucinogens,145,145,,,,,,,,Yes,TUR
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,146,146,117,29,,,,,,Yes,CZE
+Americas,Caribbean,Haiti,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,146,146,129,17,,,,,Yes,Yes,HTI
+Africa,West and Central Africa,Togo,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,147,147,145,2,126,21,,,Yes,Yes,TGO
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug use and/or drug possession,Heroin,148,148,127,21,147,1,,,,21,HKG
+Asia,East and South-East Asia,"China, Macao SAR",HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,149,149,122,27,145,4,,,,16,MAC
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,150,150,117,25,,,,,,Yes,AUS
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,150,150,146,4,,,,,,Yes,LUX
+Americas,Central America,Costa Rica,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,154,154,110,42,154,0,2,,Yes,Yes,CRI
+Europe,Western and Central Europe,Gibraltar,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,154,154,143,11,132,22,,,,Yes,GIB
+Europe,South-Eastern Europe,Romania,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,155,155,143,12,154,1,,,,Yes,ROU
+Africa,Southern Africa,Mozambique,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,157,157,148,9,,,,,Yes,Yes,MOZ
+Europe,South-Eastern Europe,Bulgaria,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,157,157,153,4,157,0,,,Yes,Yes,BGR
+Europe,Western and Central Europe,Malta,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,159,159,136,23,152,7,,,Yes,Yes,MLT
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Other substances not under int. control,159,159,156,3,,,,,,Yes,MAR
+Europe,South-Eastern Europe,Albania,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,159,159,157,2,159,0,,,,Yes,ALB
+Africa,North Africa,Tunisia,ARQ2022,2021,Other drug-related offences,Any Illicit drugs,160,160,134,26,160,0,,,Yes,Yes,TUN
+Africa,West and Central Africa,Gambia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,161,161,110,0,110,0,,,Yes,Yes,GMB
+Europe,Western and Central Europe,Gibraltar,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,161,161,143,18,141,20,,,Yes,Yes,GIB
+Europe,Western and Central Europe,Andorra,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,162,162,141,21,162,0,0,,Yes,Yes,AND
+Americas,South America,Uruguay,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,162,162,144,18,137,9,,,Yes,Yes,URY
+Europe,South-Eastern Europe,Bulgaria,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,164,164,158,6,164,0,,,Yes,Yes,BGR
+Europe,Western and Central Europe,Malta,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,166,166,138,28,156,10,,,Yes,Yes,MLT
+Europe,Eastern Europe,Republic of Moldova,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,166,166,151,15,155,11,0,,Yes,Yes,MDA
+Europe,Western and Central Europe,Switzerland,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,168,168,146,22,147,21,0,,Yes,Yes,CHE
+Americas,Central America,Costa Rica,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,170,170,64,9,170,0,97,,Yes,Yes,CRI
+Americas,South America,Suriname,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,172,172,142,30,,,,,Yes,Yes,SUR
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,176,176,154,22,,,,,,Yes,HUN
+Asia,Near and Middle East/ South-West Asia,State of Palestine,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,176,176,176,,,,,,Yes,Yes,PSE
+Europe,Western and Central Europe,Gibraltar,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,178,178,,,176,2,,,Yes,Yes,GIB
+Europe,Eastern Europe,Republic of Moldova,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,178,178,163,15,174,4,,,Yes,Yes,MDA
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,179,179,178,1,,,,,,Yes,EST
+Africa,Southern Africa,Namibia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,180,180,171,9,180,0,,,Yes,Yes,NAM
+Africa,West and Central Africa,Mali,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,181,181,150,31,,,,,Yes,Yes,MLI
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,181,181,168,13,,,,,,under 16,CYP
+Africa,West and Central Africa,Cameroon,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,182,182,182,,,,,,Yes,Yes,CMR
+Europe,Western and Central Europe,Cyprus,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,183,183,176,7,172,11,,,Yes,Yes,CYP
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug trafficking,Ketamine and phencyclidine-type substances,187,187,140,47,148,39,,,,21,HKG
+Europe,Western and Central Europe,Luxembourg,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,187,187,166,21,175,11,0,,Yes,Yes,LUX
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug use and/or drug possession,Other substances not under int. control,187,187,167,20,,,,,,Yes,HUN
+Europe,Western and Central Europe,Italy,HIST2019,2019,Offences related to drug trafficking,ATS,188,188,164,24,,,,,,,ITA
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug trafficking,Cannabis-type,188,188,177,11,152,36,,,,21,HKG
+Europe,Western and Central Europe,Italy,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,190,190,163,27,,,,,,,ITA
+Americas,Central America,Guatemala,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,190,190,166,24,189,1,,,,Yes,GTM
+Asia,Near and Middle East/ South-West Asia,Lebanon,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,193,139,191,2,,,,,,Yes,LBN
+Europe,Western and Central Europe,Gibraltar,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,193,193,151,42,163,30,,,Yes,Yes,GIB
+Africa,West and Central Africa,Gambia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,193,193,183,10,189,4,,,Yes,Yes,GMB
+Americas,Central America,Guatemala,HIST2019,2019,Offences related to drug use and/or drug possession,Crack,196,196,160,36,,,,,,Yes,GTM
+Asia,South Asia,India,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,199,199,199,0,,,,,,Yes,IND
+Europe,Western and Central Europe,Poland,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,200,200,194,6,198,2,,,17,17,POL
+Europe,Western and Central Europe,Liechtenstein,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,202,202,166,36,137,65,,,,Yes,LIE
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug use and/or drug possession,Cannabis-type,202,202,182,20,157,45,,,,21,HKG
+Africa,Southern Africa,Zambia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,203,,,,203,,,,Yes,Yes,ZMB
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug use and/or drug possession,Methamphetamine,204,204,161,43,198,6,,,,21,HKG
+Asia,East and South-East Asia,Japan,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,205,205,,,,,,,,20,JPN
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug trafficking,Hallucinogens,206,206,,,,,,,,Yes,TUR
+Africa,West and Central Africa,Central African Republic,ARQ2020,2022,Offences related to drug trafficking,Any Illicit drugs,210,210,208,2,,,,,Yes,Yes,CAF
+Africa,West and Central Africa,Central African Republic,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,210,210,208,2,,,,,Yes,Yes,CAF
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,211,211,201,10,,,,,,Yes,DZA
+Europe,Western and Central Europe,Luxembourg,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,213,213,201,10,209,3,2,,Yes,Yes,LUX
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,215,215,206,9,,,,,,Yes,MAR
+Asia,Near and Middle East/ South-West Asia,State of Palestine,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,217,217,215,2,174,5,,,Yes,Yes,PSE
+Americas,Central America,Panama,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,218,218,200,18,218,,,,Yes,Yes,PAN
+Americas,South America,Uruguay,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,222,222,190,31,203,19,0,,Yes,Yes,URY
+Americas,South America,Uruguay,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,222,222,195,27,220,2,0,,Yes,Yes,URY
+Africa,Southern Africa,South Africa,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,224,129,,,224,,,,Yes,Yes,ZAF
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug use and/or drug possession,Multiple Drugs,225,225,193,32,,,,,,Yes,CZE
+Europe,South-Eastern Europe,Albania,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,225,225,219,6,221,3,,,Yes,Yes,ALB
+Europe,Western and Central Europe,Luxembourg,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,230,230,219,10,222,7,1,,Yes,Yes,LUX
+Europe,Eastern Europe,Ukraine,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,234,,,,234,0,,,Yes,Yes,UKR
+Africa,Southern Africa,Zambia,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,241,241,,,,,,,Yes,Yes,ZMB
+Europe,Western and Central Europe,Andorra,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,241,241,226,15,241,,,,Yes,Yes,AND
+Europe,Western and Central Europe,Cyprus,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,241,241,234,7,230,11,,,Yes,Yes,CYP
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug trafficking,ATS,244,244,211,33,,,,,,Yes,HUN
+Americas,South America,Colombia,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,247,247,234,13,245,2,,,Yes,Yes,COL
+Europe,Western and Central Europe,Cyprus,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,249,249,173,76,178,5,,,Yes,Yes,CYP
+Americas,Central America,Panama,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,256,256,134,6,,,116,,Yes,Yes,PAN
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug trafficking,Multiple Drugs,256,256,223,33,,,,,,Yes,CZE
+Americas,Central America,Honduras,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,256,256,233,22,242,14,1,,Yes,Yes,HND
+Europe,Western and Central Europe,Poland,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,256,256,237,19,256,0,,,17,17,POL
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug trafficking,Hallucinogens,260,260,207,53,,,,,,Yes,ARG
+Asia,South Asia,Bhutan,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,260,260,239,21,256,4,,,Yes,Yes,BTN
+Americas,South America,Chile,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,265,3,115,98,3,262,3,,Yes,Yes,CHL
+Europe,Western and Central Europe,Cyprus,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,265,265,171,5,250,15,,,Yes,Yes,CYP
+Americas,South America,Peru,ARQ2021,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,268,249,230,19,249,19,0,,Yes,Yes,PER
+Europe,Western and Central Europe,Luxembourg,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,277,249,10,4,246,13,263,,Yes,Yes,LUX
+Europe,Western and Central Europe,Poland,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,277,267,255,22,266,1,,,17,17,POL
+Europe,South-Eastern Europe,Bulgaria,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,284,284,281,3,284,0,,,Yes,Yes,BGR
+Americas,South America,Venezuela (Bolivarian Republic of),ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,285,285,285,0,285,0,0,,Yes,Yes,VEN
+Europe,Western and Central Europe,Switzerland,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,287,287,267,20,269,18,0,,Yes,Yes,CHE
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,289,289,259,30,282,7,,,,under 16,CYP
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,289,289,276,13,274,15,,,,Yes,LUX
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,291,291,267,24,,,,,,Yes,MAR
+Asia,Near and Middle East/ South-West Asia,Oman,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,292,292,287,5,,,,,Yes,Yes,OMN
+Asia,Near and Middle East/ South-West Asia,Oman,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,296,296,293,3,,,,,Yes,Yes,OMN
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug trafficking,Other substances not under int. control,298,298,233,65,,,,,,Yes,AUS
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,298,298,274,24,,,,,,Yes,EST
+Asia,Central Asia and Transcaucasia,Kazakhstan,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,300,300,276,20,296,4,,,Yes,Yes,KAZ
+Europe,Western and Central Europe,Denmark,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,301,301,,,,,,,Yes,Yes,DNK
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug use and/or drug possession,Other substances not under int. control,303,303,234,61,,,,,,Yes,BEL
+Americas,Central America,Costa Rica,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,309,309,247,51,306,3,11,,Yes,Yes,CRI
+Americas,Central America,Guatemala,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,312,,,,299,13,,,Yes,Yes,GTM
+Americas,Central America,Guatemala,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,315,315,272,43,,,,,,Yes,GTM
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Other substances not under int. control,315,315,315,0,,,,,,Yes,MAR
+Americas,South America,Colombia,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,324,324,304,20,0,324,,,Yes,Yes,COL
+Asia,East and South-East Asia,Japan,HIST2019,2019,Offences related to drug trafficking,ATS,333,333,,,,,,,,20,JPN
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug trafficking,Cocaine-type,335,335,279,56,274,61,,,,21,HKG
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,335,335,303,32,,,,,,Yes,PRT
+Americas,South America,Paraguay,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,337,337,274,63,293,11,,,Yes,Yes,PRY
+Asia,Near and Middle East/ South-West Asia,Lebanon,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,337,337,327,10,,,,,,Yes,LBN
+Americas,Central America,Nicaragua,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,346,346,286,60,339,7,,,Yes,Yes,NIC
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,348,348,347,1,,,,,,Yes,MAR
+Asia,Central Asia and Transcaucasia,Armenia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,351,351,345,6,345,6,,,Yes,Yes,ARM
+Africa,West and Central Africa,Senegal,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,352,352,346,6,,,,,,Yes,SEN
+Africa,West and Central Africa,Senegal,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,352,352,346,6,,,,,,Yes,SEN
+Asia,Central Asia and Transcaucasia,Armenia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,354,354,338,16,347,7,,,,Yes,ARM
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,355,354,300,37,337,18,,,,Yes,EST
+Europe,Western and Central Europe,Greece,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,359,359,,,,,,,,Yes,GRC
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug trafficking,Methamphetamine,362,362,270,92,334,28,,,,21,HKG
+Africa,West and Central Africa,Togo,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,368,272,258,14,358,10,,,Yes,Yes,TGO
+Africa,West and Central Africa,Togo,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,370,370,,11,363,7,,,,Yes,TGO
+Africa,North Africa,Egypt,HIST2019,2019,Offences related to drug trafficking,Opioids,377,377,,,,,,,,,EGY
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,377,377,329,48,,,,,,Yes,CHN
+Europe,Western and Central Europe,Estonia,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,380,89,77,12,136,244,,,Yes,Yes,EST
+Americas,North America,Canada,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,381,381,322,59,320,61,,,Yes,12 to 17,CAN
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,382,382,362,20,,,,,,Yes,MAR
+Asia,Central Asia and Transcaucasia,Armenia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,382,382,365,17,375,7,,,Yes,Yes,ARM
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,385,385,286,99,,,,,,Yes,PRT
+Asia,Central Asia and Transcaucasia,Kazakhstan,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,389,389,379,10,389,0,,,Yes,Yes,KAZ
+Americas,Central America,Costa Rica,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,391,391,177,48,390,1,166,,Yes,Yes,CRI
+Europe,South-Eastern Europe,North Macedonia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,392,392,368,24,384,8,,,Yes,Yes,MKD
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug trafficking,Other NPS,393,393,313,80,,,,,,Yes,HUN
+Asia,Near and Middle East/ South-West Asia,Qatar,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,394,394,389,5,394,,,,Yes,Yes,QAT
+Europe,Eastern Europe,Belarus,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,397,397,356,41,378,19,,,Yes,Yes,BLR
+Europe,Western and Central Europe,France,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,399,,,190,,399,,,Yes,Yes,FRA
+Europe,South-Eastern Europe,Bosnia and Herzegovina,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,402,402,,,,,,,Yes,Yes,BIH
+Americas,South America,Colombia,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,403,403,385,18,400,3,,,Yes,Yes,COL
+Americas,Central America,Guatemala,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,405,398,320,74,398,7,4,,Yes,Yes,GTM
+Asia,South Asia,India,HIST2019,2019,Offences related to drug trafficking,ATS,414,414,413,1,,,,,,Yes,IND
+Americas,North America,Mexico,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,415,415,358,51,,,6,,Yes,Yes,MEX
+Americas,Caribbean,Trinidad and Tobago,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,418,418,376,42,379,9,,,Yes,Yes,TTO
+Americas,South America,Bolivia (Plurinational State of),HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,421,421,319,102,,,,,,Yes,BOL
+Americas,South America,Colombia,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,424,424,397,27,422,2,,,Yes,Yes,COL
+Africa,West and Central Africa,Senegal,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,431,431,422,9,431,0,,,,Yes,SEN
+Africa,West and Central Africa,Senegal,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,431,431,422,9,431,0,,,,Yes,SEN
+Americas,North America,Canada,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,433,433,371,62,373,60,,,Yes,12 to 17,CAN
+Asia,Near and Middle East/ South-West Asia,Qatar,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,442,442,,,442,,,,Yes,Yes,QAT
+Africa,West and Central Africa,Burkina Faso,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,450,450,447,3,,,,,Yes,Yes,BFA
+Europe,Eastern Europe,Republic of Moldova,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,453,453,425,28,445,8,,,Yes,Yes,MDA
+Europe,Eastern Europe,Republic of Moldova,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,454,454,429,25,442,12,,,Yes,Yes,MDA
+Europe,South-Eastern Europe,Bosnia and Herzegovina,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,474,474,460,14,463,11,,,Yes,Yes,BIH
+Americas,South America,Ecuador,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,487,487,451,36,,,,,Yes,Yes,ECU
+Asia,Central Asia and Transcaucasia,Armenia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,490,490,469,21,486,4,,,Yes,Yes,ARM
+Americas,South America,Uruguay,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,491,491,392,99,281,9,,,Yes,Yes,URY
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug use and/or drug possession,Ketamine and phencyclidine-type substances,495,495,435,60,,,,,,Yes,CHN
+Europe,Western and Central Europe,Latvia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,496,496,432,64,477,19,,,,Yes,LVA
+Asia,East and South-East Asia,Japan,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,498,498,,,,,,,,20,JPN
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,503,503,357,146,,,,,,Yes,LUX
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,505,505,466,39,,,,,,Yes,HUN
+Americas,Central America,El Salvador,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,506,506,446,60,480,26,,,Yes,Yes,SLV
+Asia,Near and Middle East/ South-West Asia,Iraq,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,507,507,499,8,489,18,,,Yes,Yes,IRQ
+Americas,South America,Bolivia (Plurinational State of),HIST2019,2019,Offences related to drug trafficking,Cannabis-type,512,512,432,80,,,,,,Yes,BOL
+Asia,East and South-East Asia,Myanmar,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,514,292,443,71,,,,,,,MMR
+Europe,Eastern Europe,Belarus,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,519,519,511,8,495,24,,,Yes,Yes,BLR
+Europe,Eastern Europe,Republic of Moldova,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,522,522,490,32,505,17,,,Yes,Yes,MDA
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug trafficking,Non-specified,524,524,447,77,,,,,,Yes,PRT
+Asia,East and South-East Asia,Brunei Darussalam,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,529,529,436,93,505,24,,,20 and above,19 and below,BRN
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug use and/or drug possession,Non-specified,534,534,483,51,,,,,,Yes,PRT
+Europe,South-Eastern Europe,North Macedonia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,534,534,513,21,504,30,,,,Yes,MKD
+Africa,East Africa,Kenya,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,536,536,,,,,,,Yes,Yes,KEN
+Europe,Eastern Europe,Republic of Moldova,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,543,543,512,31,535,8,0,,Yes,Yes,MDA
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,546,546,536,10,,,,,,Yes,MAR
+Americas,Central America,Honduras,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,553,553,515,38,521,32,0,,Yes,Yes,HND
+Americas,South America,Ecuador,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,556,556,509,47,,,,,,Yes,ECU
+Americas,Caribbean,Trinidad and Tobago,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,560,560,505,55,,,,,Yes,Yes,TTO
+Asia,Central Asia and Transcaucasia,Tajikistan,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,563,563,,,561,2,,,Yes,Yes,TJK
+Asia,Central Asia and Transcaucasia,Tajikistan,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,566,503,548,15,563,3,,,Yes,Yes,TJK
+Africa,West and Central Africa,Burkina Faso,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,572,572,568,4,,,,,Yes,Yes,BFA
+Asia,East and South-East Asia,Brunei Darussalam,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,573,573,472,101,573,0,0,,Yes,Yes,BRN
+Europe,Western and Central Europe,Lithuania,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,576,576,486,90,542,34,,,,Yes,LTU
+Europe,Western and Central Europe,Estonia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,580,580,520,60,455,25,,,Yes,Yes,EST
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,580,580,560,20,,,,,,Yes,MAR
+Europe,Western and Central Europe,Gibraltar,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,594,510,478,32,562,32,,,Yes,Yes,GIB
+Americas,North America,Mexico,HIST2019,2019,Offences related to drug trafficking,Opioids,594,594,545,49,,,,,,Yes,MEX
+Europe,Western and Central Europe,Slovakia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,598,591,,,584,14,,,Yes,Yes,SVK
+Europe,South-Eastern Europe,North Macedonia,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,599,599,585,14,,,,,,Yes,MKD
+Africa,West and Central Africa,Gambia,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,613,613,538,23,528,26,,,Yes,Yes,GMB
+Europe,Western and Central Europe,Iceland,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,616,616,503,112,602,14,1,,Yes,Yes,ISL
+Asia,Central Asia and Transcaucasia,Tajikistan,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,620,619,600,,619,1,,,Yes,Yes,TJK
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,621,621,518,103,,,,,,Yes,BRN
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,626,626,611,15,,,,,,Yes,EST
+Asia,Near and Middle East/ South-West Asia,Lebanon,HIST2019,2019,Offences related to drug use and/or drug possession,Multiple Drugs,629,629,616,13,,,,,,Yes,LBN
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,632,632,560,72,,,,,,Yes,PRT
+Europe,Western and Central Europe,Latvia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,636,536,561,75,506,30,,,Yes,Yes,LVA
+Americas,South America,Ecuador,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,639,639,582,57,636,3,,,,Yes,ECU
+Americas,North America,Canada,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,641,641,545,96,588,53,,,Yes,12 to 17,CAN
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,642,642,535,107,,,,,,,BRN
+Africa,West and Central Africa,Gambia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,650,650,634,16,640,10,,,Yes,Yes,GMB
+Europe,Western and Central Europe,Latvia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,662,662,588,74,590,72,,,Yes,Yes,LVA
+Europe,Western and Central Europe,Slovakia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,662,662,588,74,635,27,,,,Yes,SVK
+Europe,South-Eastern Europe,Romania,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,664,664,547,117,655,9,,,,Yes,ROU
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,674,674,559,115,,,,,,,BRN
+Europe,Western and Central Europe,Slovakia,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,676,676,,,,,,,Yes,Yes,SVK
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,687,687,51,136,,,,,,Yes,LUX
+Asia,East and South-East Asia,Brunei Darussalam,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,693,693,576,117,690,3,,,Yes,Yes,BRN
+Europe,Eastern Europe,Belarus,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,695,695,644,51,664,31,,,,Yes,BLR
+Asia,East and South-East Asia,Brunei Darussalam,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,698,698,579,119,663,35,,,,Yes,BRN
+Europe,Western and Central Europe,Cyprus,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,700,700,615,85,633,67,,,Yes,Yes,CYP
+Americas,South America,Bolivia (Plurinational State of),ARQ2022,2022,Other drug-related offences,Any Illicit drugs,704,704,454,151,675,29,99,,Yes,Yes,BOL
+Americas,Central America,Nicaragua,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,705,705,609,96,705,,,,Yes,Yes,NIC
+Americas,Central America,El Salvador,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,706,706,654,52,648,58,,,Yes,Yes,SLV
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,717,717,672,45,,,,,,under 16,CYP
+Europe,Western and Central Europe,Slovakia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,720,720,644,76,658,62,,,,Yes,SVK
+Europe,Western and Central Europe,Latvia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,730,730,631,99,684,46,,,Yes,Yes,LVA
+Europe,Eastern Europe,Republic of Moldova,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,737,737,692,45,724,13,,,,Yes,MDA
+Europe,Western and Central Europe,Slovakia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,739,739,,,713,26,,,Yes,Yes,SVK
+Americas,South America,Bolivia (Plurinational State of),ARQ2020,2020,Other drug-related offences,Any Illicit drugs,746,746,564,182,737,9,0,,Yes,Yes,BOL
+Europe,Western and Central Europe,Slovakia,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,755,700,,,729,26,,,Yes,Yes,SVK
+Europe,Western and Central Europe,United Kingdom,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,771,771,,,,,,2020/21 financial year,Yes,Yes,GBR
+Asia,Central Asia and Transcaucasia,Tajikistan,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,773,773,759,14,772,1,,,,,TJK
+Europe,Western and Central Europe,Latvia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,777,777,691,86,722,55,,,Yes,Yes,LVA
+Americas,Central America,Guatemala,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,781,,,,767,14,,,Yes,Yes,GTM
+Africa,Southern Africa,Mozambique,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,784,784,751,33,,,,,Yes,Yes,MOZ
+Europe,Western and Central Europe,Slovakia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,787,787,,,766,21,,,Yes,Yes,SVK
+Asia,South Asia,Bhutan,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,788,788,734,54,663,125,,,Yes,Yes,BTN
+Europe,Western and Central Europe,Cyprus,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,802,713,702,100,646,67,,,Yes,Yes,CYP
+Europe,Eastern Europe,Belarus,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,802,802,704,98,709,93,,,Yes,Yes,BLR
+Europe,Western and Central Europe,Slovakia,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,820,820,,,282,3,,,Yes,Yes,SVK
+Asia,Central Asia and Transcaucasia,Kazakhstan,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,821,821,731,90,815,6,,,Yes,Yes,KAZ
+Asia,East and South-East Asia,Brunei Darussalam,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,822,822,667,155,809,13,,,Yes,Yes,BRN
+Asia,Central Asia and Transcaucasia,Kyrgyzstan,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,825,825,805,20,816,9,,,Yes,Yes,KGZ
+Americas,South America,Uruguay,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,826,817,619,198,821,5,0,,Yes,Yes,URY
+Europe,Western and Central Europe,Cyprus,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,834,834,791,43,794,40,,,Yes,Yes,CYP
+Asia,Central Asia and Transcaucasia,Kyrgyzstan,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,835,835,817,18,830,5,,,Yes,Yes,KGZ
+Europe,Eastern Europe,Ukraine,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,839,839,,,839,0,,,Yes,Yes,UKR
+Americas,Central America,Panama,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,840,840,610,96,,,134,,Yes,Yes,PAN
+Europe,Western and Central Europe,Cyprus,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,846,846,829,17,431,85,,,Yes,Yes,CYP
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug trafficking,Opioids,851,851,670,181,,,,,,Yes,AUS
+Europe,South-Eastern Europe,North Macedonia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,853,853,811,42,835,18,,,Yes,Yes,MKD
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,857,857,666,189,,,,,,Yes,AUS
+Europe,Western and Central Europe,Estonia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,860,669,597,72,591,269,,,Yes,Yes,EST
+Europe,Western and Central Europe,Latvia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,867,867,775,92,810,57,,,Yes,Yes,LVA
+Europe,Western and Central Europe,Ireland,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,872,872,777,94,753,119,1,,Yes,Yes,IRL
+Europe,Eastern Europe,Ukraine,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,876,876,536,340,876,0,,,Yes,Yes,UKR
+Asia,Near and Middle East/ South-West Asia,Qatar,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,878,878,,,878,,,,Yes,Yes,QAT
+Europe,Western and Central Europe,Iceland,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,881,881,734,144,846,35,3,,Yes,Yes,ISL
+Africa,West and Central Africa,Benin,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,890,890,717,73,,,,,Yes,Yes,BEN
+Europe,Western and Central Europe,Cyprus,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,891,891,822,69,839,52,,,,under 16,CYP
+Americas,Central America,El Salvador,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,893,893,801,92,862,31,,,Yes,Yes,SLV
+Asia,Central Asia and Transcaucasia,Armenia,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,893,893,853,40,889,4,,,Yes,Yes,ARM
+Africa,Southern Africa,Mozambique,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,894,894,859,35,,,,,Yes,Yes,MOZ
+Europe,Western and Central Europe,Slovakia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,896,896,,,,,,,Yes,Yes,SVK
+Americas,South America,Venezuela (Bolivarian Republic of),HIST2019,2019,Offences related to drug trafficking,Cocaine-type,902,902,775,127,,,,,,Yes,VEN
+Americas,North America,Mexico,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,903,903,886,17,,,,,,Yes,MEX
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug trafficking,Opioids,905,905,765,85,,,,,,Yes,BEL
+Asia,Central Asia and Transcaucasia,Kazakhstan,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,916,916,826,79,905,11,,,Yes,Yes,KAZ
+Africa,Southern Africa,Mozambique,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,923,421,410,11,900,23,,,Yes,Yes,MOZ
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug trafficking,Pharmaceutical opioids,938,938,753,185,,,,,,Yes,CHN
+Americas,Caribbean,Trinidad and Tobago,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,938,938,872,66,873,6,,,Yes,Yes,TTO
+Africa,Southern Africa,Mozambique,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,941,,,,908,33,,,Yes,Yes,MOZ
+Americas,South America,Bolivia (Plurinational State of),HIST2019,2019,Offences related to drug trafficking,Cocaine-type,943,943,727,216,,,,,,Yes,BOL
+Americas,Central America,Nicaragua,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,950,950,791,159,924,26,,,Yes,Yes,NIC
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug trafficking,ATS,971,971,748,223,,,,,,Yes,NZL
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug use and/or drug possession,Hallucinogens,985,985,894,91,,,,,,Yes,ARG
+Americas,Central America,Guatemala,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,991,991,814,177,453,42,,,Yes,Yes,GTM
+Americas,Central America,Costa Rica,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,992,992,855,137,,,,,Yes,Yes,CRI
+Europe,South-Eastern Europe,Croatia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,997,997,911,86,974,23,,,Yes,Yes,HRV
+Europe,South-Eastern Europe,North Macedonia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,1004,1004,961,43,985,19,,,,Yes,MKD
+Americas,Central America,Guatemala,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,1007,1000,788,199,1000,7,13,,Yes,Yes,GTM
+Europe,Western and Central Europe,Germany,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,1022,1022,802,220,807,215,,,21 and older,under 21,DEU
+Europe,South-Eastern Europe,Croatia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1031,1031,944,87,998,33,,,Yes,Yes,HRV
+Americas,Central America,El Salvador,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,1032,1032,953,79,965,67,,,Yes,Yes,SLV
+Americas,Central America,El Salvador,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1033,1033,964,69,968,65,,,Yes,Yes,SLV
+Americas,Central America,Costa Rica,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,1038,1038,882,156,1027,11,,,,Yes,CRI
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,1045,1045,877,112,,,,,,Yes,BEL
+Americas,South America,Uruguay,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1056,1056,770,286,1015,41,0,,Yes,Yes,URY
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,1061,1061,953,108,,,,,,Yes,CZE
+Europe,Western and Central Europe,Ireland,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,1063,1063,956,107,968,95,,,Yes,Yes,IRL
+Americas,Central America,Belize,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,1073,1073,927,146,1041,32,,,Yes,Yes,BLZ
+Europe,Western and Central Europe,Latvia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,1073,1073,944,129,1008,65,,,Yes,Yes,LVA
+Americas,Central America,Guatemala,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1074,,,,1072,2,,,Yes,Yes,GTM
+Americas,Central America,Guatemala,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,1075,1069,950,114,1069,6,5,,Yes,Yes,GTM
+Europe,Eastern Europe,Belarus,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,1085,1085,1001,84,1078,7,,,Yes,Yes,BLR
+Europe,Western and Central Europe,Greece,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,1092,1092,,,,,,,,Yes,GRC
+Americas,Central America,Panama,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1096,1096,960,72,1096,,64,,Yes,Yes,PAN
+Africa,East Africa,Mauritius,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,1123,1123,1049,74,1117,6,,,Yes,Yes,MUS
+Asia,Near and Middle East/ South-West Asia,Lebanon,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,1140,1140,1140,,,,,,,,LBN
+Europe,South-Eastern Europe,Croatia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,1142,1142,1011,90,1095,47,,,,Yes,HRV
+Europe,South-Eastern Europe,Croatia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1149,1149,1074,75,1117,32,,,Yes,Yes,HRV
+Americas,Central America,Guatemala,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,1152,,,,1134,18,,,Yes,Yes,GTM
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,1153,1153,986,167,1070,83,,,,21,HKG
+Europe,Western and Central Europe,Sweden,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,1165,1165,1002,152,1130,33,11,,Yes,Yes,SWE
+Americas,South America,Venezuela (Bolivarian Republic of),HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,1170,1170,,,,,,,,Yes,VEN
+Europe,Western and Central Europe,Ireland,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,1177,1177,889,288,1083,94,,,Yes,Yes,IRL
+Europe,Western and Central Europe,Latvia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,1194,1194,1030,164,1149,45,,,,Yes,LVA
+Asia,Near and Middle East/ South-West Asia,Lebanon,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,1202,1202,1186,16,,,,,Yes,Yes,LBN
+Americas,North America,Mexico,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1212,1212,1144,68,1167,42,0,,Yes,Yes,MEX
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,1232,1232,1071,161,1180,52,,,,Yes,HUN
+Europe,Western and Central Europe,Iceland,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,1238,1238,1026,212,1207,31,,,,Yes,ISL
+Americas,South America,Bolivia (Plurinational State of),ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1243,1243,981,262,1235,8,0,,Yes,Yes,BOL
+Europe,Western and Central Europe,Sweden,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1245,1245,1073,151,1213,32,21,,Yes,Yes,SWE
+Asia,East and South-East Asia,"China, Hong Kong SAR",HIST2020,2019,Offences related to drug trafficking,Any Illicit drugs,1246,1246,1011,235,1068,178,,,,21,HKG
+Asia,Near and Middle East/ South-West Asia,Iraq,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,1248,624,624,624,624,0,,,Yes,Yes,IRQ
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,1269,1269,1159,110,,,,,,Yes,SLV
+Asia,East and South-East Asia,Malaysia,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,1270,1261,1193,68,1265,5,0,,Yes,Yes,MYS
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,1270,1270,1099,171,,,,,,Yes,CHN
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,1273,1273,1221,52,,,,,,Yes,MAR
+Europe,Eastern Europe,Ukraine,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1276,1276,1095,181,1242,34,,,Yes,Yes,UKR
+Americas,Central America,Guatemala,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,1286,1286,1152,134,,,,,,Yes,GTM
+Americas,South America,Bolivia (Plurinational State of),HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,1290,1290,1137,153,,,,,,Yes,BOL
+Americas,Central America,Panama,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1300,1300,954,155,1300,,191,,Yes,Yes,PAN
+Europe,Western and Central Europe,Sweden,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1304,1304,1151,140,1245,55,13,,Yes,Yes,SWE
+Asia,Near and Middle East/ South-West Asia,Lebanon,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,1312,1312,1289,23,,,,,,Yes,LBN
+Europe,South-Eastern Europe,Serbia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,1324,1324,1239,85,1259,65,,,Yes,Yes,SRB
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug trafficking,Sedatives and tranquillizers,1326,1326,1122,204,,,,,,Yes,CHN
+Europe,Western and Central Europe,Belgium,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,1334,1334,1100,196,1229,105,38,,Yes,Yes,BEL
+Europe,Western and Central Europe,Hungary,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1340,1340,1111,229,,,,,Yes,Yes,HUN
+Asia,Near and Middle East/ South-West Asia,Oman,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,1343,1343,1318,25,,,,,Yes,Yes,OMN
+Europe,Western and Central Europe,Slovakia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,1355,1355,,,1304,51,,,Yes,Yes,SVK
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,1358,1358,1185,172,,,,,,Yes,AUS
+Europe,Western and Central Europe,Belgium,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,1362,1362,1094,231,1262,100,37,,Yes,Yes,BEL
+Europe,South-Eastern Europe,Serbia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1367,1367,,,1336,31,,,Yes,Yes,SRB
+Europe,Eastern Europe,Belarus,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,1369,1352,1262,90,1352,17,,,Yes,Yes,BLR
+Europe,Western and Central Europe,Belgium,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,1379,1379,1122,205,1259,120,52,,Yes,Yes,BEL
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,1383,1383,1246,137,,,,,,Yes,LUX
+Europe,Western and Central Europe,Poland,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,1391,1391,,,,,,,,18,POL
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,1395,1395,1311,84,,,,,,Yes,MAR
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,1396,1396,1264,132,1311,85,,,,Yes,SLV
+Europe,Eastern Europe,Belarus,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1407,1407,1249,158,1383,24,,,Yes,Yes,BLR
+Europe,Western and Central Europe,Slovakia,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,1411,1411,,,545,26,,,Yes,Yes,SVK
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,1414,1414,1226,188,,,,,,Yes,CZE
+Europe,Western and Central Europe,Luxembourg,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,1419,1419,1208,154,1164,196,57,,Yes,Yes,LUX
+Europe,Western and Central Europe,Slovakia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1425,666,,,1395,30,,,Yes,Yes,SVK
+Europe,South-Eastern Europe,Bulgaria,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,1432,1432,1376,56,1360,0,,,Yes,18,BGR
+Asia,East and South-East Asia,China,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1452,1452,1257,195,1449,3,,,Yes,Yes,CHN
+Europe,Western and Central Europe,Hungary,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1455,1455,,,,,,,Yes,Yes,HUN
+Americas,South America,Bolivia (Plurinational State of),HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,1455,1455,1159,296,1399,56,,,,Yes,BOL
+Europe,South-Eastern Europe,Serbia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,1456,1456,1362,94,1393,63,,,Yes,Yes,SRB
+Europe,Western and Central Europe,Slovenia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1460,,1287,173,1400,60,,,Yes,Yes,SVN
+Africa,East Africa,Mauritius,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,1460,1460,1406,54,1443,17,,,Yes,Yes,MUS
+Europe,Eastern Europe,Ukraine,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,1462,1462,,,1423,39,,,Yes,Yes,UKR
+Americas,Caribbean,Trinidad and Tobago,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1462,1462,1364,98,1452,,,,Yes,Yes,TTO
+Africa,East Africa,Mauritius,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1465,,1405,60,1456,9,,,Yes,Yes,MUS
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug trafficking,Ketamine and phencyclidine-type substances,1472,1472,1264,163,,,,,,Yes,CHN
+Asia,Near and Middle East/ South-West Asia,Syrian Arab Republic,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1483,1483,1483,0,1483,0,,,Yes,Yes,SYR
+Europe,Western and Central Europe,Hungary,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,1500,1500,1290,210,1457,43,0,,19+,0-18,HUN
+Europe,Western and Central Europe,Luxembourg,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,1504,1504,1303,192,1366,137,9,,Yes,Yes,LUX
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug trafficking,ATS,1507,1507,1210,245,,,,,,Yes,BEL
+Africa,East Africa,Mauritius,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1510,,1406,104,1489,21,,,Yes,Yes,MUS
+Europe,South-Eastern Europe,Serbia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1512,1243,1419,93,1436,4,,,Yes,Yes,SRB
+Asia,Near and Middle East/ South-West Asia,Syrian Arab Republic,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,1525,1525,1525,,1525,,,,Yes,Yes,SYR
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug trafficking,ATS,1527,1527,1207,320,,,,,,Yes,CZE
+Europe,Western and Central Europe,Hungary,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,1542,1542,1307,235,1483,59,,,Yes,Yes,HUN
+Europe,Western and Central Europe,Belgium,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,1560,1560,1268,237,1453,107,55,,Yes,Yes,BEL
+Asia,East and South-East Asia,"China, Hong Kong SAR",ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,1562,1562,1361,201,1438,124,,,21 and over,under 21 years old,HKG
+Europe,Western and Central Europe,Luxembourg,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1569,1569,1291,196,1394,128,82,,Yes,Yes,LUX
+Asia,Central Asia and Transcaucasia,Kazakhstan,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,1570,369,361,8,1570,,,,Yes,Yes,KAZ
+Europe,Eastern Europe,Belarus,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,1579,1579,1489,90,1554,25,,,,Yes,BLR
+Americas,Central America,Costa Rica,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1581,1581,1146,246,1337,244,189,,Yes,Yes,CRI
+Americas,Central America,El Salvador,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1590,1590,1525,65,1579,11,,,Yes,Yes,SLV
+Africa,East Africa,Mauritius,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1598,1598,1498,99,1576,21,,,Yes,Yes,MUS
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,1603,1603,1472,131,,,,,,Yes,PRT
+Europe,Western and Central Europe,Sweden,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,1604,1604,1279,271,1558,46,54,,Yes,Yes,SWE
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,1604,1604,1422,182,,,,,,Yes,HUN
+Europe,Western and Central Europe,Andorra,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,1609,1609,1454,155,1565,44,,,,Yes,AND
+Europe,Western and Central Europe,Portugal,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1616,1616,1412,204,1611,5,0,,Yes,Yes,PRT
+Africa,East Africa,Mauritius,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,1633,1633,1539,94,1614,19,,,Yes,Yes,MUS
+Africa,East Africa,Mauritius,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,1638,1638,1579,59,1631,7,,,Yes,Yes,MUS
+Americas,South America,Brazil,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1645,1645,,,1627,,,,Yes,18 años o más,BRA
+Oceania,Australia and New Zealand,Australia,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,1652,1652,1157,407,1607,45,88,,Yes,Yes,AUS
+Europe,Western and Central Europe,Slovenia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1657,1396,1397,132,1584,73,,,Yes,Yes,SVN
+Europe,Western and Central Europe,Slovenia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,1668,1668,1531,137,1630,38,,,Yes,Yes,SVN
+Europe,South-Eastern Europe,Bosnia and Herzegovina,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1675,1675,,,,,,,Yes,Yes,BIH
+Americas,South America,Uruguay,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,1690,,,,1680,10,0,,Yes,Yes,URY
+Americas,South America,Bolivia (Plurinational State of),HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,1711,1711,1456,255,1291,420,,,,Yes,BOL
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug trafficking,Other miscellaneous,1724,1724,1365,358,,,,,,Yes,AUS
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,1742,1742,1732,10,,,,,,Yes,EST
+Asia,East and South-East Asia,"China, Hong Kong SAR",ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,1763,1763,1562,201,1609,154,,,21 and older,under 21 years old,HKG
+Africa,East Africa,Mauritius,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,1773,1773,1721,52,1759,14,,,Yes,Yes,MUS
+Africa,Southern Africa,Angola,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,1778,1778,1565,213,1773,5,0,,Yes,Yes,AGO
+Europe,Western and Central Europe,Finland,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,1786,1786,1549,237,1759,25,,,,Yes,FIN
+Asia,East and South-East Asia,"China, Hong Kong SAR",ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,1794,1794,1424,370,1611,183,,,21 and over,under 21 years old,HKG
+Americas,Central America,El Salvador,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,1795,1795,1727,68,1630,165,,,Yes,Yes,SLV
+Americas,Central America,Guatemala,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,1797,1797,1584,213,1702,95,,,,Yes,GTM
+Europe,Eastern Europe,Ukraine,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,1804,1804,1574,230,1756,48,,,Yes,Yes,UKR
+Asia,Near and Middle East/ South-West Asia,State of Palestine,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,1818,1718,1796,22,1678,40,,,Yes,Yes,PSE
+Asia,Near and Middle East/ South-West Asia,Israel,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,1821,1821,1649,172,1779,42,,,Yes,Yes,ISR
+Asia,East and South-East Asia,"China, Hong Kong SAR",ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,1824,1824,1505,319,1506,318,,,21 and older,under 21 years old,HKG
+Europe,Eastern Europe,Belarus,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,1830,1830,1666,164,1765,65,,,Yes,Yes,BLR
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug use and/or drug possession,Other substances not under int. control,1870,1870,1456,411,,,,,,Yes,AUS
+Europe,Western and Central Europe,Lithuania,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,1878,1878,1755,123,1777,101,,,,Yes,LTU
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,1879,1879,1766,89,,,,,,Yes,SLV
+Americas,South America,Uruguay,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,1891,1891,1451,440,1557,52,,,Yes,Yes,URY
+Asia,East and South-East Asia,"China, Hong Kong SAR",ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,1892,1891,1687,204,1736,156,0,,21 and older,under 21 years old,HKG
+Europe,Western and Central Europe,Italy,HIST2019,2019,Offences related to drug trafficking,Non-specified,1909,1909,1764,145,,,,,,,ITA
+Americas,South America,Venezuela (Bolivarian Republic of),ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,1918,1918,,,1918,,,,Yes,Yes,VEN
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug trafficking,Opioids,1923,1923,1696,227,,,,,,Yes,DEU
+Asia,Near and Middle East/ South-West Asia,State of Palestine,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,1933,1933,1913,20,1558,48,,,Yes,Yes,PSE
+Americas,Central America,El Salvador,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,1936,1936,1887,49,1743,193,,,Yes,Yes,SLV
+Europe,South-Eastern Europe,Serbia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,1962,1962,1827,135,1869,93,,,,Yes,SRB
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,1974,1874,1560,414,,,,,,Yes,NZL
+Europe,Western and Central Europe,Portugal,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,1991,1991,1779,212,1977,14,0,,Yes,Yes,PRT
+Americas,Central America,Panama,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,2002,1857,1741,116,1857,145,,,Yes,Yes,PAN
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,2003,2003,1836,167,,,,,,Yes,ARG
+Americas,Central America,Guatemala,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,2028,2028,1821,207,1911,117,,,Yes,Yes,GTM
+Africa,East Africa,Kenya,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,2033,2033,1900,133,,,,,,Yes,KEN
+Americas,South America,Bolivia (Plurinational State of),ARQ2023,2023,Other drug-related offences,Any Illicit drugs,2039,2039,1269,368,1993,46,402,,Yes,Yes,BOL
+Asia,East and South-East Asia,"China, Hong Kong SAR",ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,2062,2062,1744,318,1753,309,0,,21 and older,under 21 years old,HKG
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug trafficking,Cocaine-type,2068,2068,,,,,,,,Yes,TUR
+Europe,Western and Central Europe,Luxembourg,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,2078,2078,1700,305,1772,240,73,,Yes,Yes,LUX
+Americas,Central America,Nicaragua,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,2080,2080,1831,249,1995,85,,,Yes,Yes,NIC
+Africa,East Africa,Kenya,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,2087,2087,1939,148,2087,,,,,Yes,KEN
+Americas,Central America,El Salvador,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,2094,2094,1991,103,1758,336,,,,Yes,SLV
+Europe,Western and Central Europe,Lithuania,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,2103,2103,1933,170,1975,128,,,Yes,Yes,LTU
+Asia,East and South-East Asia,"China, Hong Kong SAR",ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,2115,2115,1907,208,1921,194,0,,21 and older,under 21 years old,HKG
+Americas,South America,Venezuela (Bolivarian Republic of),HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,2171,2171,,,,,,,,Yes,VEN
+Europe,South-Eastern Europe,Albania,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,2180,2180,2143,37,2116,64,,,,,ALB
+Asia,East and South-East Asia,"China, Hong Kong SAR",ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,2188,2188,1804,384,1758,430,0,,21 and older,under 21 years old,HKG
+Americas,Central America,Nicaragua,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,2207,2207,1994,213,2207,,,,Yes,Yes,NIC
+Americas,South America,Ecuador,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,2216,2216,1928,288,,,,,,Yes,ECU
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,2238,2238,1711,527,,,,,,Yes,NZL
+Europe,South-Eastern Europe,Bosnia and Herzegovina,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,2256,2256,2173,83,2237,19,,,Yes,Yes,BIH
+Africa,West and Central Africa,Côte d'Ivoire,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,2297,2297,,,2242,55,,,,Yes,CIV
+Europe,Eastern Europe,Ukraine,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,2308,2308,,,,,,,,Yes,UKR
+Europe,Eastern Europe,Belarus,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,2371,2371,2105,266,2264,107,,,Yes,Yes,BLR
+Europe,Western and Central Europe,Estonia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,2384,2384,1721,155,1876,508,,,,Yes,EST
+Europe,Western and Central Europe,Czechia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,2387,2387,1958,429,2311,76,,,Yes,Yes,CZE
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Non-specified,2388,2388,2354,34,,,,,,Yes,MAR
+Americas,Central America,Panama,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,2408,2408,2088,187,,,133,,Yes,Yes,PAN
+Americas,Central America,Panama,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,2423,2423,1918,313,2423,,192,,Yes,Yes,PAN
+Americas,South America,Peru,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,2433,2433,,,2301,132,,,Yes,Yes,PER
+Americas,South America,Bolivia (Plurinational State of),ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,2457,2457,1571,394,2435,22,492,,Yes,Yes,BOL
+Europe,Western and Central Europe,Lithuania,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,2471,2471,2258,213,2373,98,,,Yes,Yes,LTU
+Europe,Western and Central Europe,Luxembourg,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,2475,2475,2103,372,2254,217,,,,Yes,LUX
+Asia,Near and Middle East/ South-West Asia,State of Palestine,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,2532,2532,2490,42,,,,,Yes,Yes,PSE
+Europe,Western and Central Europe,Czechia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,2567,2567,2158,409,2464,103,,,Yes,Yes,CZE
+Europe,Western and Central Europe,Czechia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,2572,2572,2087,485,2431,140,,,Yes,Yes,CZE
+Europe,Western and Central Europe,Lithuania,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,2593,2593,2387,206,2455,138,,,Yes,Yes,LTU
+Europe,Western and Central Europe,Greece,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,2618,2618,,,,,,,,Yes,GRC
+Europe,Western and Central Europe,Czechia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,2627,2627,2191,435,2532,95,,,Yes,Yes,CZE
+Americas,Central America,Guatemala,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,2651,2155,1872,283,2644,7,,,Yes,Yes,GTM
+Americas,Central America,Honduras,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,2696,2696,2462,234,2500,196,0,,Yes,Yes,HND
+Asia,East and South-East Asia,Singapore,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,2729,2729,2289,440,2630,99,,,Yes,Yes,SGP
+Europe,South-Eastern Europe,Bosnia and Herzegovina,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,2730,2730,2633,97,2700,30,,,Yes,Yes,BIH
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,2749,2749,2412,337,2687,62,,,,Yes,PRT
+Oceania,Australia and New Zealand,New Zealand,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,2750,2750,2185,565,2702,48,0,,Yes,Yes,NZL
+Africa,West and Central Africa,Côte d'Ivoire,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,2757,2757,2614,143,2702,55,,,Yes,Yes,CIV
+Asia,Near and Middle East/ South-West Asia,Qatar,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,2764,2764,,,2764,,,,Yes,Yes,QAT
+Africa,East Africa,Kenya,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,2787,2787,,,,,,,Yes,Yes,KEN
+Europe,Western and Central Europe,Lithuania,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,2822,2822,2612,210,2683,139,,,Yes,Yes,LTU
+Asia,East and South-East Asia,Singapore,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,2826,2826,2418,408,2771,55,,,Yes,Yes,SGP
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug use and/or drug possession,Cocaine-type,2827,2827,,,,,,,,Yes,TUR
+Americas,Central America,Panama,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,2830,2768,2442,326,2768,62,,,Yes,Yes,PAN
+Asia,Near and Middle East/ South-West Asia,Lebanon,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,2835,2835,2783,52,,,,,,Yes,LBN
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,2844,2844,2451,259,,,,,,Yes,BEL
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,2847,2847,2240,607,2768,79,,,,Yes,NZL
+Americas,South America,Peru,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,2856,2856,,,2728,126,,,Yes,Yes,PER
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,2866,2866,2455,411,,,,,,Yes,CHN
+Europe,Eastern Europe,Ukraine,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,2920,2920,1133,311,2919,1,,,Yes,Yes,UKR
+Europe,Western and Central Europe,Greece,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,2920,2920,2378,304,2812,108,238,,Yes,Yes,GRC
+Asia,Near and Middle East/ South-West Asia,Iraq,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,2978,2978,2978,0,2948,30,,,Yes,Yes,IRQ
+Europe,Western and Central Europe,Greece,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,3052,3052,2559,223,2998,54,270,,Yes,Yes,GRC
+Asia,East and South-East Asia,Singapore,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,3056,3056,2527,529,2898,158,,,Yes,Yes,SGP
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,3071,3071,2582,489,2945,126,,,,Yes,CZE
+Oceania,Australia and New Zealand,New Zealand,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,3090,3090,2509,581,3024,66,0,,Yes,Yes,NZL
+Europe,Western and Central Europe,Ireland,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,3100,3091,2763,328,2956,144,,,Yes,Yes,IRL
+Americas,South America,Ecuador,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,3107,3107,2651,456,,,,,,Yes,ECU
+Asia,East and South-East Asia,Singapore,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,3122,3122,2665,457,3077,45,,,Yes,Yes,SGP
+Americas,South America,Bolivia (Plurinational State of),ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,3129,3129,1917,583,3107,22,629,,Yes,Yes,BOL
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,3152,3152,2888,264,,,,,,Yes,HUN
+Asia,East and South-East Asia,Indonesia,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,3164,3164,3090,74,,,,,,,IDN
+Americas,South America,Chile,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,3165,3165,2485,679,2982,183,1,,Yes,Yes,CHL
+Africa,West and Central Africa,Niger,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,3239,,3123,116,2650,589,,,Yes,Yes,NER
+Americas,South America,Venezuela (Bolivarian Republic of),ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,3240,3240,,,3240,,,,Yes,Yes,VEN
+Europe,Western and Central Europe,Switzerland,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,3263,3263,,,,,,,,Yes,CHE
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,3301,3301,2844,357,,,,,,Yes,BEL
+Africa,North Africa,Tunisia,ARQ2022,2021,Offences related to drug trafficking,Any Illicit drugs,3328,3328,3185,143,3233,95,,,Yes,Yes,TUN
+Americas,South America,Venezuela (Bolivarian Republic of),HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,3341,3341,2987,354,3341,,,,,Yes,VEN
+Europe,Western and Central Europe,Greece,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,3347,3347,2819,298,3289,58,230,,Yes,Yes,GRC
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug trafficking,ATS,3355,3355,3288,67,,,,,,Yes,DZA
+Africa,North Africa,Egypt,HIST2019,2019,Offences related to drug trafficking,Other substances not under int. control,3379,3379,,,,,,,,,EGY
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,3397,3397,2925,472,,,,,,Yes,AUS
+Oceania,Australia and New Zealand,New Zealand,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,3438,3437,2591,846,3261,176,1,,Yes,Yes,NZL
+Europe,Western and Central Europe,Poland,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,3468,3468,3150,318,3281,187,,,17,17,POL
+Asia,Central Asia and Transcaucasia,Uzbekistan,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,3472,3472,3185,287,,,,,,,UZB
+Americas,South America,Bolivia (Plurinational State of),ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,3490,3490,2158,565,3443,45,767,,Yes,Yes,BOL
+Asia,East and South-East Asia,Republic of Korea,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,3492,3492,,,,,,,19 and older,under 19,KOR
+Asia,Near and Middle East/ South-West Asia,Qatar,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,3492,3492,3316,176,3492,,,,Yes,Yes,QAT
+Europe,Western and Central Europe,Italy,HIST2019,2019,Offences related to drug trafficking,Opioids,3532,3532,3190,342,,,,,,,ITA
+Europe,Eastern Europe,Belarus,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,3541,3541,2490,210,2454,36,,,Yes,Yes,BLR
+Europe,Western and Central Europe,Slovenia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,3555,3555,3156,399,3263,292,,,Yes,Yes,SVN
+Europe,Western and Central Europe,Slovenia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,3561,,3109,452,3211,350,,,Yes,Yes,SVN
+Americas,South America,Chile,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,3577,3577,2809,768,3,92,,,Yes,Yes,CHL
+Oceania,Australia and New Zealand,New Zealand,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,3579,3579,2709,868,3419,159,2,,Yes,Yes,NZL
+Europe,Western and Central Europe,Austria,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,3602,3602,3198,404,3480,122,,,,Yes,AUT
+Europe,Western and Central Europe,Poland,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,3611,3611,3255,356,3409,202,,,17,17,POL
+Americas,South America,Venezuela (Bolivarian Republic of),ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,3663,3663,3006,657,3663,0,0,,Yes,Yes,VEN
+Europe,South-Eastern Europe,Albania,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,3702,3702,3629,73,3687,15,,,Yes,Yes,ALB
+Americas,Central America,Costa Rica,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,3736,3736,2471,851,3395,341,414,,Yes,Yes,CRI
+Asia,East and South-East Asia,Japan,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,3738,3738,,,,,,,,20,JPN
+Europe,Western and Central Europe,Austria,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,3788,3788,3080,392,3352,120,316,,Yes,Yes,AUT
+Europe,Western and Central Europe,Slovenia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,3791,3791,3400,391,3359,430,,,Yes,Yes,SVN
+Europe,Western and Central Europe,Poland,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,3813,3813,3469,334,3586,227,,,17,17,POL
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,3857,3857,3154,607,,,,,,Yes,BEL
+Africa,Southern Africa,Zambia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,3893,,,,3626,267,,,Yes,Yes,ZMB
+Americas,Central America,Honduras,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,3906,3906,,,,,,,Yes,Yes,HND
+Europe,South-Eastern Europe,Albania,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,3927,2722,3848,79,3825,102,,,Yes,Yes,ALB
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug trafficking,Non-specified,3947,3947,3440,507,,,,,,Yes,DEU
+Europe,Western and Central Europe,Netherlands,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,3990,3990,,,,,,,Yes,Yes,NLD
+Europe,Western and Central Europe,France,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,3996,3996,3716,280,3616,380,0,,Yes,Yes,FRA
+Americas,Central America,Honduras,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,4059,4059,3808,251,3241,818,0,,Yes,Yes,HND
+Asia,Near and Middle East/ South-West Asia,Iraq,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,4069,4069,3979,90,3869,200,,,Yes,Yes,IRQ
+Africa,Southern Africa,Zambia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,4080,4080,3819,261,3815,265,,,Yes,Yes,ZMB
+Americas,South America,Chile,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,4118,4118,3213,905,4001,117,,,Yes,Yes,CHL
+Europe,Western and Central Europe,Greece,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,4125,4125,3633,425,4059,66,67,,Yes,Yes,GRC
+Asia,Central Asia and Transcaucasia,Kazakhstan,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,4133,4133,4071,62,4123,10,,,Yes,Yes,KAZ
+Europe,Western and Central Europe,Switzerland,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,4182,4182,,,,,,,,Yes,CHE
+Americas,North America,Mexico,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,4288,4288,4178,110,,,,,,Yes,MEX
+Asia,Central Asia and Transcaucasia,Uzbekistan,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,4291,4291,4052,239,4269,22,,,Yes,Yes,UZB
+Asia,East and South-East Asia,Japan,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,4321,4321,,,,,,,,20,JPN
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,4366,4366,4013,253,,,,,,Yes,DEU
+Americas,South America,Venezuela (Bolivarian Republic of),ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,4391,4391,,,4391,,,,Yes,Yes,VEN
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Non-specified,4450,4450,4318,132,,,,,,Yes,MAR
+Europe,Western and Central Europe,Ireland,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,4583,4583,4099,484,4224,359,,,,Yes,IRL
+Europe,Western and Central Europe,Austria,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,4626,4626,4115,511,4333,293,,,Yes,Yes,AUT
+Europe,Western and Central Europe,Austria,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,4671,4671,4163,508,4395,276,,,Yes,Yes,AUT
+Americas,South America,Uruguay,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,4673,4673,3600,1073,4443,230,0,,Yes,Yes,URY
+Africa,Southern Africa,Zambia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,4682,4682,,,,,,,Yes,Yes,ZMB
+Africa,Southern Africa,Zambia,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,4764,4764,4501,263,,,,,,Yes,ZMB
+Europe,South-Eastern Europe,Türkiye,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,4870,4870,,,,,,,Yes,Yes,TUR
+Asia,Central Asia and Transcaucasia,Uzbekistan,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,4920,4920,4596,324,,16,,,Yes,Yes,UZB
+Europe,South-Eastern Europe,Türkiye,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,4935,4935,,,,,,,Yes,Yes,TUR
+Europe,South-Eastern Europe,Türkiye,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,4940,4940,,,,,,,Yes,Yes,TUR
+Africa,Southern Africa,Zambia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,4947,4947,4664,283,,,,,,Yes,ZMB
+Europe,Western and Central Europe,Austria,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,4958,4958,4398,560,4714,244,,,Yes,Yes,AUT
+Asia,East and South-East Asia,China,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,4993,4993,2750,2243,4987,6,,,Yes,Yes,CHN
+Europe,Western and Central Europe,Finland,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,5042,5042,4366,675,4740,301,1,,Yes,Yes,FIN
+Asia,Near and Middle East/ South-West Asia,Israel,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,5063,5054,4657,396,4521,542,1,,Yes,Yes,ISR
+Europe,South-Eastern Europe,Serbia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,5112,5112,,,4917,195,,,Yes,Yes,SRB
+Europe,Western and Central Europe,Ireland,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,5145,5145,4612,533,4688,457,,,Yes,Yes,IRL
+Europe,Western and Central Europe,Hungary,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,5239,5239,4738,501,4902,337,,,,Yes,HUN
+Americas,South America,Ecuador,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,5269,5269,4221,1048,,,,,,Yes,ECU
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,5299,5299,4758,541,,,,,,Yes,CZE
+Europe,Western and Central Europe,Finland,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,5330,5330,4644,686,5087,242,,,Yes,Yes,FIN
+Americas,South America,Venezuela (Bolivarian Republic of),HIST2019,2019,Offences related to drug trafficking,Cannabis-type,5332,5332,4764,568,,,,,,Yes,VEN
+Asia,East and South-East Asia,Myanmar,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,5344,3827,4754,590,,,,,,,MMR
+Africa,Southern Africa,Zambia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,5352,5352,5058,294,4972,380,,,,Yes,ZMB
+Asia,East and South-East Asia,Republic of Korea,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,5382,5382,,,,,,,19 and older,under 19,KOR
+Africa,Southern Africa,Zambia,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,5407,5202,5141,266,,,,,,Yes,ZMB
+Europe,Western and Central Europe,Ireland,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,5491,5465,4789,675,5048,443,1,,Yes,Yes,IRL
+Asia,Near and Middle East/ South-West Asia,Syrian Arab Republic,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,5514,5514,5396,118,5442,72,,,Yes,Yes,SYR
+Europe,Western and Central Europe,Sweden,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,5549,5549,4660,862,5141,408,27,,Yes,Yes,SWE
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,5565,5565,4199,1362,,,,,,Yes,AUS
+Oceania,Australia and New Zealand,New Zealand,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,5574,5574,4407,1166,5212,361,1,,Yes,Yes,NZL
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,5594,5594,4429,1165,,,,,,Yes,NZL
+Asia,South Asia,Nepal,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,5607,5607,5343,264,,,,,,Yes,NPL
+Oceania,Australia and New Zealand,New Zealand,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,5634,5634,4415,1217,5283,349,2,,Yes,Yes,NZL
+Europe,Western and Central Europe,Czechia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,5690,5690,5037,653,5379,311,,,Yes,Yes,CZE
+Africa,North Africa,Egypt,HIST2019,2019,Offences related to drug trafficking,Marijuana (herb),5727,5727,,,,,,,,,EGY
+Europe,Western and Central Europe,Sweden,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,5763,5763,4861,865,5353,410,37,,Yes,Yes,SWE
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,5776,5776,4355,1421,,,,,,Yes,ARG
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,5835,5835,4716,1104,,,,,,Yes,AUS
+Europe,Western and Central Europe,Portugal,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,5847,5847,5394,453,5596,251,0,,Yes,Yes,PRT
+Europe,South-Eastern Europe,Türkiye,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,5895,5895,,,,,,,Yes,Yes,TUR
+Europe,Western and Central Europe,Ireland,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,5950,5950,5249,595,5544,406,6,,Yes,Yes,IRL
+Asia,Near and Middle East/ South-West Asia,Syrian Arab Republic,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,5992,5992,5931,60,5992,,,,Yes,Yes,SYR
+Asia,Near and Middle East/ South-West Asia,Syrian Arab Republic,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,6020,6020,5820,200,5957,63,,,Yes,Yes,SYR
+Europe,Western and Central Europe,Portugal,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,6060,6060,5646,414,5896,164,0,,Yes,Yes,PRT
+Europe,Western and Central Europe,Sweden,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,6109,6109,5248,836,5653,401,25,,Yes,Yes,SWE
+Europe,Western and Central Europe,Sweden,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,6178,6178,5250,883,5699,417,45,,Yes,Yes,SWE
+Europe,Western and Central Europe,Ireland,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,6197,6197,5595,600,5655,542,2,,Yes,Yes,IRL
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,6200,6200,6108,92,,,,,,Yes,DZA
+Asia,East and South-East Asia,Thailand,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,6265,6265,5472,375,2240,91,418,,Yes,Yes,THA
+Americas,South America,Venezuela (Bolivarian Republic of),HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,6301,6301,5594,707,5894,407,,,,Yes,VEN
+Asia,Near and Middle East/ South-West Asia,Iraq,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,6301,6301,6301,0,6301,0,,,Yes,Yes,IRQ
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug trafficking,ATS,6342,6342,4932,1395,,,,,,Yes,AUS
+Africa,East Africa,Kenya,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,6362,6362,,,,,,,Yes,Yes,KEN
+Europe,Western and Central Europe,Hungary,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,6370,6370,5703,667,,,,,Yes,Yes,HUN
+Europe,South-Eastern Europe,Croatia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,6573,6573,5946,627,6391,182,,,Yes,Yes,HRV
+Asia,Near and Middle East/ South-West Asia,Syrian Arab Republic,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,6574,6573,6373,201,6563,10,,,Yes,Yes,SYR
+Europe,South-Eastern Europe,Croatia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,6578,6578,5892,686,6425,153,,,Yes,Yes,HRV
+Europe,Western and Central Europe,Switzerland,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,6624,6624,5893,731,6026,598,0,,Yes,Yes,CHE
+Europe,Western and Central Europe,Sweden,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,6683,6683,5807,825,6206,404,,,,Yes,SWE
+Europe,Western and Central Europe,Switzerland,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,6770,6770,5995,775,6198,572,0,,Yes,Yes,CHE
+Europe,South-Eastern Europe,Croatia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,6784,6784,6047,737,6597,187,,,Yes,Yes,HRV
+Europe,Western and Central Europe,Hungary,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,6870,6870,6029,841,6417,453,0,,19+,0-18,HUN
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug use and/or drug possession,Opioids,6965,6965,5878,987,,,,,,Yes,DEU
+Europe,Western and Central Europe,Switzerland,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,7008,7008,,,,,,,,Yes,CHE
+Europe,Western and Central Europe,Portugal,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,7048,7048,6363,685,6876,172,0,,Yes,Yes,PRT
+Europe,Western and Central Europe,Denmark,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,7143,7143,,,,,,,,15,DNK
+Europe,Western and Central Europe,Czechia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,7180,7180,6379,801,6744,436,,,,Yes,CZE
+Africa,North Africa,Tunisia,ARQ2022,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,7266,7266,6894,372,6905,361,,,Yes,Yes,TUN
+Europe,Western and Central Europe,Hungary,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,7359,7359,6525,831,6840,519,3,,Yes,Yes,HUN
+Europe,Western and Central Europe,Hungary,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,7458,7458,,,,,,,Yes,Yes,HUN
+Oceania,Australia and New Zealand,New Zealand,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,7523,7523,5906,1617,6925,598,,,,Yes,NZL
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,7601,7601,6621,676,,,,,,Yes,BEL
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,7711,7711,7118,593,,,,,,Yes,PRT
+Europe,Western and Central Europe,Portugal,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,7764,7764,7073,691,7475,289,0,,Yes,Yes,PRT
+Europe,Western and Central Europe,Switzerland,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,7815,7815,6766,1049,7129,686,0,,Yes,Yes,CHE
+Europe,South-Eastern Europe,Croatia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,7861,1115,1026,89,7587,274,,,Yes,Yes,HRV
+Europe,South-Eastern Europe,Croatia,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,7861,7861,7053,808,1047,68,,,Yes,Yes,HRV
+Europe,South-Eastern Europe,Serbia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,7899,7899,7289,610,1367,63,,,Yes,Yes,SRB
+Europe,Western and Central Europe,Czechia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,7905,7905,7048,857,7392,513,,,Yes,Yes,CZE
+Americas,South America,Argentina,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,7991,7991,5970,2021,7614,377,0,,Yes,Yes,ARG
+Europe,Western and Central Europe,Portugal,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,7992,7992,7245,747,7833,159,0,,Yes,Yes,PRT
+Americas,North America,Mexico,HIST2019,2019,Offences related to drug trafficking,ATS,8045,8045,7756,289,,,,,,Yes,MEX
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug use and/or drug possession,Other miscellaneous,8053,8053,5905,2139,,,,,,Yes,AUS
+Europe,South-Eastern Europe,Croatia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,8300,8300,7511,789,7993,307,,,,Yes,HRV
+Europe,Western and Central Europe,Denmark,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,8354,8354,,,,,,,15,15,DNK
+Europe,South-Eastern Europe,Serbia,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,8482,8482,7818,664,7931,551,,,Yes,Yes,SRB
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,8516,8516,6832,1684,,,,,,Yes,ARG
+Asia,Near and Middle East/ South-West Asia,Afghanistan,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,8544,8544,,,,,,,Yes,Yes,AFG
+Americas,South America,Peru,ARQ2021,2020,Offences related to drug trafficking,Any Illicit drugs,8658,8413,7443,970,8413,245,0,,Yes,Yes,PER
+Asia,Near and Middle East/ South-West Asia,Israel,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,8678,8678,6594,2084,5462,1287,,,Yes,Yes,ISR
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug trafficking,ATS,8792,8792,7584,1208,,,,,,Yes,DEU
+Europe,South-Eastern Europe,Serbia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,8795,8789,8154,635,8152,643,,,,Yes,SRB
+Oceania,Australia and New Zealand,Australia,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,8802,8802,6255,2442,8091,711,105,,Yes,Yes,AUS
+Europe,Western and Central Europe,Denmark,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,8823,8823,,,,,,,Yes,Yes,DNK
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug trafficking,Non-specified,8853,8853,,,,,,,,Yes,TUR
+Europe,Western and Central Europe,Switzerland,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,8863,8863,7833,1030,7906,957,0,,Yes,Yes,CHE
+Americas,South America,Venezuela (Bolivarian Republic of),ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,9033,9033,,,9033,,,,Yes,Yes,VEN
+Americas,North America,Mexico,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,9038,9038,7816,669,,,553,,Yes,Yes,MEX
+Americas,South America,Argentina,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,9135,9135,7121,2014,8826,248,,,Yes,Yes,ARG
+Europe,Western and Central Europe,Czechia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,9172,9171,8163,1009,8559,613,,,Yes,Yes,CZE
+Europe,South-Eastern Europe,Serbia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,9255,9255,7921,691,8161,451,,,Yes,Yes,SRB
+Oceania,Australia and New Zealand,Australia,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,9258,9258,6383,2543,8226,725,332,,Yes,Yes,AUS
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug trafficking,Opioids,9285,9285,7687,1598,,,,,,Yes,CHN
+Europe,Eastern Europe,Ukraine,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,9287,9287,,,9219,68,,,Yes,Yes,UKR
+Asia,South Asia,Sri Lanka,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,9336,9336,9231,105,,,,,Yes,Yes,LKA
+Europe,Western and Central Europe,Portugal,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,9353,9353,8581,772,8928,425,,,,Yes,PRT
+Asia,South Asia,Bangladesh,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,9484,9484,,,,,,,,Yes,BGD
+Oceania,Australia and New Zealand,Australia,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,9494,9494,6783,2688,8705,789,23,,Yes,Yes,AUS
+Asia,East and South-East Asia,Republic of Korea,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,9521,9521,,,,,,,19 and older,under 19,KOR
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,9753,9753,9589,164,,,,,,Yes,DZA
+Americas,South America,Peru,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,9795,9795,,,9503,291,,,Yes,Yes,PER
+Asia,Near and Middle East/ South-West Asia,Iraq,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,9839,9839,9580,259,5780,521,,,Yes,Yes,IRQ
+Europe,Western and Central Europe,Portugal,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,9962,9962,8939,1023,9611,351,0,,Yes,Yes,PRT
+Americas,North America,Canada,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,10081,10081,7941,2140,9779,302,,,Yes,12 to 17,CAN
+Africa,East Africa,United Republic of Tanzania,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,10223,10223,9384,839,10223,,,,Yes,Yes,TZA
+Asia,Near and Middle East/ South-West Asia,Israel,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,10244,10244,7842,2402,9254,990,,,Yes,Yes,ISR
+Europe,Western and Central Europe,Finland,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,10297,10297,8887,1410,9921,374,,,Yes,Yes,FIN
+Asia,East and South-East Asia,China,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,10349,10349,8430,1919,10243,106,,,Yes,Yes,CHN
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug trafficking,Opioids,10381,10381,,,,,,,,Yes,TUR
+Europe,Eastern Europe,Ukraine,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,10481,10481,9802,679,10433,48,,,Yes,Yes,UKR
+Asia,East and South-East Asia,Myanmar,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,10538,7886,9432,1106,,,,,,,MMR
+Americas,South America,Argentina,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,10567,10567,7880,2687,10379,188,,,Yes,Yes,ARG
+Europe,Western and Central Europe,Czechia,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,10589,10589,9407,1182,9655,934,,,Yes,Yes,CZE
+Americas,South America,Ecuador,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,10616,10616,8819,1797,10033,583,,,,Yes,ECU
+Europe,South-Eastern Europe,Bulgaria,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,10722,10722,9447,,,,,,Yes,Yes,BGR
+Oceania,Australia and New Zealand,Australia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,10732,10732,8372,2292,10562,161,68,,Yes,Yes,AUS
+Europe,Western and Central Europe,Belgium,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,11104,11104,9631,990,9944,1160,483,,Yes,Yes,BEL
+Americas,North America,Canada,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,11152,11152,8926,2226,10781,371,,,Yes,12 to 17,CAN
+Asia,South Asia,India,HIST2019,2019,Offences related to drug trafficking,Non-specified,11250,11250,10712,538,,,,,,Yes,IND
+Americas,South America,Argentina,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,11312,11312,8729,2583,10965,319,0,,Yes,Yes,ARG
+Americas,South America,Ecuador,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,11426,11426,9457,1969,,,,,Yes,Yes,ECU
+Europe,Western and Central Europe,Ireland,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,11478,11378,9833,1539,10464,1014,6,,Yes,Yes,IRL
+Americas,South America,Chile,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,11480,11480,10129,1351,10470,656,0,,Yes,Yes,CHL
+Europe,Western and Central Europe,Switzerland,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,11830,11830,,,,,,,,Yes,CHE
+Asia,East and South-East Asia,Indonesia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,11941,11941,,,,,,,Yes,Yes,IDN
+Americas,South America,Ecuador,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,11956,11956,,,11700,256,,,Yes,Yes,ECU
+Americas,South America,Ecuador,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,11956,11956,,,11700,256,,,Yes,Yes,ECU
+Europe,Western and Central Europe,Greece,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,12016,12016,11172,609,11633,383,235,,Yes,Yes,GRC
+Americas,North America,Mexico,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,12032,12032,11017,951,11314,594,64,,Yes,Yes,MEX
+Americas,North America,Canada,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,12055,12055,9310,2745,11772,283,,,Yes,12 to 17,CAN
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,12183,12183,10501,1148,11062,1121,,,,Yes,BEL
+Asia,East and South-East Asia,Republic of Korea,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,12209,12209,8933,3263,11955,241,,,Yes,Yes,KOR
+Europe,Eastern Europe,Ukraine,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,12221,12221,,,,,,,,Yes,UKR
+Africa,East Africa,United Republic of Tanzania,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,12302,12302,11388,914,,,,,Yes,Yes,TZA
+Europe,Western and Central Europe,Greece,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,12356,12356,,,,,,,,Yes,GRC
+Europe,Western and Central Europe,Belgium,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,12439,12439,10871,1037,11148,1291,531,,Yes,Yes,BEL
+Europe,Western and Central Europe,Greece,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,12447,12447,11614,633,11950,497,200,,Yes,Yes,GRC
+Americas,South America,Chile,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,12623,12623,11190,1433,12126,497,,,Yes,Yes,CHL
+Europe,Western and Central Europe,Belgium,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,12852,12852,11206,1084,11816,1036,562,,Yes,Yes,BEL
+Europe,Western and Central Europe,Greece,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,13021,13021,12105,793,12348,673,123,,Yes,Yes,GRC
+Americas,North America,Canada,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,13076,13076,10023,3053,12794,282,,,Yes,12 to 17,CAN
+Europe,Western and Central Europe,Belgium,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,13116,13116,11329,1220,12024,1092,567,,Yes,Yes,BEL
+Asia,East and South-East Asia,Indonesia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,13194,13194,,,,,,,Yes,Yes,IDN
+Europe,Western and Central Europe,Greece,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,13335,13335,12360,746,12946,389,229,,Yes,Yes,GRC
+Oceania,Australia and New Zealand,Australia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,13344,13344,10450,2821,13095,237,73,,Yes,Yes,AUS
+Asia,East and South-East Asia,Japan,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,13364,13364,,,,,,,,20,JPN
+Europe,Western and Central Europe,Ireland,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,13382,13382,11910,1466,12168,1214,6,,Yes,Yes,IRL
+Oceania,Australia and New Zealand,Australia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,13475,13475,10667,2800,12983,274,8,,Yes,Yes,AUS
+Europe,Western and Central Europe,Finland,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,13517,13517,11647,1870,13087,428,,,Yes,Yes,FIN
+Americas,South America,Chile,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,13606,13606,11923,1683,13,505,,,Yes,Yes,CHL
+Europe,Western and Central Europe,Italy,HIST2019,2019,Offences related to drug trafficking,Cocaine-type,13700,13700,12576,1124,,,,,,,ITA
+Americas,North America,Mexico,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,13849,13849,13384,465,13458,391,,,,Yes,MEX
+Africa,West and Central Africa,Nigeria,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,14152,14152,13026,1126,,,,,Yes,Yes,NGA
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,14194,14194,13987,207,,,,,,Yes,DZA
+Americas,North America,Canada,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,14226,14226,11168,3058,13892,334,,,Yes,12 to 17,CAN
+Europe,Western and Central Europe,Ireland,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,14380,14380,12666,1712,13227,1153,2,,Yes,Yes,IRL
+Europe,Western and Central Europe,Ireland,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,14508,14508,12916,1592,13177,1331,,,,Yes,IRL
+Asia,East and South-East Asia,China,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,14738,14738,12934,1804,14493,245,,,Yes,Yes,CHN
+Europe,Eastern Europe,Ukraine,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,14999,14999,13984,1015,14931,68,,,Yes,Yes,UKR
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,15091,15091,13427,1664,,,,,,Yes,DEU
+Asia,East and South-East Asia,Philippines,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,15124,15124,13113,2011,14537,587,,,,Yes,PHL
+Americas,North America,Canada,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,15130,15130,11495,3635,14801,329,,,Yes,12 to 17,CAN
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug trafficking,ATS,15230,15230,,,,,,,,Yes,TUR
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,15261,15261,11893,3368,14807,309,,,,Yes,ARG
+Europe,Western and Central Europe,Italy,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,15299,15299,14500,799,,,,,,,ITA
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug use and/or drug possession,Non-specified,15336,15336,12966,2370,,,,,,Yes,DEU
+Europe,Western and Central Europe,Ireland,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,15643,15643,13919,1719,14166,1477,5,,Yes,Yes,IRL
+Asia,East and South-East Asia,Indonesia,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,15996,15996,,,,,,,Yes,Yes,IDN
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,17159,17159,13650,3459,16693,457,,,,Yes,AUS
+Asia,Near and Middle East/ South-West Asia,Saudi Arabia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,17786,17786,17661,125,17575,211,0,,Yes,Yes,SAU
+Asia,East and South-East Asia,Indonesia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,17836,17836,,,,,,,Yes,Yes,IDN
+Americas,South America,Chile,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,17861,17861,13411,4449,17056,797,,,,Yes,CHL
+Europe,Western and Central Europe,Denmark,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,18101,18101,,,,,,,Yes,Yes,DNK
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug use and/or drug possession,Opioids,18200,18200,,,,,,,,Yes,TUR
+Europe,Western and Central Europe,Greece,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,18297,18297,,,,,,,,Yes,GRC
+Asia,East and South-East Asia,Myanmar,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,18407,13000,16298,2109,18407,,,,,,MMR
+Oceania,Australia and New Zealand,Australia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,18602,18602,14468,4052,17933,573,82,,Yes,Yes,AUS
+Americas,South America,Chile,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,18664,18664,14394,427,18,644,,,Yes,Yes,CHL
+Americas,South America,Peru,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,19103,18691,16850,1841,18691,412,0,,Yes,Yes,PER
+Asia,South Asia,Sri Lanka,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,19246,19246,18926,320,,,,,Yes,Yes,LKA
+Asia,Near and Middle East/ South-West Asia,Israel,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,19282,19282,16349,2931,15318,3964,2,,Yes,Yes,ISR
+Europe,Western and Central Europe,Finland,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,19340,19340,16571,2769,18300,1039,,,Yes,Yes,FIN
+Europe,Western and Central Europe,Finland,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,19644,19644,16724,2920,18330,1313,,,Yes,Yes,FIN
+Americas,South America,Chile,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,19795,19795,17396,2397,18601,1194,,,,Yes,CHL
+Europe,Western and Central Europe,Denmark,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,19976,19976,,,,,,,15,15,DNK
+Americas,South America,Chile,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,20188,20188,15538,4650,19182,995,0,,Yes,Yes,CHL
+Asia,East and South-East Asia,Cambodia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,20490,20490,,,,,,,,,KHM
+Americas,South America,Chile,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,20754,20754,16310,4444,20012,742,,,Yes,Yes,CHL
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,21746,21742,18832,2910,21483,263,,,,Yes,CHN
+Asia,Near and Middle East/ South-West Asia,Israel,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,21885,21833,19907,1925,17741,4144,1,,Yes,Yes,ISR
+Europe,Western and Central Europe,Switzerland,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,21908,21908,19009,2899,19598,2310,0,,Yes,Yes,CHE
+Europe,Western and Central Europe,Switzerland,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,22265,22265,,,,,,,,Yes,CHE
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,22313,22313,21880,433,,,,,,Yes,MAR
+Africa,North Africa,Algeria,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,22728,22728,22372,356,22312,416,,,Yes,Yes,DZA
+Europe,Western and Central Europe,Finland,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,22759,22759,19443,3316,21593,1165,,,Yes,Yes,FIN
+Europe,Western and Central Europe,Switzerland,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,22959,22959,19964,2995,20290,2669,0,,Yes,Yes,CHE
+Africa,North Africa,Egypt,HIST2019,2019,Offences related to drug trafficking,Hashish (resin),23283,23283,,,,,,,,,EGY
+Asia,South Asia,India,HIST2019,2019,Offences related to drug trafficking,Opioids,23337,23337,22172,1165,,,,,,Yes,IND
+Europe,Western and Central Europe,Denmark,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,23430,23430,,,,,,,,15,DNK
+Asia,East and South-East Asia,Malaysia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,23536,23536,21569,1967,685,22851,,,Yes,Yes,MYS
+Europe,Western and Central Europe,Germany,ARQ2022,2022,Other drug-related offences,Any Illicit drugs,23737,23737,20924,2813,22902,835,,,Yes,Yes,DEU
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug trafficking,ATS,23754,23754,19821,3933,,,,,,Yes,CHN
+Europe,Western and Central Europe,Germany,ARQ2023,2023,Other drug-related offences,Any Illicit drugs,23831,23831,21106,2725,22765,1066,,,Yes,Yes,DEU
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug use and/or drug possession,Non-specified,24013,24013,,,,,,,,Yes,TUR
+Europe,Western and Central Europe,Spain,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,24114,24114,20897,3217,23175,939,,,Yes,Yes,ESP
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,24699,24699,24430,269,,,,,,Yes,DZA
+Europe,Western and Central Europe,Switzerland,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,25080,25080,21707,3373,21883,3197,0,,Yes,Yes,CHE
+Asia,East and South-East Asia,Malaysia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,25277,25277,23428,1849,24607,537,,,Yes,Yes,MYS
+Europe,Western and Central Europe,Germany,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,25611,25611,22538,3073,24722,889,,,Yes,Yes,DEU
+Europe,Western and Central Europe,Switzerland,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,26330,26330,,,,,,,,Yes,CHE
+Europe,Western and Central Europe,Italy,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,26678,26678,24547,2131,25552,1126,,,Yes,Yes,ITA
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug trafficking,Cannabis-type,26821,26821,,,,,,,,Yes,TUR
+Europe,Western and Central Europe,Switzerland,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,27022,27022,23376,3646,22729,4293,0,,Yes,Yes,CHE
+Europe,Western and Central Europe,Spain,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,27141,27141,23362,3779,22297,666,,,Yes,Yes,ESP
+Asia,East and South-East Asia,Malaysia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,27283,27283,25473,1810,26964,319,0,,Yes,Yes,MYS
+Europe,Western and Central Europe,Italy,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,27669,27669,25555,2114,26423,1246,,,Yes,Yes,ITA
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug use and/or drug possession,Cocaine-type,27780,27780,25390,2390,,,,,,Yes,ARG
+Africa,North Africa,Algeria,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,27790,27790,27451,339,27065,725,,,Yes,Yes,DZA
+Europe,Eastern Europe,Ukraine,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,27970,,,,27707,263,,,Yes,Yes,UKR
+Europe,Western and Central Europe,Austria,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,28038,28038,23443,4595,23964,4074,,,Yes,Yes,AUT
+Europe,Western and Central Europe,Austria,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,28080,28080,23449,4631,23962,4118,,,Yes,Yes,AUT
+Europe,Eastern Europe,Ukraine,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,28204,,,,27941,263,,,Yes,Yes,UKR
+Europe,Western and Central Europe,Austria,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,28322,28322,23544,4777,24514,3808,1,,Yes,Yes,AUT
+Europe,Western and Central Europe,Spain,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,28678,28678,26670,2008,27993,685,,,Yes,Yes,ESP
+Asia,East and South-East Asia,Indonesia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,29143,29143,,,,,,,Yes,Yes,IDN
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,29152,29152,21503,7611,,,,,,Yes,AUS
+Europe,Western and Central Europe,Finland,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,29280,29279,24952,4328,17909,1014,,,Yes,Yes,FIN
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,29304,29304,27091,2213,,,,,,Yes,DEU
+Europe,Western and Central Europe,Finland,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,29375,29375,25215,4160,27664,1694,,,,Yes,FIN
+Europe,Western and Central Europe,Italy,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,30083,30083,27624,2459,29116,967,,,Yes,Yes,ITA
+Europe,Western and Central Europe,Italy,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,30166,30166,28092,2074,27523,2643,,,Yes,Yes,ITA
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,30404,30404,27418,2121,,,,,,Yes,BEL
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,30529,30529,29790,739,29810,719,,,,Yes,MAR
+Europe,Western and Central Europe,Spain,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,30841,30841,26275,4566,29329,752,,,Yes,Yes,ESP
+Europe,Western and Central Europe,Italy,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,31016,31016,28818,2198,28114,2902,,,Yes,Yes,ITA
+Europe,Western and Central Europe,Italy,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,31330,31330,28890,2440,30415,915,,,Yes,Yes,ITA
+Europe,Western and Central Europe,Poland,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,31577,31577,29259,2318,30067,1510,,,17,17,POL
+Europe,Western and Central Europe,Poland,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,32203,32203,30102,2101,30799,1404,,,17,17,POL
+Europe,Western and Central Europe,United Kingdom,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,32679,32679,,,,,,2020/21 financial year,Yes,Yes,GBR
+Europe,Western and Central Europe,Poland,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,32730,32730,30452,2278,31403,1313,,,17,17,POL
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug use and/or drug possession,ATS,33517,33517,,,,,,,,Yes,TUR
+Asia,East and South-East Asia,Indonesia,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,34858,34858,32788,2070,,,,,,,IDN
+Europe,Western and Central Europe,Italy,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,34914,34914,32439,2475,33633,1281,,,,,ITA
+Africa,North Africa,Algeria,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,34969,34969,34443,526,34585,384,,,Yes,Yes,DZA
+Europe,South-Eastern Europe,Türkiye,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,36038,36038,,,,,,,Yes,Yes,TUR
+Europe,Western and Central Europe,Austria,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,36457,36457,30961,5496,30678,5779,,,,Yes,AUT
+Europe,Western and Central Europe,Austria,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,36505,36505,28849,5636,29224,5261,2020,,Yes,Yes,AUT
+Europe,Western and Central Europe,Belgium,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,37034,37034,32861,3200,33573,3461,973,,Yes,Yes,BEL
+Asia,East and South-East Asia,Viet Nam,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,37101,37101,,,,,,,,,VNM
+Asia,East and South-East Asia,Philippines,ARQ2021,2021,Other drug-related offences,Any Illicit drugs,38590,38590,34468,4122,,,,,Yes,Yes,PHL
+Americas,South America,Colombia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,38876,38876,34618,4258,36988,1888,,,Yes,Yes,COL
+Asia,South Asia,India,HIST2019,2019,Offences related to drug trafficking,Cannabis-type,39373,39373,39038,335,,,,,,Yes,IND
+Africa,North Africa,Algeria,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,39409,39409,38922,487,,,,,,Yes,DZA
+Asia,East and South-East Asia,Indonesia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,39768,39768,,,,,,,Yes,Yes,IDN
+Europe,Western and Central Europe,Belgium,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,39817,39817,35322,3540,36079,3738,955,,Yes,Yes,BEL
+Europe,Western and Central Europe,Belgium,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,39995,39995,35487,3280,36543,3452,1228,,Yes,Yes,BEL
+Asia,East and South-East Asia,China,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,40801,40801,35693,5108,40503,298,,,Yes,Yes,CHN
+Asia,East and South-East Asia,Indonesia,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,40928,40928,,,,,,,Yes,Yes,IDN
+Europe,Western and Central Europe,Belgium,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,40998,40998,36271,3673,37543,3455,1054,,Yes,Yes,BEL
+Africa,North Africa,Algeria,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,41546,41546,41214,332,40998,548,,,Yes,Yes,DZA
+Europe,Western and Central Europe,Belgium,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,41847,41847,37252,3433,38106,3741,,,,Yes,BEL
+Asia,East and South-East Asia,Indonesia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,42258,42258,,,,,,,Yes,Yes,IDN
+Americas,South America,Colombia,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,43461,43456,38765,4691,41734,1727,,,Yes,Yes,COL
+Asia,East and South-East Asia,China,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,44333,44333,37564,6769,43695,399,,,,Yes,CHN
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug use and/or drug possession,ATS,44734,44734,36807,7927,,,,,,Yes,DEU
+Africa,North Africa,Algeria,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,45695,45695,45365,330,44771,924,,,Yes,Yes,DZA
+Europe,Western and Central Europe,Germany,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,45979,45979,40935,5044,41252,4727,,,Yes,Yes,DEU
+Oceania,Australia and New Zealand,Australia,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,46738,46738,36268,10100,44311,2397,370,,Yes,Yes,AUS
+Europe,Western and Central Europe,Germany,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,46926,46834,42095,4739,42296,4630,,,Yes,Yes,DEU
+Asia,East and South-East Asia,Philippines,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,46959,46959,41584,5375,46085,874,,,,Yes,PHL
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,47173,47173,42685,4488,38773,6579,,,,Yes,DEU
+Asia,East and South-East Asia,Philippines,HIST2019,2019,Offences related to drug trafficking,ATS,47197,47197,,,,,,,,,PHL
+Africa,North Africa,Algeria,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,47536,47536,47081,455,47109,427,,,Yes,Yes,DZA
+Europe,Western and Central Europe,Germany,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,48273,48273,43460,4813,33395,14878,,,21 and older,under 21,DEU
+Americas,South America,Colombia,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,48305,48305,43203,5102,46490,1815,,,Yes,Yes,COL
+Americas,South America,Colombia,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,48367,48367,43565,4802,46696,1671,,,Yes,Yes,COL
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,48431,39492,39758,8673,,,,,,Yes,AUS
+Europe,Western and Central Europe,Germany,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,49637,49637,44274,5363,44153,5484,,,Yes,Yes,DEU
+Asia,East and South-East Asia,Philippines,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,50248,50248,,,,,,,,,PHL
+Europe,Eastern Europe,Russian Federation,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,52038,52038,47352,4686,51547,491,,,Yes,Yes,RUS
+Europe,Eastern Europe,Russian Federation,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,54584,54584,50042,4542,53965,619,,,Yes,Yes,RUS
+Asia,East and South-East Asia,Malaysia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,56271,56271,53013,3258,2775,53496,,,Yes,Yes,MYS
+Americas,South America,Brazil,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,57667,57667,32182,3033,29790,5355,,,,Yes,BRA
+Asia,Near and Middle East/ South-West Asia,Saudi Arabia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,57747,57747,57272,475,56921,826,0,,Yes,Yes,SAU
+Oceania,Australia and New Zealand,Australia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,57806,57806,44540,12882,54326,3437,384,,Yes,Yes,AUS
+Asia,East and South-East Asia,China,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,58042,58042,49589,8453,57047,995,,,Yes,Yes,CHN
+Europe,South-Eastern Europe,Türkiye,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,59186,59186,,,,,,,Yes,Yes,TUR
+Asia,East and South-East Asia,Indonesia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,59536,59536,,,,,,,,,IDN
+Europe,Eastern Europe,Russian Federation,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,60835,60835,56375,4460,59811,1024,,,Yes,Yes,RUS
+Europe,Eastern Europe,Russian Federation,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,61093,61093,56357,4736,60262,831,,,Yes,Yes,RUS
+Africa,North Africa,Egypt,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,62076,62076,,,,,,,Yes,Yes,EGY
+Africa,North Africa,Egypt,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,62076,62076,,,61390,686,,,Yes,Yes,EGY
+Americas,South America,Colombia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,62268,62268,55862,6406,58535,3733,,,,Yes,COL
+Africa,North Africa,Egypt,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,62526,62526,,,61779,747,,,,,EGY
+Americas,South America,Argentina,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,63268,63268,57102,6166,59915,2503,,,Yes,Yes,ARG
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug trafficking,Any Illicit drugs,63559,63559,,,,,,,,Yes,TUR
+Asia,East and South-East Asia,China,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,65426,65426,56009,9417,64123,1303,,,Yes,Yes,CHN
+Americas,North America,United States of America,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,66036,66036,,,,,,,Yes,Yes,USA
+Europe,South-Eastern Europe,Türkiye,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,66070,66070,,,,,,,Yes,Yes,TUR
+Asia,East and South-East Asia,Malaysia,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,66238,66238,62470,3768,2718,63520,,,Yes,Yes,MYS
+Europe,South-Eastern Europe,Türkiye,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,68135,68135,,,,,,,Yes,Yes,TUR
+Americas,North America,United States of America,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,69590,69590,52255,17335,69590,,,,Yes,Yes,USA
+Europe,Western and Central Europe,Sweden,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,69875,69875,60412,9416,63067,6651,,,,Yes,SWE
+Europe,Western and Central Europe,Sweden,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,72207,72207,60936,11216,65418,6789,55,,Yes,Yes,SWE
+Europe,Western and Central Europe,Sweden,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,72811,72811,62087,10680,66413,6398,44,,Yes,Yes,SWE
+Asia,East and South-East Asia,Thailand,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,72997,72997,60892,7512,26574,1522,4593,,Yes,Yes,THA
+Asia,Near and Middle East/ South-West Asia,Pakistan,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,73295,73295,,,73295,,,,Yes,Yes,PAK
+Africa,North Africa,Egypt,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,73423,73423,,,,,,,Yes,Yes,EGY
+Oceania,Australia and New Zealand,Australia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,73525,73525,56005,17463,67486,5631,57,,Yes,Yes,AUS
+Asia,South Asia,India,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,74620,74620,72581,2039,74620,,,,,Yes,IND
+Europe,Western and Central Europe,Sweden,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,74900,74900,63706,11135,68516,6223,59,,Yes,Yes,SWE
+Asia,Near and Middle East/ South-West Asia,Pakistan,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,76724,76724,,,76724,,,,Yes,Yes,PAK
+Europe,Western and Central Europe,Sweden,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,76861,76861,65706,11113,69968,6760,42,,Yes,Yes,SWE
+Europe,Eastern Europe,Russian Federation,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,77123,77123,67956,9167,75751,1372,,,Yes,Yes,RUS
+Americas,South America,Argentina,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,77244,77244,69452,7777,73963,2541,15,,Yes,Yes,ARG
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug use and/or drug possession,Cannabis-type,77749,77749,,,,,,,,Yes,TUR
+Africa,North Africa,Algeria,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,77990,77990,77450,540,76725,1265,,,Yes,Yes,DZA
+Europe,Eastern Europe,Russian Federation,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,79666,79666,70759,8907,78141,1525,,,Yes,Yes,RUS
+Americas,South America,Argentina,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,81922,81922,72368,9554,79339,2583,,,Yes,Yes,ARG
+Americas,North America,Mexico,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,83046,83046,75899,4773,,,2374,,Yes,Yes,MEX
+Europe,Eastern Europe,Russian Federation,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,83137,83137,74674,8463,81438,1699,,,Yes,Yes,RUS
+Americas,South America,Argentina,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,84022,84022,75644,8378,81550,2472,0,,Yes,Yes,ARG
+Asia,East and South-East Asia,Thailand,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,84333,72979,73383,10950,,,,,,,THA
+Europe,Eastern Europe,Russian Federation,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,85147,85147,76245,8902,83397,1750,,,Yes,Yes,RUS
+Europe,Eastern Europe,Russian Federation,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,85425,85425,77119,8306,83743,1682,,,,Yes,RUS
+Oceania,Australia and New Zealand,Australia,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,88773,88773,67528,21077,83402,5370,,,,Yes,AUS
+Asia,East and South-East Asia,China,ARQ2020,2020,Offences related to drug trafficking,Any Illicit drugs,92124,92124,78100,14021,91398,726,3,,Yes,Yes,CHN
+Asia,Near and Middle East/ South-West Asia,Afghanistan,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,95855,95855,,,,,,,Yes,Yes,AFG
+Americas,South America,Brazil,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,95938,95938,34479,6311,32913,7348,,,,Yes,BRA
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,98775,98775,92753,6022,,,,,,Yes,ARG
+Asia,Near and Middle East/ South-West Asia,Pakistan,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,99234,99234,,,,,,,Yes,Yes,PAK
+Asia,Near and Middle East/ South-West Asia,Pakistan,ARQ2021,2021,Offences related to drug trafficking,Any Illicit drugs,99543,99543,,,99543,,,,Yes,Yes,PAK
+Americas,North America,Mexico,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,102545,102545,90159,5524,92797,2603,6862,,Yes,Yes,MEX
+Africa,North Africa,Algeria,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,103988,103988,103165,823,102588,1400,,,Yes,Yes,DZA
+Asia,East and South-East Asia,Malaysia,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,104327,104327,98927,5400,100802,3079,,,Yes,Yes,MYS
+Asia,East and South-East Asia,Malaysia,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,110748,110748,,,,,,,,Yes,MYS
+Oceania,Australia and New Zealand,Australia,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,114438,114438,83707,28517,104804,7457,2214,,Yes,Yes,AUS
+Europe,Western and Central Europe,France,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,116328,116328,105296,11032,96443,19885,0,,Yes,Yes,FRA
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,118294,118294,117840,454,,,,,,Yes,MAR
+Africa,North Africa,Morocco,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,122725,122725,122184,541,121020,1705,,,,Yes,MAR
+Americas,South America,Argentina,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,125646,125646,117277,8369,119876,4482,,,,Yes,ARG
+Asia,South Asia,India,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,126516,126516,,,,,,,Yes,Yes,IND
+Asia,South Asia,India,ARQ2023,2023,Offences related to drug trafficking,Any Illicit drugs,132954,132954,,,,,,,Yes,Yes,IND
+Asia,East and South-East Asia,Malaysia,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,136414,136414,130324,6090,133829,2585,0,,Yes,Yes,MYS
+Europe,Western and Central Europe,United Kingdom,ARQ2020,2020,Other drug-related offences,Any Illicit drugs,145142,145142,,,,,,2020/21 financial year,Yes,Yes,GBR
+Europe,South-Eastern Europe,Türkiye,HIST2020,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,156451,156451,,,,,,,,Yes,TUR
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug use and/or drug possession,Cannabis-type,160739,160739,142393,18346,,,,,,Yes,DEU
+Asia,South Asia,Bangladesh,HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,162847,162847,,,,,,,,Yes,BGD
+Europe,South-Eastern Europe,Türkiye,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,167531,167531,,,,,,,Yes,Yes,TUR
+Asia,South Asia,Sri Lanka,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,167767,162767,,,167767,,,,Yes,Yes,LKA
+Asia,East and South-East Asia,Thailand,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,172047,165986,158263,13784,,,,,,,THA
+Asia,East and South-East Asia,China,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,172791,172791,149497,23294,168116,4675,,,Yes,Yes,CHN
+Europe,South-Eastern Europe,Türkiye,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,174863,174863,,,,,,,Yes,Yes,TUR
+Asia,Near and Middle East/ South-West Asia,Iran (Islamic Republic of),HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,188412,188412,,,,,,,,Yes,IRN
+Europe,Western and Central Europe,Germany,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,210632,210632,183134,27498,189049,21583,,,Yes,Yes,DEU
+Europe,Western and Central Europe,Germany,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,212647,212647,184488,28159,189246,23401,,,Yes,Yes,DEU
+Europe,Western and Central Europe,Germany,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,222828,222828,192783,30045,197454,25374,,,Yes,Yes,DEU
+Asia,East and South-East Asia,Thailand,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,230584,230584,196778,18480,85705,4312,15326,,Yes,Yes,THA
+Europe,Western and Central Europe,Germany,HIST2019,2019,Offences related to drug use and/or drug possession,Any Illicit drugs,231418,231418,201350,30068,200270,31148,,,,Yes,DEU
+Asia,Near and Middle East/ South-West Asia,Iran (Islamic Republic of),HIST2019,2019,Offences related to drug trafficking,Any Illicit drugs,238524,238524,,,,,,,,,IRN
+Europe,South-Eastern Europe,Türkiye,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,240341,240341,,,,,,,Yes,Yes,TUR
+Europe,South-Eastern Europe,Türkiye,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,241821,241821,,,,,,,Yes,Yes,TUR
+Europe,Western and Central Europe,Germany,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,254773,254773,221192,33581,180747,74026,,,21 and older,under 21,DEU
+Asia,East and South-East Asia,Thailand,ARQ2022,2022,Offences related to drug trafficking,Any Illicit drugs,277739,277739,,,,,,,Yes,Yes,THA
+Europe,Western and Central Europe,France,ARQ2023,2023,Offences related to drug use and/or drug possession,Any Illicit drugs,278784,278784,255230,23554,260155,18629,0,,Yes,Yes,FRA
+Europe,Western and Central Europe,Spain,ARQ2020,2020,Offences related to drug use and/or drug possession,Any Illicit drugs,337772,337772,,,,,,,Yes,Yes,ESP
+Americas,North America,United States of America,ARQ2021,2021,Offences related to drug use and/or drug possession,Any Illicit drugs,498087,498087,,,,,,,Yes,Yes,USA
+Americas,North America,United States of America,ARQ2022,2022,Offences related to drug use and/or drug possession,Any Illicit drugs,787347,787347,573727,213620,744324,42846,,,Yes,Yes,USA

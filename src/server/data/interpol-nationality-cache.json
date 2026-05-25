@@ -1,0 +1,2309 @@
+{
+  "built": "2026-05-25T07:54:01.840Z",
+  "rows": [
+    {
+      "iso2": "AF",
+      "notice_type": "red",
+      "total": 8,
+      "error": null
+    },
+    {
+      "iso2": "AL",
+      "notice_type": "red",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "DZ",
+      "notice_type": "red",
+      "total": 17,
+      "error": null
+    },
+    {
+      "iso2": "AO",
+      "notice_type": "red",
+      "total": 7,
+      "error": null
+    },
+    {
+      "iso2": "AG",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "AR",
+      "notice_type": "red",
+      "total": 164,
+      "error": null
+    },
+    {
+      "iso2": "AM",
+      "notice_type": "red",
+      "total": 13,
+      "error": null
+    },
+    {
+      "iso2": "AU",
+      "notice_type": "red",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "AT",
+      "notice_type": "red",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "AZ",
+      "notice_type": "red",
+      "total": 38,
+      "error": null
+    },
+    {
+      "iso2": "BS",
+      "notice_type": "red",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "BH",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "BD",
+      "notice_type": "red",
+      "total": 59,
+      "error": null
+    },
+    {
+      "iso2": "BB",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "BY",
+      "notice_type": "red",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "BE",
+      "notice_type": "red",
+      "total": 8,
+      "error": null
+    },
+    {
+      "iso2": "BZ",
+      "notice_type": "red",
+      "total": 15,
+      "error": null
+    },
+    {
+      "iso2": "BJ",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "BT",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "BO",
+      "notice_type": "red",
+      "total": 120,
+      "error": null
+    },
+    {
+      "iso2": "BA",
+      "notice_type": "red",
+      "total": 68,
+      "error": null
+    },
+    {
+      "iso2": "BW",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "BR",
+      "notice_type": "red",
+      "total": 79,
+      "error": null
+    },
+    {
+      "iso2": "BN",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "BG",
+      "notice_type": "red",
+      "total": 31,
+      "error": null
+    },
+    {
+      "iso2": "BF",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "BI",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "CV",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "KH",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "CM",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "CA",
+      "notice_type": "red",
+      "total": 45,
+      "error": null
+    },
+    {
+      "iso2": "CF",
+      "notice_type": "red",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "TD",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "CL",
+      "notice_type": "red",
+      "total": 11,
+      "error": null
+    },
+    {
+      "iso2": "CN",
+      "notice_type": "red",
+      "total": 63,
+      "error": null
+    },
+    {
+      "iso2": "CO",
+      "notice_type": "red",
+      "total": 56,
+      "error": null
+    },
+    {
+      "iso2": "KM",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "CG",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "CR",
+      "notice_type": "red",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "CI",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "HR",
+      "notice_type": "red",
+      "total": 15,
+      "error": null
+    },
+    {
+      "iso2": "CU",
+      "notice_type": "red",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "CY",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "CZ",
+      "notice_type": "red",
+      "total": 15,
+      "error": null
+    },
+    {
+      "iso2": "KP",
+      "notice_type": "red",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "CD",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "DK",
+      "notice_type": "red",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "DJ",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "DM",
+      "notice_type": "red",
+      "total": 3,
+      "error": null
+    },
+    {
+      "iso2": "DO",
+      "notice_type": "red",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "EC",
+      "notice_type": "red",
+      "total": 12,
+      "error": null
+    },
+    {
+      "iso2": "EG",
+      "notice_type": "red",
+      "total": 8,
+      "error": null
+    },
+    {
+      "iso2": "SV",
+      "notice_type": "red",
+      "total": 775,
+      "error": null
+    },
+    {
+      "iso2": "GQ",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "ER",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "EE",
+      "notice_type": "red",
+      "total": 3,
+      "error": null
+    },
+    {
+      "iso2": "SZ",
+      "notice_type": "red",
+      "total": 17,
+      "error": null
+    },
+    {
+      "iso2": "ET",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "FJ",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "FI",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "FR",
+      "notice_type": "red",
+      "total": 57,
+      "error": null
+    },
+    {
+      "iso2": "GA",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "GM",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "GE",
+      "notice_type": "red",
+      "total": 35,
+      "error": null
+    },
+    {
+      "iso2": "DE",
+      "notice_type": "red",
+      "total": 15,
+      "error": null
+    },
+    {
+      "iso2": "GH",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "GR",
+      "notice_type": "red",
+      "total": 11,
+      "error": null
+    },
+    {
+      "iso2": "GD",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "GT",
+      "notice_type": "red",
+      "total": 176,
+      "error": null
+    },
+    {
+      "iso2": "GN",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "GW",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "GY",
+      "notice_type": "red",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "HT",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "HN",
+      "notice_type": "red",
+      "total": 28,
+      "error": null
+    },
+    {
+      "iso2": "HU",
+      "notice_type": "red",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "IS",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "IN",
+      "notice_type": "red",
+      "total": 226,
+      "error": null
+    },
+    {
+      "iso2": "ID",
+      "notice_type": "red",
+      "total": 10,
+      "error": null
+    },
+    {
+      "iso2": "IR",
+      "notice_type": "red",
+      "total": 19,
+      "error": null
+    },
+    {
+      "iso2": "IQ",
+      "notice_type": "red",
+      "total": 8,
+      "error": null
+    },
+    {
+      "iso2": "IE",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "IL",
+      "notice_type": "red",
+      "total": 26,
+      "error": null
+    },
+    {
+      "iso2": "IT",
+      "notice_type": "red",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "JM",
+      "notice_type": "red",
+      "total": 51,
+      "error": null
+    },
+    {
+      "iso2": "JP",
+      "notice_type": "red",
+      "total": 3,
+      "error": null
+    },
+    {
+      "iso2": "JO",
+      "notice_type": "red",
+      "total": 3,
+      "error": null
+    },
+    {
+      "iso2": "KZ",
+      "notice_type": "red",
+      "total": 12,
+      "error": null
+    },
+    {
+      "iso2": "KE",
+      "notice_type": "red",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "KI",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "KR",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "KW",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "KG",
+      "notice_type": "red",
+      "total": 36,
+      "error": null
+    },
+    {
+      "iso2": "LA",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "LV",
+      "notice_type": "red",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "LB",
+      "notice_type": "red",
+      "total": 11,
+      "error": null
+    },
+    {
+      "iso2": "LS",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "LR",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "LY",
+      "notice_type": "red",
+      "total": 3,
+      "error": null
+    },
+    {
+      "iso2": "LI",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "LT",
+      "notice_type": "red",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "LU",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MG",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MW",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MY",
+      "notice_type": "red",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "MV",
+      "notice_type": "red",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "ML",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "MT",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MH",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MR",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MU",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MX",
+      "notice_type": "red",
+      "total": 41,
+      "error": null
+    },
+    {
+      "iso2": "FM",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MD",
+      "notice_type": "red",
+      "total": 21,
+      "error": null
+    },
+    {
+      "iso2": "MC",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MN",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "ME",
+      "notice_type": "red",
+      "total": 11,
+      "error": null
+    },
+    {
+      "iso2": "MA",
+      "notice_type": "red",
+      "total": 10,
+      "error": null
+    },
+    {
+      "iso2": "MZ",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MM",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "NA",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "NR",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "NP",
+      "notice_type": "red",
+      "total": 15,
+      "error": null
+    },
+    {
+      "iso2": "NL",
+      "notice_type": "red",
+      "total": 12,
+      "error": null
+    },
+    {
+      "iso2": "NZ",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "NI",
+      "notice_type": "red",
+      "total": 67,
+      "error": null
+    },
+    {
+      "iso2": "NE",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "NG",
+      "notice_type": "red",
+      "total": 15,
+      "error": null
+    },
+    {
+      "iso2": "MK",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "NO",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "OM",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "PK",
+      "notice_type": "red",
+      "total": 172,
+      "error": null
+    },
+    {
+      "iso2": "PW",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "PA",
+      "notice_type": "red",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "PG",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "PY",
+      "notice_type": "red",
+      "total": 60,
+      "error": null
+    },
+    {
+      "iso2": "PE",
+      "notice_type": "red",
+      "total": 15,
+      "error": null
+    },
+    {
+      "iso2": "PH",
+      "notice_type": "red",
+      "total": 10,
+      "error": null
+    },
+    {
+      "iso2": "PL",
+      "notice_type": "red",
+      "total": 39,
+      "error": null
+    },
+    {
+      "iso2": "PT",
+      "notice_type": "red",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "QA",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "RO",
+      "notice_type": "red",
+      "total": 23,
+      "error": null
+    },
+    {
+      "iso2": "RU",
+      "notice_type": "red",
+      "total": 3014,
+      "error": null
+    },
+    {
+      "iso2": "RW",
+      "notice_type": "red",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "KN",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "LC",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "VC",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "WS",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "SM",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "ST",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "SA",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "SN",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "RS",
+      "notice_type": "red",
+      "total": 19,
+      "error": null
+    },
+    {
+      "iso2": "SC",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "SL",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "SG",
+      "notice_type": "red",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "SK",
+      "notice_type": "red",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "SI",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "SB",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "SO",
+      "notice_type": "red",
+      "total": 8,
+      "error": null
+    },
+    {
+      "iso2": "ZA",
+      "notice_type": "red",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "SS",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "ES",
+      "notice_type": "red",
+      "total": 8,
+      "error": null
+    },
+    {
+      "iso2": "LK",
+      "notice_type": "red",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "SD",
+      "notice_type": "red",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "SR",
+      "notice_type": "red",
+      "total": 10,
+      "error": null
+    },
+    {
+      "iso2": "SE",
+      "notice_type": "red",
+      "total": 20,
+      "error": null
+    },
+    {
+      "iso2": "CH",
+      "notice_type": "red",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "SY",
+      "notice_type": "red",
+      "total": 10,
+      "error": null
+    },
+    {
+      "iso2": "TJ",
+      "notice_type": "red",
+      "total": 36,
+      "error": null
+    },
+    {
+      "iso2": "TZ",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "TH",
+      "notice_type": "red",
+      "total": 12,
+      "error": null
+    },
+    {
+      "iso2": "TL",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "TG",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "TO",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "TT",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "TN",
+      "notice_type": "red",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "TR",
+      "notice_type": "red",
+      "total": 24,
+      "error": null
+    },
+    {
+      "iso2": "TM",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "TV",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "UG",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "UA",
+      "notice_type": "red",
+      "total": 52,
+      "error": null
+    },
+    {
+      "iso2": "AE",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "GB",
+      "notice_type": "red",
+      "total": 13,
+      "error": null
+    },
+    {
+      "iso2": "US",
+      "notice_type": "red",
+      "total": 101,
+      "error": null
+    },
+    {
+      "iso2": "UY",
+      "notice_type": "red",
+      "total": 45,
+      "error": null
+    },
+    {
+      "iso2": "UZ",
+      "notice_type": "red",
+      "total": 26,
+      "error": null
+    },
+    {
+      "iso2": "VU",
+      "notice_type": "red",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "VE",
+      "notice_type": "red",
+      "total": 29,
+      "error": null
+    },
+    {
+      "iso2": "VN",
+      "notice_type": "red",
+      "total": 46,
+      "error": null
+    },
+    {
+      "iso2": "YE",
+      "notice_type": "red",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "ZM",
+      "notice_type": "red",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "ZW",
+      "notice_type": "red",
+      "total": 8,
+      "error": null
+    },
+    {
+      "iso2": "AF",
+      "notice_type": "yellow",
+      "total": 32,
+      "error": null
+    },
+    {
+      "iso2": "AL",
+      "notice_type": "yellow",
+      "total": 138,
+      "error": null
+    },
+    {
+      "iso2": "DZ",
+      "notice_type": "yellow",
+      "total": 15,
+      "error": null
+    },
+    {
+      "iso2": "AO",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "AG",
+      "notice_type": "yellow",
+      "total": 3,
+      "error": null
+    },
+    {
+      "iso2": "AR",
+      "notice_type": "yellow",
+      "total": 156,
+      "error": null
+    },
+    {
+      "iso2": "AM",
+      "notice_type": "yellow",
+      "total": 7,
+      "error": null
+    },
+    {
+      "iso2": "AU",
+      "notice_type": "yellow",
+      "total": 22,
+      "error": null
+    },
+    {
+      "iso2": "AT",
+      "notice_type": "yellow",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "AZ",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "BS",
+      "notice_type": "yellow",
+      "total": 7,
+      "error": null
+    },
+    {
+      "iso2": "BH",
+      "notice_type": "yellow",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "BD",
+      "notice_type": "yellow",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "BB",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "BY",
+      "notice_type": "yellow",
+      "total": 176,
+      "error": null
+    },
+    {
+      "iso2": "BE",
+      "notice_type": "yellow",
+      "total": 23,
+      "error": null
+    },
+    {
+      "iso2": "BZ",
+      "notice_type": "yellow",
+      "total": 12,
+      "error": null
+    },
+    {
+      "iso2": "BJ",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "BT",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "BO",
+      "notice_type": "yellow",
+      "total": 275,
+      "error": null
+    },
+    {
+      "iso2": "BA",
+      "notice_type": "yellow",
+      "total": 22,
+      "error": null
+    },
+    {
+      "iso2": "BW",
+      "notice_type": "yellow",
+      "total": 38,
+      "error": null
+    },
+    {
+      "iso2": "BR",
+      "notice_type": "yellow",
+      "total": 82,
+      "error": null
+    },
+    {
+      "iso2": "BN",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "BG",
+      "notice_type": "yellow",
+      "total": 131,
+      "error": null
+    },
+    {
+      "iso2": "BF",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "BI",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "CV",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "KH",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "CM",
+      "notice_type": "yellow",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "CA",
+      "notice_type": "yellow",
+      "total": 88,
+      "error": null
+    },
+    {
+      "iso2": "CF",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "TD",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "CL",
+      "notice_type": "yellow",
+      "total": 68,
+      "error": null
+    },
+    {
+      "iso2": "CN",
+      "notice_type": "yellow",
+      "total": 26,
+      "error": null
+    },
+    {
+      "iso2": "CO",
+      "notice_type": "yellow",
+      "total": 1178,
+      "error": null
+    },
+    {
+      "iso2": "KM",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "CG",
+      "notice_type": "yellow",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "CR",
+      "notice_type": "yellow",
+      "total": 32,
+      "error": null
+    },
+    {
+      "iso2": "CI",
+      "notice_type": "yellow",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "HR",
+      "notice_type": "yellow",
+      "total": 116,
+      "error": null
+    },
+    {
+      "iso2": "CU",
+      "notice_type": "yellow",
+      "total": 10,
+      "error": null
+    },
+    {
+      "iso2": "CY",
+      "notice_type": "yellow",
+      "total": 15,
+      "error": null
+    },
+    {
+      "iso2": "CZ",
+      "notice_type": "yellow",
+      "total": 13,
+      "error": null
+    },
+    {
+      "iso2": "KP",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "CD",
+      "notice_type": "yellow",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "DK",
+      "notice_type": "yellow",
+      "total": 34,
+      "error": null
+    },
+    {
+      "iso2": "DJ",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "DM",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "DO",
+      "notice_type": "yellow",
+      "total": 42,
+      "error": null
+    },
+    {
+      "iso2": "EC",
+      "notice_type": "yellow",
+      "total": 595,
+      "error": null
+    },
+    {
+      "iso2": "EG",
+      "notice_type": "yellow",
+      "total": 25,
+      "error": null
+    },
+    {
+      "iso2": "SV",
+      "notice_type": "yellow",
+      "total": 177,
+      "error": null
+    },
+    {
+      "iso2": "GQ",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "ER",
+      "notice_type": "yellow",
+      "total": 11,
+      "error": null
+    },
+    {
+      "iso2": "EE",
+      "notice_type": "yellow",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "SZ",
+      "notice_type": "yellow",
+      "total": 13,
+      "error": null
+    },
+    {
+      "iso2": "ET",
+      "notice_type": "yellow",
+      "total": 14,
+      "error": null
+    },
+    {
+      "iso2": "FJ",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "FI",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "FR",
+      "notice_type": "yellow",
+      "total": 78,
+      "error": null
+    },
+    {
+      "iso2": "GA",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "GM",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "GE",
+      "notice_type": "yellow",
+      "total": 22,
+      "error": null
+    },
+    {
+      "iso2": "DE",
+      "notice_type": "yellow",
+      "total": 112,
+      "error": null
+    },
+    {
+      "iso2": "GH",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "GR",
+      "notice_type": "yellow",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "GD",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "GT",
+      "notice_type": "yellow",
+      "total": 615,
+      "error": null
+    },
+    {
+      "iso2": "GN",
+      "notice_type": "yellow",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "GW",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "GY",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "HT",
+      "notice_type": "yellow",
+      "total": 14,
+      "error": null
+    },
+    {
+      "iso2": "HN",
+      "notice_type": "yellow",
+      "total": 791,
+      "error": null
+    },
+    {
+      "iso2": "HU",
+      "notice_type": "yellow",
+      "total": 16,
+      "error": null
+    },
+    {
+      "iso2": "IS",
+      "notice_type": "yellow",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "IN",
+      "notice_type": "yellow",
+      "total": 119,
+      "error": null
+    },
+    {
+      "iso2": "ID",
+      "notice_type": "yellow",
+      "total": 14,
+      "error": null
+    },
+    {
+      "iso2": "IR",
+      "notice_type": "yellow",
+      "total": 114,
+      "error": null
+    },
+    {
+      "iso2": "IQ",
+      "notice_type": "yellow",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "IE",
+      "notice_type": "yellow",
+      "total": 47,
+      "error": null
+    },
+    {
+      "iso2": "IL",
+      "notice_type": "yellow",
+      "total": 26,
+      "error": null
+    },
+    {
+      "iso2": "IT",
+      "notice_type": "yellow",
+      "total": 23,
+      "error": null
+    },
+    {
+      "iso2": "JM",
+      "notice_type": "yellow",
+      "total": 358,
+      "error": null
+    },
+    {
+      "iso2": "JP",
+      "notice_type": "yellow",
+      "total": 11,
+      "error": null
+    },
+    {
+      "iso2": "JO",
+      "notice_type": "yellow",
+      "total": 11,
+      "error": null
+    },
+    {
+      "iso2": "KZ",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "KE",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "KI",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "KR",
+      "notice_type": "yellow",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "KW",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "KG",
+      "notice_type": "yellow",
+      "total": 10,
+      "error": null
+    },
+    {
+      "iso2": "LA",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "LV",
+      "notice_type": "yellow",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "LB",
+      "notice_type": "yellow",
+      "total": 8,
+      "error": null
+    },
+    {
+      "iso2": "LS",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "LR",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "LY",
+      "notice_type": "yellow",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "LI",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "LT",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "LU",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "MG",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MW",
+      "notice_type": "yellow",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "MY",
+      "notice_type": "yellow",
+      "total": 17,
+      "error": null
+    },
+    {
+      "iso2": "MV",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "ML",
+      "notice_type": "yellow",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "MT",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "MH",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MR",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "MU",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MX",
+      "notice_type": "yellow",
+      "total": 2494,
+      "error": null
+    },
+    {
+      "iso2": "FM",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MD",
+      "notice_type": "yellow",
+      "total": 20,
+      "error": null
+    },
+    {
+      "iso2": "MC",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "MN",
+      "notice_type": "yellow",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "ME",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "MA",
+      "notice_type": "yellow",
+      "total": 20,
+      "error": null
+    },
+    {
+      "iso2": "MZ",
+      "notice_type": "yellow",
+      "total": 3,
+      "error": null
+    },
+    {
+      "iso2": "MM",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "NA",
+      "notice_type": "yellow",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "NR",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "NP",
+      "notice_type": "yellow",
+      "total": 12,
+      "error": null
+    },
+    {
+      "iso2": "NL",
+      "notice_type": "yellow",
+      "total": 166,
+      "error": null
+    },
+    {
+      "iso2": "NZ",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "NI",
+      "notice_type": "yellow",
+      "total": 43,
+      "error": null
+    },
+    {
+      "iso2": "NE",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "NG",
+      "notice_type": "yellow",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "MK",
+      "notice_type": "yellow",
+      "total": 31,
+      "error": null
+    },
+    {
+      "iso2": "NO",
+      "notice_type": "yellow",
+      "total": 11,
+      "error": null
+    },
+    {
+      "iso2": "OM",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "PK",
+      "notice_type": "yellow",
+      "total": 40,
+      "error": null
+    },
+    {
+      "iso2": "PW",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "PA",
+      "notice_type": "yellow",
+      "total": 21,
+      "error": null
+    },
+    {
+      "iso2": "PG",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "PY",
+      "notice_type": "yellow",
+      "total": 16,
+      "error": null
+    },
+    {
+      "iso2": "PE",
+      "notice_type": "yellow",
+      "total": 69,
+      "error": null
+    },
+    {
+      "iso2": "PH",
+      "notice_type": "yellow",
+      "total": 13,
+      "error": null
+    },
+    {
+      "iso2": "PL",
+      "notice_type": "yellow",
+      "total": 43,
+      "error": null
+    },
+    {
+      "iso2": "PT",
+      "notice_type": "yellow",
+      "total": 10,
+      "error": null
+    },
+    {
+      "iso2": "QA",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "RO",
+      "notice_type": "yellow",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "RU",
+      "notice_type": "yellow",
+      "total": 67,
+      "error": null
+    },
+    {
+      "iso2": "RW",
+      "notice_type": "yellow",
+      "total": 5,
+      "error": null
+    },
+    {
+      "iso2": "KN",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "LC",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "VC",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "WS",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "SM",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "ST",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "SA",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "SN",
+      "notice_type": "yellow",
+      "total": 3,
+      "error": null
+    },
+    {
+      "iso2": "RS",
+      "notice_type": "yellow",
+      "total": 6,
+      "error": null
+    },
+    {
+      "iso2": "SC",
+      "notice_type": "yellow",
+      "total": 10,
+      "error": null
+    },
+    {
+      "iso2": "SL",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "SG",
+      "notice_type": "yellow",
+      "total": 3,
+      "error": null
+    },
+    {
+      "iso2": "SK",
+      "notice_type": "yellow",
+      "total": 55,
+      "error": null
+    },
+    {
+      "iso2": "SI",
+      "notice_type": "yellow",
+      "total": 28,
+      "error": null
+    },
+    {
+      "iso2": "SB",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "SO",
+      "notice_type": "yellow",
+      "total": 22,
+      "error": null
+    },
+    {
+      "iso2": "ZA",
+      "notice_type": "yellow",
+      "total": 375,
+      "error": null
+    },
+    {
+      "iso2": "SS",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "ES",
+      "notice_type": "yellow",
+      "total": 77,
+      "error": null
+    },
+    {
+      "iso2": "LK",
+      "notice_type": "yellow",
+      "total": 9,
+      "error": null
+    },
+    {
+      "iso2": "SD",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "SR",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "SE",
+      "notice_type": "yellow",
+      "total": 19,
+      "error": null
+    },
+    {
+      "iso2": "CH",
+      "notice_type": "yellow",
+      "total": 22,
+      "error": null
+    },
+    {
+      "iso2": "SY",
+      "notice_type": "yellow",
+      "total": 26,
+      "error": null
+    },
+    {
+      "iso2": "TJ",
+      "notice_type": "yellow",
+      "total": 36,
+      "error": null
+    },
+    {
+      "iso2": "TZ",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "TH",
+      "notice_type": "yellow",
+      "total": 3,
+      "error": null
+    },
+    {
+      "iso2": "TL",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "TG",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "TO",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "TT",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "TN",
+      "notice_type": "yellow",
+      "total": 4,
+      "error": null
+    },
+    {
+      "iso2": "TR",
+      "notice_type": "yellow",
+      "total": 33,
+      "error": null
+    },
+    {
+      "iso2": "TM",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "TV",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "UG",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "UA",
+      "notice_type": "yellow",
+      "total": 115,
+      "error": null
+    },
+    {
+      "iso2": "AE",
+      "notice_type": "yellow",
+      "total": 10,
+      "error": null
+    },
+    {
+      "iso2": "GB",
+      "notice_type": "yellow",
+      "total": 70,
+      "error": null
+    },
+    {
+      "iso2": "US",
+      "notice_type": "yellow",
+      "total": 215,
+      "error": null
+    },
+    {
+      "iso2": "UY",
+      "notice_type": "yellow",
+      "total": 64,
+      "error": null
+    },
+    {
+      "iso2": "UZ",
+      "notice_type": "yellow",
+      "total": 48,
+      "error": null
+    },
+    {
+      "iso2": "VU",
+      "notice_type": "yellow",
+      "total": 0,
+      "error": null
+    },
+    {
+      "iso2": "VE",
+      "notice_type": "yellow",
+      "total": 267,
+      "error": null
+    },
+    {
+      "iso2": "VN",
+      "notice_type": "yellow",
+      "total": 11,
+      "error": null
+    },
+    {
+      "iso2": "YE",
+      "notice_type": "yellow",
+      "total": 1,
+      "error": null
+    },
+    {
+      "iso2": "ZM",
+      "notice_type": "yellow",
+      "total": 2,
+      "error": null
+    },
+    {
+      "iso2": "ZW",
+      "notice_type": "yellow",
+      "total": 46,
+      "error": null
+    }
+  ]
+}

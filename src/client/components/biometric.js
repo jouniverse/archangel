@@ -49,7 +49,11 @@ export function mountBiometric(container, images = [], finalImage = null) {
   const statusLabel = container.querySelector('#bio-status-label');
 
   if (!images.length && !match) {
-    // No images — show placeholder indefinitely
+    // No images — show anonymous mask
+    imgEl.src = '/assets/anonymous-mask.jpeg';
+    imgEl.style.opacity = '0.7';
+    imgEl.style.filter  = 'grayscale(60%) contrast(1.1)';
+    placeholder.style.display = 'none';
     return () => {};
   }
 
@@ -65,7 +69,7 @@ export function mountBiometric(container, images = [], finalImage = null) {
   function cycleTick() {
     const src = cycleImages[cycleIdx % cycleImages.length];
     imgEl.src = src;
-    imgEl.onerror = () => { imgEl.src = ''; imgEl.style.display = 'none'; };
+    imgEl.onerror = () => { imgEl.src = '/assets/anonymous-mask.jpeg'; imgEl.onerror = null; };
     cycleIdx++;
   }
 
@@ -82,8 +86,9 @@ export function mountBiometric(container, images = [], finalImage = null) {
       imgEl.style.filter  = 'grayscale(20%) contrast(1.1)';
       imgEl.style.display = 'block';
       imgEl.onerror = () => {
-        imgEl.style.display = 'none';
-        placeholder.style.display = 'flex';
+        imgEl.src = '/assets/anonymous-mask.jpeg';
+        imgEl.onerror = null;
+        placeholder.style.display = 'none';
       };
     }
 

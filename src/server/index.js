@@ -17,6 +17,10 @@ import { join, dirname } from 'path';
 import fbirouter      from './routes/fbi.js';
 import interpolrouter from './routes/interpol.js';
 import datarouter     from './routes/data.js';
+import countriesrouter from './routes/countries.js';
+import hapirouter      from './routes/hapi.js';
+import wbrouter        from './routes/worldbank.js';
+import scrapedrouter   from './routes/scraped.js';
 
 dotenv.config({ path: join(dirname(fileURLToPath(import.meta.url)), '../../.env') });
 
@@ -39,9 +43,13 @@ app.use(compress());
 app.use(express.json());
 
 // ── Routes ────────────────────────────────────────────────────
-app.use('/api/fbi',      fbirouter);
-app.use('/api/interpol', interpolrouter);
-app.use('/api/data',     datarouter);
+app.use('/api/fbi',       fbirouter);
+app.use('/api/interpol',  interpolrouter);
+app.use('/api/data',      datarouter);
+app.use('/api/countries', countriesrouter);
+app.use('/api/hapi',      hapirouter);
+app.use('/api/worldbank', wbrouter);
+app.use('/api/scraped',   scrapedrouter);
 
 // ── Health check ──────────────────────────────────────────────
 app.get('/api/health', (_req, res) => {
