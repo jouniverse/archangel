@@ -447,6 +447,9 @@ input:focus {
   opacity: 0.5;
 }
 
+.hud-nav__link-label { /* shown by default on desktop */ }
+.hud-nav__link-short { display: none; /* revealed only on smallest mobile */ }
+
 .hud-nav__sys {
   display: flex;
   align-items: center;
@@ -473,6 +476,11 @@ input:focus {
   animation: pulse-cyan 2s ease-out infinite;
 }
 
+/* --- Mobile branding bar (hidden on desktop) --- */
+.mobile-brand {
+  display: none;
+}
+
 /* --- Page layout --- */
 .page {
   padding-top: var(--nav-height);
@@ -484,10 +492,10 @@ input:focus {
 }
 
 /* --- Grid --- */
-.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--module-gap); }
-.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--module-gap); }
-.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--module-gap); }
-.grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--module-gap); }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--module-gap);}
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--module-gap);}
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--module-gap);}
+.grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--module-gap);}
 
 /* --- Scrollable region --- */
 .scrollable {
@@ -504,6 +512,7 @@ input:focus {
   padding: var(--space-4);
   border: 1px solid var(--color-border);
   background: var(--color-surface-low);
+  overflow: hidden;
 }
 .stat__label {
   font-family: var(--font-header);
@@ -528,6 +537,18 @@ input:focus {
   margin-top: var(--space-1);
   letter-spacing: 0.1em;
   text-transform: uppercase;
+}
+
+/* Alert stripe decoration on Ghost stat cards */
+.stat__alert-stripe {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: auto;
+  opacity: 0.6;
+  pointer-events: none;
+  display: block;
 }
 
 /* --- Empty / Error state --- */
@@ -1142,6 +1163,7 @@ input:focus {
   position: relative;
   width: 100%;
   height: 480px;
+  margin-top: 30px;
 }
 
 /* Scan lines overlay */
@@ -1231,6 +1253,7 @@ input:focus {
   border-bottom: 1px solid var(--color-border);
   text-decoration: none;
   color: inherit;
+  font-weight: 600;
   transition: background 0.1s;
 }
 
@@ -1790,8 +1813,213 @@ input:focus {
 
 
 /* ============================================================
-   RESPONSIVE ADJUSTMENTS
+   MOBILE -RESPONSIVE ADJUSTMENTS
    ============================================================ */
+
+/* === Bottom navigation bar on mobile / touch tablets (≤1024px, or coarse-pointer ≤1366px) === */
+@media (max-width: 1024px), (pointer: coarse) and (max-width: 1366px) {
+
+  /* Move nav from top to bottom */
+  .hud-nav {
+    top: auto;
+    bottom: 0;
+    border-bottom: none;
+    border-top: var(--border-width) solid var(--color-border);
+    padding: 0;
+  }
+
+  /* Hide brand logo/name and system status indicator */
+  .hud-nav__brand,
+  .hud-nav__sys { display: none; }
+
+  /* Links fill the full bottom bar equally */
+  .hud-nav__links { width: 100%; }
+
+  .hud-nav__link {
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    padding: 0;
+    border-left: none;
+    border-right: var(--border-width) solid var(--color-border);
+    font-size: 9px;
+    letter-spacing: 0.1em;
+  }
+  .hud-nav__link:first-child { border-left: none; }
+  .hud-nav__link:last-child  { border-right: none; }
+
+  /* Active underline: move to top edge (nav is at bottom) */
+  .hud-nav__link.is-active::after {
+    top: 0;
+    bottom: auto;
+  }
+
+  /* Show full labels on tablet/larger mobile; short labels hidden */
+  .hud-nav__link-label { display: inline; }
+  .hud-nav__link-short { display: none; }
+
+  /* Mobile branding bar: fixed at top */
+  .mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 36px;
+    background: rgba(13, 14, 19, 0.95);
+    border-bottom: var(--border-width) solid var(--color-border);
+    padding: 0 12px;
+    z-index: var(--z-nav);
+    backdrop-filter: blur(4px);
+  }
+
+  .mobile-brand__logo {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+
+  .mobile-brand__name {
+    font-family: var(--font-header);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+  }
+
+  /* Page: add top padding for branding bar, bottom padding for nav */
+  .page {
+    padding-top: 36px;
+    padding-bottom: var(--nav-height);
+  }
+
+  /* Ghost layout: cancel the negative margin-top that offset the old top padding */
+  .ghost-layout { margin-top: 0; }
+
+  .ghost-map-section {
+    margin-top: 0;
+  }
+
+  /* Ghost stat cards: side margins to prevent content hitting edges */
+  .ghost-stats.grid-4 {
+    margin: 0 2px;
+  }
+
+  .stat {
+    padding: var(--space-1);
+  }
+
+  /* Ghost lower (intel feed + data stream): side margins to prevent content hitting edges */
+  .ghost-lower {
+    margin-left: 2px;
+    margin-right: 2px;
+  }
+
+  /* Sentinel */
+  .sentinel-top, .sentinel-filters, .sentinel-results-header, .sentinel-grid, .pagination-bottom {
+    margin-left: 2px;
+    margin-right: 2px;
+  }
+
+  /* Wraith */
+
+  .wraith-back-row {
+    margin-left: 8px;
+    margin-right: 8px;
+  }
+
+  .wraith-sidebar, .wraith-dossier {
+    margin-left: 2px;
+    margin-right: 2px;
+  }
+
+  /* Oracle */
+  .oracle-layout {
+    margin-left: 8px;
+    margin-right: 8px;
+  }
+
+  /* Map header wraps so the Reset button appears on its own line below the title */
+  .map__header {
+    flex-wrap: wrap;
+  }
+
+  /* Center the 'Top Nationalities' charts in 'Most Wanted Intelligence' */
+  .chart-body {
+    min-height: 0;
+  }
+
+  .drug-ctrl {
+    max-width: 350px;
+  }
+
+  .drug-controls {
+    margin-bottom: 15px;
+  }
+
+
+  /* Crime/Trafficking containers: horizontal scroll for wide tables on mobile */
+  #svc-table-area, #corr-table-area, #just-table-area,
+  #traf-fa-table-area, #traf-hu-table-area, #traf-wl-table-area {
+    overflow-x: auto;
+  }
+
+}
+
+/* === Portrait tablet (500–900px): sidebar images side-by-side ===
+   On iPad 11" portrait (834px) the wraith-grid collapses to single column
+   and the sidebar fills full width, making images huge. Display them
+   side-by-side within the sidebar at this size range. */
+@media (min-width: 500px) and (max-width: 900px) {
+  .wraith-sidebar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  /*  Oracle */
+  .oracle-map-panels {
+    grid-auto-flow: row;
+    grid-template-columns: 1fr;
+    gap: var(--space-2);
+  }
+
+  .oracle-country-panel {
+    max-height: 150px;
+  }
+
+  .oracle-map-overview, .oracle-map-detail {
+    max-height: 250px;
+  }
+
+   /* Keep the controls container but only show the Reset button */
+  .oracle-map-controls {
+    flex-basis: 100%;
+    justify-content: flex-end;
+    margin-left: 0;
+    margin-top: 8px;
+    margin-bottom: 3px;
+  }
+
+  /* Hide toggle labels, separator and toggle buttons; Reset button lacks .oracle-map-btn -> Will fit in vertical iPad*/
+  /* .oracle-map-ctrl-label,
+  .oracle-map-ctrl-sep,
+  .oracle-map-btn {
+    display: none;
+  } */
+
+  .drug-controls {
+    gap: 6px;
+    margin-bottom: 15px;
+  }
+
+}
+
 @media (max-width: 768px) {
   .grid-2, .grid-3, .grid-4, .grid-5 {
     grid-template-columns: 1fr;
@@ -1801,9 +2029,139 @@ input:focus {
   }
   .ghost-map-section {
     height: 300px;
+    margin-top: 0;
   }
-  .dossier-fields--2col,
-  .dossier-fields--3col {
+
+  /* Ghost stat cards: 2-column grid (higher specificity beats generic .grid-4 collapse) */
+  .ghost-stats.grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-2);
+    margin: 0 2px;
+  }
+
+  .stat {
+    padding: var(--space-1);
+  }
+
+  /* Sentinel */
+  .cli-input-wrap {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-2);
+  }
+
+  .sentinel-filters {
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .sentinel-filters .btn {
+    flex-direction: column;
+  }
+
+  .sentinel-results-header { 
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-2); 
+  }
+
+  /* Wraith */
+
+  .wraith-back-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+
+  .wraith-sidebar, .wraith-dossier {
+    margin-left: 2px;
+    margin-right: 2px;
+  }
+
+  /* === Country Context inline-grid overrides on small screens ===
+   The security scores (GCI/LSG/CPI) and National Risk Index blocks use
+   inline grid styles. Class names are added in JS so we can override
+   them here via !important at narrow widths. */
+  .ni-scores-grid {
+    grid-template-columns: repeat(1, 1fr) !important;
+  }
+  .ni-risk-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  /*  Oracle */
+
+   /* Keep the controls container but only show the Reset button */
+  .oracle-map-controls {
+    flex-basis: 100%;
+    justify-content: flex-end;
+    margin-left: 0;
+  }
+
+  .oracle-map-controls {
+    margin-top: 7px;
+    margin-bottom: 3px;
+  }
+
+  /* Hide toggle labels, separator and toggle buttons; Reset button lacks .oracle-map-btn */
+  .oracle-map-ctrl-label,
+  .oracle-map-ctrl-sep,
+  .oracle-map-btn {
+    display: none;
+  }
+
+  /* Indicators: 2 items per row at narrow widths */
+  .oracle-indicators-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+
+  .oracle-map-panels {
+    grid-auto-flow: row;
     grid-template-columns: 1fr;
+    gap: var(--space-2);
   }
+
+  .oracle-country-panel {
+    max-height: 170px;
+  }
+
+  .oracle-map-overview, .oracle-map-detail {
+    max-height: 250px;
+  }
+
+  /* Security Situation: GCI/LSG scores stack to single column */
+  .sec-scores-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Most Wanted Intelligence: stat cards 2-per-row (overrides generic .grid-5 collapse to 1fr) */
+  .mwi-stat-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  /* Most Wanted Intelligence: Top Nationalities stack to 1 per row */
+  .nat-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Most Wanted Intelligence: Person Classification + Subject Categories on separate rows */
+  .mwi-row2 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .drug-controls {
+    margin-bottom: 15px;
+  }
+
+}
+
+/* === Tiny screens (iPhone ≤430px) */
+@media (max-width: 430px) {
+
+  /* Map HUD: hide static title, keep dynamic marker count */
+  .ghost-map-hud__corner.tl { display: none; }
 }

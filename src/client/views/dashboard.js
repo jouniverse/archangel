@@ -141,6 +141,7 @@ function renderShell() {
         <p class="stat__value" id="stat-fbi">—</p>
         <p class="stat__sub text-dim">ACTIVE MOST WANTED</p>
       </div>
+      <img class="stat__alert-stripe" src="/assets/alert-primary.svg" aria-hidden="true" alt="">
     </div>
     <div class="stat module">
       <div class="module__body">
@@ -148,6 +149,7 @@ function renderShell() {
         <p class="stat__value" id="stat-red">—</p>
         <p class="stat__sub text-dim">INTERPOL WANTED</p>
       </div>
+      <img class="stat__alert-stripe" src="/assets/alert-primary.svg" aria-hidden="true" alt="">
     </div>
     <div class="stat module">
       <div class="module__body">
@@ -155,13 +157,15 @@ function renderShell() {
         <p class="stat__value" id="stat-yellow">—</p>
         <p class="stat__sub text-dim">MISSING PERSONS</p>
       </div>
+      <img class="stat__alert-stripe" src="/assets/alert-primary.svg" aria-hidden="true" alt="">
     </div>
     <div class="stat module">
       <div class="module__body">
         <p class="stat__label uppercase-label text-muted">UN SANCTIONS</p>
         <p class="stat__value" id="stat-un">—</p>
-        <p class="stat__sub text-dim">LISTED INDIVDUALS AND ENTITIES</p>
+        <p class="stat__sub text-dim">LISTED SUBJECTS</p>
       </div>
+      <img class="stat__alert-stripe" src="/assets/alert-primary.svg" aria-hidden="true" alt="">
     </div>
   </div>
 

@@ -2,7 +2,7 @@
 <html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
   <title>ARCHANGEL // OSINT INTELLIGENCE PLATFORM</title>
 
   <!-- Favicon -->
@@ -36,6 +36,12 @@
     <div class="cursor__crosshair-v"></div>
   </div>
 
+  <!-- Mobile branding bar (logo + name at top; hidden on desktop) -->
+  <div class="mobile-brand" aria-hidden="true">
+    <img src="/assets/archangel-logo-primary.svg" alt="" class="mobile-brand__logo" />
+    <span class="mobile-brand__name">Archangel</span>
+  </div>
+
   <!-- HUD Navigation -->
   <nav class="hud-nav" id="hud-nav">
     <div class="hud-nav__brand">
@@ -46,19 +52,23 @@
     <div class="hud-nav__links" role="navigation" aria-label="Main navigation">
       <a href="#/" class="hud-nav__link glitch-hover" data-view="ghost">
         <span class="hud-nav__link-num">01</span>
-        GHOST
+        <span class="hud-nav__link-label">GHOST</span>
+        <span class="hud-nav__link-short" aria-hidden="true">G</span>
       </a>
       <a href="#/search" class="hud-nav__link glitch-hover" data-view="sentinel">
         <span class="hud-nav__link-num">02</span>
-        SENTINEL
+        <span class="hud-nav__link-label">SENTINEL</span>
+        <span class="hud-nav__link-short" aria-hidden="true">S</span>
       </a>
       <a href="#/" class="hud-nav__link glitch-hover" data-view="wraith" id="nav-wraith">
         <span class="hud-nav__link-num">03</span>
-        WRAITH
+        <span class="hud-nav__link-label">WRAITH</span>
+        <span class="hud-nav__link-short" aria-hidden="true">W</span>
       </a>
       <a href="#/analytics" class="hud-nav__link glitch-hover" data-view="oracle">
         <span class="hud-nav__link-num">04</span>
-        ORACLE
+        <span class="hud-nav__link-label">ORACLE</span>
+        <span class="hud-nav__link-short" aria-hidden="true">O</span>
       </a>
     </div>
 

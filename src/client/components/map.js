@@ -6,6 +6,9 @@
  * backed by public OpenStreetMap tiles (no token required).
  */
 
+import { GeoGrid } from 'geogrid-maplibre-gl';
+import 'geogrid-maplibre-gl/dist/geogrid.css';
+
 const DARK_STYLE = {
   version: 8,
   name: 'archangel-dark',
@@ -99,7 +102,25 @@ export function mountMap(container) {
 
   mapInstance = map;
 
+  // Coordinate grid — subtle tactical graticule overlay
+  const grid = new GeoGrid({
+    map,
+    gridStyle: {
+      color: 'rgba(0, 219, 233, 0.33)',
+      width: 0.6,
+      dasharray: [4, 8],
+    },
+    labelStyle: {
+      color: 'rgba(0, 219, 233, 0.5)',
+      fontSize: '9px',
+      fontFamily: 'monospace',
+      textShadow: '0 0 4px rgba(0,0,0,0.9)',
+    },
+    zoomLevelRange: [1, 12],
+  });
+
   function teardown() {
+    try { grid.remove(); } catch (_) { /* already cleaned up */ }
     markersRef.forEach(m => m.remove());
     markersRef = [];
     map.remove();

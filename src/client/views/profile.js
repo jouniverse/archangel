@@ -50,7 +50,7 @@ async function drawLine(mountEl, series, { yLabel = '', curve = 'linear' } = {})
   const legendRows = Math.ceil(series.length / 2);
   const legendH  = legendRows * 16 + 8;
   const H = 240 + legendH;
-  const margin = { top: 12, right: 16, bottom: 36, left: 56 };
+  const margin = { top: 12, right: 16, bottom: 36, left: 40 };
 
   function doRender(W) {
     mountEl.innerHTML = '';
@@ -68,8 +68,11 @@ async function drawLine(mountEl, series, { yLabel = '', curve = 'linear' } = {})
     g.append('g').call(D3.axisLeft(y).ticks(5).tickSize(-innerW).tickFormat(D3.format('.2s')))
       .selectAll('text').attr('fill', '#9ca3af').attr('font-size', 10);
     g.selectAll('.tick line').attr('stroke', '#2d3748').attr('stroke-dasharray', '3,3');
+    const maxTicks = Math.max(3, Math.floor(innerW / 60));
+    const tickStep = Math.max(1, Math.ceil(allYears.length / maxTicks));
+    const xTicks = allYears.filter((_, i) => i % tickStep === 0);
     g.append('g').attr('transform', `translate(0,${innerH})`)
-      .call(D3.axisBottom(x).tickValues(allYears).tickFormat(D3.format('d')))
+      .call(D3.axisBottom(x).tickValues(xTicks).tickFormat(D3.format('d')))
       .selectAll('text').attr('fill', '#9ca3af').attr('font-size', 10);
     g.selectAll('.domain').attr('stroke', CHART_MUTED);
     series.forEach((s, i) => {
@@ -404,7 +407,7 @@ function renderCountrySection(iso2, crimeData, countryInfo, extraData = {}) {
   if (gci || lsg || cpiScore != null) {
     scoresHtml = `
 <div class="divider" style="margin-top:var(--space-3)"></div>
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-4);margin-bottom:var(--space-2)">
+<div class="ni-scores-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-4);margin-bottom:var(--space-2)">
   <div>
     <p class="uppercase-label text-muted" style="font-size:9px;margin-bottom:var(--space-2)">GLOBAL CYBERSECURITY INDEX</p>
     ${scoreBar(gci?.score, gci?.year)}
@@ -432,7 +435,7 @@ function renderCountrySection(iso2, crimeData, countryInfo, extraData = {}) {
     riskHtml = `
 <div class="divider" style="margin-top:var(--space-3)"></div>
 <p class="uppercase-label text-muted" style="font-size:9px;margin-bottom:var(--space-2)">NATIONAL RISK INDEX &nbsp;·&nbsp; HDX HAPI</p>
-<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-3);margin-bottom:var(--space-2)">
+<div class="ni-risk-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-3);margin-bottom:var(--space-2)">
   <div>
     <span class="uppercase-label text-muted" style="font-size:9px">RISK CLASS</span><br>
     <span class="data-value" style="font-size:20px;color:${clrStr}">${escapeHtml(String(nr.risk_class ?? '—'))}</span>

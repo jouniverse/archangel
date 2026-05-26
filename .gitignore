@@ -10,6 +10,7 @@ src/.DS_Store
 freezer/
 notes/
 test/
+package/
 
 # Python files
 venv/

@@ -13,6 +13,8 @@ import { getRedNotices, getYellowNotices, getUNNotices,
 import { getCrimeStats, getDrugStats, getTraffickingStats, getUnodcRegions, getDrugPrevalenceNational } from '../services/crime-data.js';
 import { scramble }                                                from '../components/scramble.js';
 import { countUp }                                                 from '../components/sequencer.js';
+import { GeoGrid }                                                 from 'geogrid-maplibre-gl';
+import 'geogrid-maplibre-gl/dist/geogrid.css';
 
 // ── D3 lazy loader ────────────────────────────────────────────
 
@@ -511,7 +513,7 @@ function renderShell() {
 
   <!-- Interactive global map — 3-panel layout -->
   <div class="module">
-    <div class="module__header">
+    <div class="module__header map__header">
       <span class="module__id">ORC-MAP</span>
       <span class="module__title" id="oracle-map-title" data-scramble="GLOBAL INTELLIGENCE MAP — WORLD">GLOBAL INTELLIGENCE MAP — WORLD</span>
       <div class="oracle-map-controls">
@@ -589,7 +591,7 @@ function renderShell() {
     </button>
     <div class="collapsible-body hidden" id="body-fugitive">
       <!-- FBI + Interpol + UN stat counters -->
-      <div class="grid-5" style="margin-bottom:var(--space-4)">
+      <div class="grid-5 mwi-stat-grid" style="margin-bottom:var(--space-4)">
         <div class="stat module scan-beam"><div class="module__body">
           <p class="stat__label uppercase-label text-muted">FBI WANTED</p>
           <p class="stat__value" id="stat-fbi">—</p>
@@ -637,7 +639,7 @@ function renderShell() {
       <!-- Top Nationalities: FBI + Interpol Red + Yellow (world only) -->
       <div class="module" id="chart-world-nat-row" style="margin-bottom:var(--space-3)">
         <div class="module__header"><span class="module__id">ORC-MW02</span><span class="module__title">TOP NATIONALITIES</span></div>
-        <div class="module__body" style="display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-4)">
+        <div class="module__body nat-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-4)">
           <div>
             <p class="uppercase-label text-muted" style="font-size:10px;letter-spacing:.08em;margin-bottom:var(--space-2)">FBI WANTED</p>
             <div class="chart-body" id="chart-nat-fbi"></div>
@@ -653,7 +655,7 @@ function renderShell() {
         </div>
       </div>
       <!-- Person Classification (1/3) + Subject Categories (2/3) (world only) -->
-      <div id="chart-world-row2" style="display:grid;grid-template-columns:1fr 2fr;gap:var(--module-gap);margin-bottom:var(--space-3);align-items:start">
+      <div id="chart-world-row2" class="mwi-row2" style="display:grid;grid-template-columns:1fr 2fr;gap:var(--module-gap);margin-bottom:var(--space-3);align-items:start">
         <div class="module" id="chart-person-class-wrap">
           <div class="module__header"><span class="module__id">ORC-MW03</span><span class="module__title">PERSON CLASSIFICATION — FBI</span></div>
           <div class="module__body chart-body" id="chart-person-class"></div>
@@ -1114,7 +1116,7 @@ async function drawLine(mountEl, series, { yLabel = '', curve = 'monotone' } = {
   const legendRows  = Math.ceil(series.length / 2);
   const legendH     = legendRows * 16 + 8;
   const H           = 240 + legendH;
-  const margin      = { top: 12, right: 16, bottom: 36, left: 56 };
+  const margin      = { top: 12, right: 16, bottom: 36, left: 40 };
 
   function doRender(W) {
     mountEl.innerHTML = '';
@@ -1138,9 +1140,17 @@ async function drawLine(mountEl, series, { yLabel = '', curve = 'monotone' } = {
     g.append('g').call(D3.axisLeft(y).ticks(5).tickSize(-innerW).tickFormat(D3.format('.2s')))
       .selectAll('text').attr('fill', '#9ca3af').attr('font-size', 10);
     g.selectAll('.tick line').attr('stroke', '#2d3748').attr('stroke-dasharray', '3,3');
+    // On wide charts (desktop/tablet) show all data-year ticks; on narrow screens reduce them
+    let xTicks;
+    if (innerW >= 480) {
+      xTicks = allYears; // desktop: every data year
+    } else {
+      const maxTicks = Math.max(3, Math.floor(innerW / 60));
+      const tickStep = Math.max(1, Math.ceil(allYears.length / maxTicks));
+      xTicks = allYears.filter((_, i) => i % tickStep === 0);
+    }
     g.append('g').attr('transform', `translate(0,${innerH})`)
-      // Use exact data years as tick values — no duplicates, no spurious intermediate ticks
-      .call(D3.axisBottom(x).tickValues(allYears).tickFormat(D3.format('d')))
+      .call(D3.axisBottom(x).tickValues(xTicks).tickFormat(D3.format('d')))
       .selectAll('text').attr('fill', '#9ca3af').attr('font-size', 10);
     g.selectAll('.domain').attr('stroke', MUTED);
 
@@ -3533,8 +3543,8 @@ async function renderTrafFaPane() {
   if (!iso3) {
     // World view: year dropdown + sex dropdown, table only (no chart)
     if (chartArea) chartArea.style.display = 'none';
-    if (yearCtrl) yearCtrl.style.display = 'block';
-    if (sexCtrl)  sexCtrl.style.display  = 'block';
+    if (yearCtrl) yearCtrl.style.display = '';
+    if (sexCtrl)  sexCtrl.style.display  = '';
     if (togDiv)   togDiv.style.display   = 'none';
 
     const yearSel = $('traf-fa-year');
@@ -3779,10 +3789,10 @@ async function renderTrafHuPane() {
   if (!iso3) {
     // World view: dim=Total, cat=Total forced; table only (no chart)
     if (chartArea) chartArea.style.display = 'none';
-    if (yearCtrl) yearCtrl.style.display = 'block';
+    if (yearCtrl) yearCtrl.style.display = '';
     if (dimCtrl)  dimCtrl.style.display  = 'none';
     if (catCtrl)  catCtrl.style.display  = 'none';
-    if (sexCtrl)  sexCtrl.style.display  = 'block';
+    if (sexCtrl)  sexCtrl.style.display  = '';
     if (togDiv)   togDiv.style.display   = 'none';
     if (rangeBtn) rangeBtn.style.display = 'inline-block';
 
@@ -3840,8 +3850,8 @@ async function renderTrafHuPane() {
     // Country view: all dim/cat dropdowns available; sex toggles; range btn
     if (chartArea) chartArea.style.display = '';
     if (yearCtrl) yearCtrl.style.display = 'none';
-    if (dimCtrl)  dimCtrl.style.display  = 'block';
-    if (catCtrl)  catCtrl.style.display  = 'block';
+    if (dimCtrl)  dimCtrl.style.display  = '';
+    if (catCtrl)  catCtrl.style.display  = '';
     if (sexCtrl)  sexCtrl.style.display  = 'none';
     if (togDiv)   togDiv.style.display   = 'flex';
     if (rangeBtn) rangeBtn.style.display = 'inline-block';
@@ -4209,6 +4219,8 @@ function renderIndicatorsGrid(container, indicators, countryName, iso2) {
 
 let oracleMap     = null;  // overview map (center panel)
 let oracleZoomMap = null;  // detail/zoom map (right panel)
+let ovGrid        = null;  // GeoGrid for overview map
+let zmGrid        = null;  // GeoGrid for detail/zoom map
 let oracleMapEl   = null;
 let selectedISO2  = null;
 const dotMarkers  = new Map(); // iso2 → marker wrapper <div>
@@ -4222,6 +4234,8 @@ async function initOracleMap(container, onCountryClick) {
   }
 
   // Destroy any lingering instances (e.g. on hot-reload)
+  if (ovGrid)        { try { ovGrid.remove();        } catch (_) {} ovGrid        = null; }
+  if (zmGrid)        { try { zmGrid.remove();        } catch (_) {} zmGrid        = null; }
   if (oracleMap)     { try { oracleMap.remove(); }     catch (_) {} oracleMap     = null; }
   if (oracleZoomMap) { try { oracleZoomMap.remove(); } catch (_) {} oracleZoomMap = null; }
 
@@ -4264,6 +4278,13 @@ async function initOracleMap(container, onCountryClick) {
     attributionControl: false,
   });
 
+  ovGrid = new GeoGrid({
+    map: oracleMap,
+    gridStyle:  { color: 'rgba(0, 219, 233, 0.3)', width: 0.6, dasharray: [4, 8] },
+    labelStyle: { color: 'rgba(0, 219, 233, 0.5)', fontSize: '9px', fontFamily: 'monospace', textShadow: '0 0 4px rgba(0,0,0,0.9)' },
+    zoomLevelRange: [1, 12],
+  });
+
   if (zoomMapEl) {
     oracleZoomMap = new maplibregl.Map({
       container: zoomMapEl,
@@ -4273,6 +4294,13 @@ async function initOracleMap(container, onCountryClick) {
       minZoom: 0.5,
       maxZoom: 15,
       attributionControl: false,
+    });
+
+    zmGrid = new GeoGrid({
+      map: oracleZoomMap,
+      gridStyle:  { color: 'rgba(255, 255, 255, 0.4)', width: 0.6, dasharray: [4, 8] },
+      labelStyle: { color: 'rgba(255, 255, 255, 0.6)', fontSize: '9px', fontFamily: 'monospace', textShadow: '0 0 4px rgba(0,0,0,0.9)' },
+      zoomLevelRange: [1, 18],
     });
   }
 
@@ -4487,6 +4515,8 @@ async function initOracleMap(container, onCountryClick) {
           try { oracleZoomMap.setFilter('zm-sel-border', ['==', 'ISO_A2', selectedISO2]); } catch (_) {}
           applyZoomBounds(selectedISO2);
         }
+        // Re-apply English labels after GeoGrid has added its layers on initial load
+        if (zmMode !== 'dark') setLabelsEnglish(oracleZoomMap);
       });
     });
   }
@@ -4558,6 +4588,7 @@ async function initOracleMap(container, onCountryClick) {
     ovMode = mode;
     btnOvDark?.classList.toggle('active', mode === 'dark');
     btnOvSat?.classList.toggle('active',  mode !== 'dark');
+    if (ovGrid) { try { ovGrid.remove(); } catch (_) {} }
     oracleMap.setStyle(mode === 'dark' ? makeDarkStyle() : SAT_URL);
     // once('idle') is registered AFTER setStyle() so the map is already in loading state.
     // idle fires when the new style is fully settled — reliable for both URL and inline styles.
@@ -4578,6 +4609,8 @@ async function initOracleMap(container, onCountryClick) {
       }
       // Always apply English labels for non-dark styles (satellite basemap is ICGC/OpenMapTiles).
       if (mode !== 'dark') setLabelsEnglish(oracleMap);
+      // Re-add coordinate grid after style reload
+      if (ovGrid) { try { ovGrid.add(); } catch (_) {} }
     });
     const ovShader = mapEl?.parentElement?.querySelector('.oracle-sat-shader');
     if (ovShader) ovShader.style.display = mode === 'satellite' ? '' : 'none';
@@ -4588,8 +4621,14 @@ async function initOracleMap(container, onCountryClick) {
     zmMode = mode;
     btnZmDark?.classList.toggle('active', mode === 'dark');
     btnZmSat?.classList.toggle('active',  mode !== 'dark');
-    // Persistent on('style.load') above handles re-adding layers after the style settles.
+    if (zmGrid) { try { zmGrid.remove(); } catch (_) {} }
     oracleZoomMap.setStyle(mode === 'dark' ? ZM_DARK_URL : SAT_URL);
+    // once('idle') fires after the new style + tiles settle — mirrors setOvMode pattern
+    oracleZoomMap.once('idle', () => {
+      if (zmGrid) { try { zmGrid.add(); } catch (_) {} }
+      // Re-apply English labels after GeoGrid layers are added (addLayer can reset overrides)
+      if (zmMode !== 'dark') setLabelsEnglish(oracleZoomMap);
+    });
     const zmShader = zoomMapEl?.parentElement?.querySelector('.oracle-sat-shader');
     if (zmShader) zmShader.style.display = mode === 'satellite' ? '' : 'none';
   }
@@ -4741,7 +4780,8 @@ export async function mount(container) {
   if (statFbi)    countUp(statFbi,    fbiTotal,    { duration: 1500 });
   if (statRed)    countUp(statRed,    redTotal,    { duration: 1500 });
   if (statYellow) countUp(statYellow, yellowTotal, { duration: 1500 });
-  if (statUN)     countUp(statUN,     unTotal,     { duration: 1500 });
+  let cancelStatUn = null;
+  if (statUN)     cancelStatUn = countUp(statUN,   unTotal,     { duration: 1500 });
 
   // Fetch OpenSanctions (non-blocking — fires separately so it doesn't delay charts)
   fetch('/api/data/opensanctions')
@@ -5054,7 +5094,7 @@ export async function mount(container) {
     if (gci || lsg) {
       scoresHtml = `
         <div class="security-section">
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+          <div class="sec-scores-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
             <div>
               <p class="uppercase-label text-muted" style="font-size:9px;margin-bottom:var(--space-2)">GLOBAL CYBERSECURITY INDEX</p>
               ${scoreBar(gci?.score, gci?.year)}
@@ -5335,7 +5375,7 @@ export async function mount(container) {
       if (statRed)    countUp(statRed,    countryRed,    { duration: 800 });
       if (statYellow) countUp(statYellow, countryYellow, { duration: 800 });
       // UN Sanctions has no nationality filter — show N/A
-      if (statUN) { statUN.textContent = 'N/A'; }
+      if (statUN) { if (cancelStatUn) { cancelStatUn(); cancelStatUn = null; } statUN.textContent = 'N/A'; }
       // OpenSanctions: by nationality (ISO2 → uppercase)
       const osCountry = osByNat[natCode] || 0;
       if (statOs) countUp(statOs, osCountry, { duration: 800 });
@@ -5348,7 +5388,7 @@ export async function mount(container) {
       if (statFbi)    countUp(statFbi,    fbiTotal,    { duration: 800 });
       if (statRed)    countUp(statRed,    redTotal,    { duration: 800 });
       if (statYellow) countUp(statYellow, yellowTotal, { duration: 800 });
-      if (statUN)     countUp(statUN,     unTotal,     { duration: 800 });
+      if (statUN)     cancelStatUn = countUp(statUN, unTotal,     { duration: 800 });
       if (statOs)     countUp(statOs,     osTotal,     { duration: 800 });
       if (statFbiSub) statFbiSub.textContent = 'ACTIVE MOST WANTED';
       if (statRedSub) statRedSub.textContent = 'INTERPOL WANTED';
@@ -5408,6 +5448,8 @@ export async function mount(container) {
   // Return teardown: destroy both Oracle maps to free WebGL contexts
   return () => {
     dotMarkers.clear();
+    if (ovGrid)        { try { ovGrid.remove();        } catch (_) {} ovGrid        = null; }
+    if (zmGrid)        { try { zmGrid.remove();        } catch (_) {} zmGrid        = null; }
     if (oracleMap)     { try { oracleMap.remove(); }     catch (_) {} oracleMap     = null; }
     if (oracleZoomMap) { try { oracleZoomMap.remove(); } catch (_) {} oracleZoomMap = null; }
   };
