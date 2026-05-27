@@ -14,6 +14,7 @@
     "convert-data": "node scripts/convert-crime-data.js",
     "convert-crime-data": "node scripts/convert-crime-data.js",
     "convert-drug-data": "node scripts/convert-drug-data.js",
+    "convert-drug-prevalence-national": "node scripts/convert-drug-prevalence-national.js",
     "convert-trafficking-data": "node scripts/convert-trafficking-data.js",
     "fetch-fbi": "node scripts/fetch-fbi.mjs",
     "fetch-interpol": "node scripts/fetch-interpol.mjs",

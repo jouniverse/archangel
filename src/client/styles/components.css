@@ -1551,6 +1551,14 @@ input:focus {
   letter-spacing: 0.1em;
 }
 
+/* Keep Oracle interactions on custom cursor only (override native hand/pointer). */
+.oracle-layout button,
+.oracle-layout select,
+.oracle-layout .collapsible-header,
+.oracle-layout [role="button"] {
+  cursor: none !important;
+}
+
 /* --- Oracle Indicators --- */
 .oracle-indicators-grid {
   display: grid;
@@ -2005,13 +2013,6 @@ input:focus {
     margin-top: 8px;
     margin-bottom: 3px;
   }
-
-  /* Hide toggle labels, separator and toggle buttons; Reset button lacks .oracle-map-btn -> Will fit in vertical iPad*/
-  /* .oracle-map-ctrl-label,
-  .oracle-map-ctrl-sep,
-  .oracle-map-btn {
-    display: none;
-  } */
 
   .drug-controls {
     gap: 6px;

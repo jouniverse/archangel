@@ -1,5 +1,5 @@
 /**
- * Orchestrator: check if data is stale (>24h) and re-fetch as needed.
+ * Orchestrator: check non-static cache freshness and re-fetch as needed.
  * Usage: node scripts/update-data.mjs [--force]
  */
 
@@ -12,7 +12,48 @@ import { spawn } from 'node:child_process';
 const __dirname  = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR   = path.join(__dirname, '..', 'src', 'server', 'data');
 const STAMP_FILE = path.join(DATA_DIR, 'last-update.json');
-const STALE_MS   = 24 * 60 * 60 * 1000; // 24 hours
+
+const HOUR_MS = 60 * 60 * 1000;
+const DAY_MS = 24 * HOUR_MS;
+
+const SOURCES = [
+  {
+    key: 'fbi',
+    script: 'fetch-fbi.mjs',
+    staleMs: DAY_MS,
+    args: [],
+  },
+  {
+    key: 'interpol',
+    script: 'fetch-interpol.mjs',
+    staleMs: DAY_MS,
+    args: [],
+  },
+  {
+    key: 'worldbank',
+    script: 'fetch-worldbank-data.mjs',
+    staleMs: 30 * DAY_MS,
+    args: ['--force'],
+  },
+  {
+    key: 'cpi',
+    script: 'fetch-cpi.mjs',
+    staleMs: 30 * DAY_MS,
+    args: ['--force'],
+  },
+  {
+    key: 'opensanctions',
+    script: 'fetch-opensanctions.mjs',
+    staleMs: 7 * DAY_MS,
+    args: ['--force'],
+  },
+  {
+    key: 'scraped',
+    script: 'fetch-scraped.mjs',
+    staleMs: 2 * DAY_MS,
+    args: ['--no-enrich'],
+  },
+];
 
 async function readStamp() {
   try {
@@ -28,11 +69,18 @@ async function writeStamp(data) {
   await writeFile(STAMP_FILE, JSON.stringify(data, null, 2));
 }
 
-function runScript(script) {
+function runScript(script, args = []) {
   return new Promise((resolve, reject) => {
-    const child = spawn(process.execPath, [script], { stdio: 'inherit' });
+    const child = spawn(process.execPath, [script, ...args], { stdio: 'inherit' });
     child.on('exit', code => code === 0 ? resolve() : reject(new Error(`${script} exited with code ${code}`)));
   });
+}
+
+function isStale(stampValue, staleMs, now) {
+  if (!stampValue) return true;
+  const ts = new Date(stampValue).getTime();
+  if (Number.isNaN(ts)) return true;
+  return (now - ts) > staleMs;
 }
 
 async function run() {
@@ -40,28 +88,19 @@ async function run() {
   const stamp = await readStamp();
   const now   = Date.now();
 
-  const fbiScript     = path.join(__dirname, 'fetch-fbi.mjs');
-  const interpolScript = path.join(__dirname, 'fetch-interpol.mjs');
+  const staleSources = SOURCES.filter(src => force || isStale(stamp[src.key], src.staleMs, now));
 
-  const fbiStale     = force || !stamp.fbi     || (now - new Date(stamp.fbi).getTime())     > STALE_MS;
-  const interpolStale = force || !stamp.interpol || (now - new Date(stamp.interpol).getTime()) > STALE_MS;
-
-  if (!fbiStale && !interpolStale) {
+  if (!staleSources.length) {
     console.log('[update-data] Data is fresh — nothing to do. Use --force to refresh anyway.');
     return;
   }
 
-  if (fbiStale) {
-    console.log('[update-data] FBI data is stale — fetching…');
-    await runScript(fbiScript);
-    stamp.fbi = new Date().toISOString();
-    await writeStamp(stamp);
-  }
-
-  if (interpolStale) {
-    console.log('[update-data] Interpol data is stale — fetching…');
-    await runScript(interpolScript);
-    stamp.interpol = new Date().toISOString();
+  for (const source of staleSources) {
+    const scriptPath = path.join(__dirname, source.script);
+    const logName = source.key.replace(/_/g, ' ');
+    console.log(`[update-data] ${logName} cache is stale — fetching...`);
+    await runScript(scriptPath, source.args);
+    stamp[source.key] = new Date().toISOString();
     await writeStamp(stamp);
   }
 

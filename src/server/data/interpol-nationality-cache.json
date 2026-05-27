@@ -1,5 +1,5 @@
 {
-  "built": "2026-05-25T07:54:01.840Z",
+  "built": "2026-05-27T08:00:57.174Z",
   "rows": [
     {
       "iso2": "AF",
@@ -10,7 +10,7 @@
     {
       "iso2": "AL",
       "notice_type": "red",
-      "total": 9,
+      "total": 8,
       "error": null
     },
     {
@@ -364,7 +364,7 @@
     {
       "iso2": "FR",
       "notice_type": "red",
-      "total": 57,
+      "total": 56,
       "error": null
     },
     {
@@ -412,7 +412,7 @@
     {
       "iso2": "GT",
       "notice_type": "red",
-      "total": 176,
+      "total": 175,
       "error": null
     },
     {
@@ -460,7 +460,7 @@
     {
       "iso2": "IN",
       "notice_type": "red",
-      "total": 226,
+      "total": 225,
       "error": null
     },
     {
@@ -766,7 +766,7 @@
     {
       "iso2": "MK",
       "notice_type": "red",
-      "total": 1,
+      "total": 4,
       "error": null
     },
     {
@@ -1162,7 +1162,7 @@
     {
       "iso2": "AL",
       "notice_type": "yellow",
-      "total": 138,
+      "total": 137,
       "error": null
     },
     {
@@ -1186,7 +1186,7 @@
     {
       "iso2": "AR",
       "notice_type": "yellow",
-      "total": 156,
+      "total": 155,
       "error": null
     },
     {
@@ -1198,7 +1198,7 @@
     {
       "iso2": "AU",
       "notice_type": "yellow",
-      "total": 22,
+      "total": 25,
       "error": null
     },
     {
@@ -1288,7 +1288,7 @@
     {
       "iso2": "BR",
       "notice_type": "yellow",
-      "total": 82,
+      "total": 83,
       "error": null
     },
     {
@@ -1366,7 +1366,7 @@
     {
       "iso2": "CO",
       "notice_type": "yellow",
-      "total": 1178,
+      "total": 1179,
       "error": null
     },
     {
@@ -1564,7 +1564,7 @@
     {
       "iso2": "GT",
       "notice_type": "yellow",
-      "total": 615,
+      "total": 617,
       "error": null
     },
     {
@@ -2080,7 +2080,7 @@
     {
       "iso2": "SG",
       "notice_type": "yellow",
-      "total": 3,
+      "total": 4,
       "error": null
     },
     {
@@ -2110,7 +2110,7 @@
     {
       "iso2": "ZA",
       "notice_type": "yellow",
-      "total": 375,
+      "total": 376,
       "error": null
     },
     {
@@ -2248,7 +2248,7 @@
     {
       "iso2": "GB",
       "notice_type": "yellow",
-      "total": 70,
+      "total": 69,
       "error": null
     },
     {
@@ -2260,7 +2260,7 @@
     {
       "iso2": "UY",
       "notice_type": "yellow",
-      "total": 64,
+      "total": 65,
       "error": null
     },
     {
