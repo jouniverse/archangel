@@ -27,7 +27,7 @@ Main screenshots from the app:
 
 #### Walkthrough
 
-Walkthough of the app is available [here](https://youtu.be/ucXj0FG8iSY).
+Walkthrough of the app is available [here](https://youtu.be/ucXj0FG8iSY).
 
 ## Views
 
@@ -254,11 +254,14 @@ High-level project structure:
 - [UNODC](https://www.unodc.org/)
 - [UNODC Data Portal](https://data.unodc.org/)
 
-### World Bank and Related Endpoints
+### World Bank
 
 - [World Bank](https://www.worldbank.org/ext/en/home)
 - [World Bank WDI API](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures)
 - [World Bank Data360 API](https://data360.worldbank.org/en/api#/)
+
+### Conflict
+
 - [UCDP API](https://ucdp.uu.se/apidocs/)
 - [ACLED API](https://acleddata.com/acled-api-documentation)
 
