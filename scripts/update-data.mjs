@@ -51,7 +51,7 @@ const SOURCES = [
     key: 'scraped',
     script: 'fetch-scraped.mjs',
     staleMs: 2 * DAY_MS,
-    args: ['--no-enrich'],
+    args: [],
   },
 ];
 

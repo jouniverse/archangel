@@ -1,7 +1,101 @@
 {
-  "fetched": "2026-05-26T17:49:43.636Z",
+  "fetched": "2026-05-29T08:10:46.025Z",
   "total": 1169,
   "items": [
+    {
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/download.pdf",
+          "name": "English"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/wittfarsi2026.pdf/@@download/file/wittfarsi2026.pdf",
+          "name": "  "
+        }
+      ],
+      "age_range": null,
+      "uid": "57cb7d60cd5643eebb6ce8f7b285917d",
+      "weight": "120 pounds",
+      "occupations": null,
+      "field_offices": [
+        "washingtondc"
+      ],
+      "locations": null,
+      "reward_text": "The FBI is offering a reward of up to $200,000 for information leading to the arrest and conviction of Monica Witt.",
+      "sex": "Female",
+      "hair": "brown",
+      "ncic": null,
+      "dates_of_birth_used": [
+        "April 8, 1979"
+      ],
+      "caution": "<p>Monica Elfriede Witt is wanted for her alleged involvement in criminal activities to include espionage and conspiracy to commit espionage.  On February 8, 2019, a grand jury in the United States District Court, District of Columbia, indicted Witt and a federal arrest warrant was issued for her after she was charged with Conspiracy to Deliver National Defense Information to Representatives of a Foreign Government and Delivering National Defense Information to Representatives of a Foreign Government, specifically the Government of Iran.</p>\r\n<p> </p>",
+      "nationality": "American",
+      "age_min": null,
+      "age_max": null,
+      "scars_and_marks": null,
+      "subjects": [
+        "Counterintelligence",
+        "Iran"
+      ],
+      "aliases": [
+        "Fatemah Zahra",
+        "Narges Witt"
+      ],
+      "race_raw": "White",
+      "suspects": null,
+      "publication": "2014-03-24T07:00:00",
+      "title": "MONICA ELFRIEDE WITT",
+      "coordinates": [],
+      "hair_raw": "Brown",
+      "languages": null,
+      "complexion": null,
+      "build": null,
+      "details": null,
+      "status": "na",
+      "legat_names": null,
+      "eyes": "brown",
+      "person_classification": "Main",
+      "description": "Conspiracy to Deliver National Defense Information to Representatives of a Foreign Government; Delivering National Defense Information to Representatives of a Foreign Government",
+      "images": [
+        {
+          "large": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/@@images/image/large",
+          "caption": "Photograph taken in 2013",
+          "thumb": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/@@images/image"
+        },
+        {
+          "large": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt1.jpg/@@images/image/large",
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt1.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt1.jpg"
+        },
+        {
+          "large": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt2.jpg/@@images/image/large",
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt2.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt2.jpg"
+        }
+      ],
+      "possible_countries": null,
+      "weight_min": 120,
+      "additional_information": null,
+      "remarks": "<p>Witt is known to speak Farsi and reside in Iran.</p>",
+      "path": "/wanted/counterintelligence/monica-elfriede-witt",
+      "eyes_raw": "Brown",
+      "weight_max": 120,
+      "reward_min": 0,
+      "url": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt",
+      "possible_states": null,
+      "modified": "2026-05-27T12:42:14+00:00",
+      "reward_max": 0,
+      "race": "white",
+      "height_max": 66,
+      "place_of_birth": "El Paso, Texas",
+      "height_min": 66,
+      "poster_classification": "default",
+      "warning_message": "SHOULD BE CONSIDERED AN INTERNATIONAL FLIGHT RISK",
+      "pathId": "https://api.fbi.gov/@wanted-person/57cb7d60cd5643eebb6ce8f7b285917d"
+    },
     {
       "files": [
         {
@@ -841,100 +935,6 @@
       "poster_classification": "default",
       "warning_message": null,
       "pathId": "https://api.fbi.gov/@wanted-person/d99179c57542474fa21de4cd5d589b6a"
-    },
-    {
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/download.pdf",
-          "name": "English"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/wittfarsi.pdf/@@download/file/wittfarsi.pdf",
-          "name": "  "
-        }
-      ],
-      "age_range": null,
-      "uid": "57cb7d60cd5643eebb6ce8f7b285917d",
-      "weight": "120 pounds",
-      "occupations": null,
-      "field_offices": [
-        "washingtondc"
-      ],
-      "locations": null,
-      "reward_text": "The FBI is offering a reward of up to $200,000 for information leading to the arrest and conviction of Monica Witt.",
-      "sex": "Female",
-      "hair": "brown",
-      "ncic": null,
-      "dates_of_birth_used": [
-        "April 8, 1979"
-      ],
-      "caution": "<p>Monica Elfriede Witt is wanted for her alleged involvement in criminal activities to include espionage and conspiracy to commit espionage.  On February 8, 2019, a grand jury in the United States District Court, District of Columbia, indicted Witt and a federal arrest warrant was issued for her after she was charged with Conspiracy to Deliver National Defense Information to Representatives of a Foreign Government and Delivering National Defense Information to Representatives of a Foreign Government, specifically the Government of Iran.</p>\r\n<p> </p>",
-      "nationality": "American",
-      "age_min": null,
-      "age_max": null,
-      "scars_and_marks": null,
-      "subjects": [
-        "Counterintelligence",
-        "Iran"
-      ],
-      "aliases": [
-        "Fatemah Zahra",
-        "Narges Witt"
-      ],
-      "race_raw": "White",
-      "suspects": null,
-      "publication": "2014-03-24T07:00:00",
-      "title": "MONICA ELFRIEDE WITT",
-      "coordinates": [],
-      "hair_raw": "Brown",
-      "languages": null,
-      "complexion": null,
-      "build": null,
-      "details": null,
-      "status": "na",
-      "legat_names": null,
-      "eyes": "brown",
-      "person_classification": "Main",
-      "description": "Conspiracy to Deliver National Defense Information to Representatives of a Foreign Government; Delivering National Defense Information to Representatives of a Foreign Government",
-      "images": [
-        {
-          "large": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/@@images/image/large",
-          "caption": "Photograph taken in 2013",
-          "thumb": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/@@images/image"
-        },
-        {
-          "large": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt1.jpg/@@images/image/large",
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt1.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt1.jpg"
-        },
-        {
-          "large": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt2.jpg/@@images/image/large",
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt2.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt/witt2.jpg"
-        }
-      ],
-      "possible_countries": null,
-      "weight_min": 120,
-      "additional_information": null,
-      "remarks": "<p>Witt is known to speak Farsi and reside in Iran.</p>",
-      "path": "/wanted/counterintelligence/monica-elfriede-witt",
-      "eyes_raw": "Brown",
-      "weight_max": 120,
-      "reward_min": 0,
-      "url": "https://www.fbi.gov/wanted/counterintelligence/monica-elfriede-witt",
-      "possible_states": null,
-      "modified": "2026-05-14T12:41:00+00:00",
-      "reward_max": 0,
-      "race": "white",
-      "height_max": 66,
-      "place_of_birth": "El Paso, Texas",
-      "height_min": 66,
-      "poster_classification": "default",
-      "warning_message": "SHOULD BE CONSIDERED AN INTERNATIONAL FLIGHT RISK",
-      "pathId": "https://api.fbi.gov/@wanted-person/57cb7d60cd5643eebb6ce8f7b285917d"
     },
     {
       "files": [
@@ -4381,6 +4381,104 @@
     {
       "files": [
         {
+          "url": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/download.pdf",
+          "name": "English"
+        }
+      ],
+      "age_range": null,
+      "uid": "a219b9f0500740f3908e853a7761ca1b",
+      "weight": null,
+      "occupations": null,
+      "field_offices": [
+        "honolulu"
+      ],
+      "locations": null,
+      "reward_text": "The FBI is offering a reward of up to $10,000 for information leading to the safe recovery of Abigail, Kush, or Koa Bernstein.",
+      "sex": "Female",
+      "hair": null,
+      "ncic": null,
+      "dates_of_birth_used": [
+        "December 14, 1990"
+      ],
+      "caution": null,
+      "nationality": null,
+      "age_min": null,
+      "age_max": null,
+      "scars_and_marks": null,
+      "subjects": [
+        "Kidnappings and Missing Persons"
+      ],
+      "aliases": [
+        "Abi",
+        "Avi",
+        "Avigayil",
+        "Abigayil",
+        "Ovi"
+      ],
+      "race_raw": "White",
+      "suspects": null,
+      "publication": "2024-06-28T12:24:00",
+      "title": "ABIGAIL BERNSTEIN",
+      "coordinates": [],
+      "hair_raw": null,
+      "languages": null,
+      "complexion": null,
+      "build": null,
+      "details": "<p>The Federal Bureau of Investigation in Honolulu is seeking information regarding Abigail Bernstein and her two children, <a data-urltype=\"/view\" data-val=\"https://www.fbi.gov/wanted/kidnap/koa-kai-bernstein\" href=\"https://www.fbi.gov/wanted/kidnap/koa-kai-bernstein\" data-linktype=\"external\">Koa Kai Bernstein</a> and <a data-urltype=\"/view\" data-val=\"https://www.fbi.gov/wanted/kidnap/kush-kohole-bernstein\" href=\"https://www.fbi.gov/wanted/kidnap/kush-kohole-bernstein\" data-linktype=\"external\">Kush Kohole Bernstein</a>.  The family was last seen at Ala Wai Boat Harbor in Honolulu, Hawaii, in October of 2022. </p>\r\n<p> </p>",
+      "status": "na",
+      "legat_names": null,
+      "eyes": null,
+      "person_classification": "Main",
+      "description": "October of 2022\r\nAla Wai Boat Harbor\r\nHonolulu, Hawaii",
+      "images": [
+        {
+          "large": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/@@images/image/large",
+          "caption": "Photograph taken in 2019",
+          "thumb": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/@@images/image"
+        },
+        {
+          "large": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/bernsteina2020.jpg/@@images/image/large",
+          "caption": "Photograph taken in 2020",
+          "thumb": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/bernsteina2020.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/bernsteina2020.jpg"
+        },
+        {
+          "large": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/bernsteinfamily1.jpg/@@images/image/large",
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/bernsteinfamily1.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/bernsteinfamily1.jpg"
+        },
+        {
+          "large": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/bernsteinfamily2021.jpg/@@images/image/large",
+          "caption": "Photograph taken in 2021",
+          "thumb": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/bernsteinfamily2021.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein/bernsteinfamily2021.jpg"
+        }
+      ],
+      "possible_countries": null,
+      "weight_min": null,
+      "additional_information": null,
+      "remarks": "<p>The Bernstein family has ties to Naples, Florida; Petoskey, Michigan; Lancaster, Pennsylvania; and Hawaii.</p>",
+      "path": "/wanted/kidnap/abigail-bernstein",
+      "eyes_raw": null,
+      "weight_max": null,
+      "reward_min": 0,
+      "url": "https://www.fbi.gov/wanted/kidnap/abigail-bernstein",
+      "possible_states": null,
+      "modified": "2026-03-23T16:25:56+00:00",
+      "reward_max": 0,
+      "race": "white",
+      "height_max": null,
+      "place_of_birth": null,
+      "height_min": null,
+      "poster_classification": "missing",
+      "warning_message": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/a219b9f0500740f3908e853a7761ca1b"
+    },
+    {
+      "files": [
+        {
           "url": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/sandra-burt-carrera---arlington-virginia/carrera.pdf",
           "name": "English"
         }
@@ -6564,6 +6662,93 @@
       "pathId": "https://api.fbi.gov/@wanted-person/71346df216744cb9a9a22934867c3d9b"
     },
     {
+      "race": "native",
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Seeking Information",
+        "Indian Country"
+      ],
+      "field_offices": [
+        "minneapolis"
+      ],
+      "suspects": null,
+      "title": "CARMEN CHARGER",
+      "publication": "2020-04-17T08:26:00",
+      "warning_message": null,
+      "height_min": 69,
+      "legat_names": null,
+      "height_max": 69,
+      "complexion": null,
+      "sex": "Female",
+      "build": null,
+      "remarks": "<p>Charger was an enrolled member of the Cheyenne River Sioux Tribe Indian Reservation.</p>",
+      "caution": null,
+      "race_raw": "Native American",
+      "scars_and_marks": "Charger had 15 diamonds tattooed on the right side of her face.",
+      "person_classification": "Main",
+      "uid": "66802fe008634da18d76070e809e2271",
+      "weight_min": 210,
+      "poster_classification": "information",
+      "languages": null,
+      "hair": "brown",
+      "aliases": [
+        "\"Happy\""
+      ],
+      "images": [
+        {
+          "caption": "Carmen Charger",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/@@images/image",
+          "large": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/@@images/image/large"
+        },
+        {
+          "caption": "Delmas Traversie, Jr.",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/delmas_traversie.png/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/delmas_traversie.png",
+          "large": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/delmas_traversie.png/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Homicide Victim\r\nEagle Butte, South Dakota\r\nMarch 2019",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": "210 pounds",
+      "path": "/wanted/seeking-info/carmen-charger",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": [
+        "October 23, 1979"
+      ],
+      "details": "<p>The Federal Bureau of Investigation's Minneapolis Field Office, Pierre, South Dakota, Resident Agency, along with the Cheyenne River Sioux Tribe Law Enforcement Services, is seeking the public’s assistance in identifying the unknown individual(s) responsible for the murders of Carmen Charger and <a href=\"https://www.fbi.gov/wanted/seeking-info/delmas-traversie-jr-\" data-urltype=\"_direct_\" data-linktype=\"internal\" data-val=\"b659218ef3554ffe960878620f184cb6\">Delmas Traversie, Jr.</a>, in Eagle Butte, South Dakota, in March of 2019.</p>\r\n<p>From March 13, 2019, through March 15, 2019, a snow storm occurred in most of South Dakota. Charger, 39, and Traversie, Jr., 63, were killed at House 717, No Heart Housing, in Eagle Butte around that time. Anyone with information related to their deaths or related to the presence of individuals frequenting House 717 around the time of this snow storm is asked to contact the FBI.</p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:24:06+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/download.pdf",
+          "name": "English"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/carmen-charger-spanish-final.pdf/@@download/file/carmen-charger.Spanish.final.pdf",
+          "name": "EN ESPAOL"
+        }
+      ],
+      "weight_max": 210,
+      "url": "https://www.fbi.gov/wanted/seeking-info/carmen-charger",
+      "coordinates": [],
+      "hair_raw": "Brown",
+      "eyes_raw": "Brown",
+      "nationality": "American",
+      "reward_text": "The FBI is offering a reward of up to $10,000 for information that leads to an arrest and conviction in this case.",
+      "eyes": "brown",
+      "place_of_birth": "Rapid City, South Dakota",
+      "pathId": "https://api.fbi.gov/@wanted-person/66802fe008634da18d76070e809e2271"
+    },
+    {
       "race": null,
       "occupations": [
         "Television Broadcaster"
@@ -6666,93 +6851,6 @@
       "eyes": "brown",
       "place_of_birth": "Iran",
       "pathId": "https://api.fbi.gov/@wanted-person/952a0f45262b4a3a80f3d7839dda45fd"
-    },
-    {
-      "race": "native",
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Seeking Information",
-        "Indian Country"
-      ],
-      "field_offices": [
-        "minneapolis"
-      ],
-      "suspects": null,
-      "title": "CARMEN CHARGER",
-      "publication": "2020-04-17T08:26:00",
-      "warning_message": null,
-      "height_min": 69,
-      "legat_names": null,
-      "height_max": 69,
-      "complexion": null,
-      "sex": "Female",
-      "build": null,
-      "remarks": "<p>Charger was an enrolled member of the Cheyenne River Sioux Tribe Indian Reservation.</p>",
-      "caution": null,
-      "race_raw": "Native American",
-      "scars_and_marks": "Charger had 15 diamonds tattooed on the right side of her face.",
-      "person_classification": "Main",
-      "uid": "66802fe008634da18d76070e809e2271",
-      "weight_min": 210,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": "brown",
-      "aliases": [
-        "\"Happy\""
-      ],
-      "images": [
-        {
-          "caption": "Carmen Charger",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/@@images/image/large"
-        },
-        {
-          "caption": "Delmas Traversie, Jr.",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/delmas_traversie.png/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/delmas_traversie.png",
-          "large": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/delmas_traversie.png/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Homicide Victim\r\nEagle Butte, South Dakota\r\nMarch 2019",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": "210 pounds",
-      "path": "/wanted/seeking-info/carmen-charger",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": [
-        "October 23, 1979"
-      ],
-      "details": "<p>The Federal Bureau of Investigation's Minneapolis Field Office, Pierre, South Dakota, Resident Agency, along with the Cheyenne River Sioux Tribe Law Enforcement Services, is seeking the public’s assistance in identifying the unknown individual(s) responsible for the murders of Carmen Charger and <a href=\"https://www.fbi.gov/wanted/seeking-info/delmas-traversie-jr-\" data-urltype=\"_direct_\" data-linktype=\"internal\" data-val=\"b659218ef3554ffe960878620f184cb6\">Delmas Traversie, Jr.</a>, in Eagle Butte, South Dakota, in March of 2019.</p>\r\n<p>From March 13, 2019, through March 15, 2019, a snow storm occurred in most of South Dakota. Charger, 39, and Traversie, Jr., 63, were killed at House 717, No Heart Housing, in Eagle Butte around that time. Anyone with information related to their deaths or related to the presence of individuals frequenting House 717 around the time of this snow storm is asked to contact the FBI.</p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:24:06+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/download.pdf",
-          "name": "English"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/carmen-charger/carmen-charger-spanish-final.pdf/@@download/file/carmen-charger.Spanish.final.pdf",
-          "name": "EN ESPAOL"
-        }
-      ],
-      "weight_max": 210,
-      "url": "https://www.fbi.gov/wanted/seeking-info/carmen-charger",
-      "coordinates": [],
-      "hair_raw": "Brown",
-      "eyes_raw": "Brown",
-      "nationality": "American",
-      "reward_text": "The FBI is offering a reward of up to $10,000 for information that leads to an arrest and conviction in this case.",
-      "eyes": "brown",
-      "place_of_birth": "Rapid City, South Dakota",
-      "pathId": "https://api.fbi.gov/@wanted-person/66802fe008634da18d76070e809e2271"
     },
     {
       "race": "white",
@@ -7258,6 +7356,90 @@
       "pathId": "https://api.fbi.gov/@wanted-person/b31c9d2939e94444813f909c6f867631"
     },
     {
+      "race": null,
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Seeking Information"
+      ],
+      "field_offices": [
+        "sanfrancisco"
+      ],
+      "suspects": null,
+      "title": "PATRICK SCOTT, JR.",
+      "publication": "2018-07-02T10:33:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": null,
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": null,
+      "scars_and_marks": null,
+      "person_classification": "Victim",
+      "uid": "6bc39f5fe60a404899acd3ea41999ec1",
+      "weight_min": null,
+      "poster_classification": "information",
+      "languages": null,
+      "hair": null,
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/@@images/image",
+          "large": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott3.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott3.jpg",
+          "large": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott3.jpg/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott4.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott4.jpg",
+          "large": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott4.jpg/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Murder Victim\r\nOakland, California\r\nFebruary 3, 2018",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/seeking-info/patrick-scott-jr",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>On February 3, 2018, Patrick Scott, Jr. was waiting at the bus stop at 62nd Street and Market Street in Oakland, California, to go to his grandmother's house.  An unknown person approached him and fired multiple shots, killing Patrick Scott, Jr.</p>\r\n<p> </p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:23:58+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": "The FBI is offering a reward of up to $20,000 for information leading to the arrest of the individual(s) responsible for the death of Patrick Scott, Jr.",
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/6bc39f5fe60a404899acd3ea41999ec1"
+    },
+    {
       "race": "asian",
       "occupations": [
         "Employee of the Shandong Provincial Commission for Discipline Inspection"
@@ -7424,90 +7606,6 @@
       "eyes": null,
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/35864dde9dbe4d058f9e372a6ea04b4f"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Seeking Information"
-      ],
-      "field_offices": [
-        "sanfrancisco"
-      ],
-      "suspects": null,
-      "title": "PATRICK SCOTT, JR.",
-      "publication": "2018-07-02T10:33:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Victim",
-      "uid": "6bc39f5fe60a404899acd3ea41999ec1",
-      "weight_min": null,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott3.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott3.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott3.jpg/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott4.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott4.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/scott4.jpg/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Murder Victim\r\nOakland, California\r\nFebruary 3, 2018",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/seeking-info/patrick-scott-jr",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>On February 3, 2018, Patrick Scott, Jr. was waiting at the bus stop at 62nd Street and Market Street in Oakland, California, to go to his grandmother's house.  An unknown person approached him and fired multiple shots, killing Patrick Scott, Jr.</p>\r\n<p> </p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:23:58+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/seeking-info/patrick-scott-jr",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": "The FBI is offering a reward of up to $20,000 for information leading to the arrest of the individual(s) responsible for the death of Patrick Scott, Jr.",
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/6bc39f5fe60a404899acd3ea41999ec1"
     },
     {
       "race": "hispanic",
@@ -7785,91 +7883,6 @@
       "pathId": "https://api.fbi.gov/@wanted-person/c9444d9fc13f47de89f25b1a17249021"
     },
     {
-      "race": "asian",
-      "occupations": [
-        "Commodities Broker"
-      ],
-      "possible_countries": null,
-      "subjects": [
-        "Counterintelligence"
-      ],
-      "field_offices": [
-        "newyork"
-      ],
-      "suspects": null,
-      "title": "TAN WEE BENG",
-      "publication": "2018-10-23T09:19:00",
-      "warning_message": null,
-      "height_min": 68,
-      "legat_names": null,
-      "height_max": 68,
-      "complexion": null,
-      "sex": "Male",
-      "build": null,
-      "remarks": "<p>Tan Wee Beng is known to live in Singapore.</p>",
-      "caution": "<p>Tan Wee Beng is wanted for allegedly conspiring to violate the International Emergency Economic Powers Act (IEEPA) by doing business with North Korean proliferation entities.  Tan Wee Beng is the director and major shareholder of Wee Tiong (S) Pte Ltd, a Singapore-based commodities trading company.  Over several years, dating back to at least 2011, Tan Wee Beng and others in his company allegedly fulfilled millions of dollars in commodities contracts for North Korea.  To do so, Tan Wee Beng allegedly made a concerted effort to launder money through the United States and Singaporean financial systems by concealing payment origins and structuring transactions to avoid regulator scrutiny.  In some cases, when wire payments were rejected, Tan Wee Beng and Wee Tiong (S) Pte Ltd orchestrated payment in bulk cash, often hand-delivered by North Koreans.  Over this period, Tan Wee Beng and his co-conspirators also allegedly knew of and took efforts to evade financial sanctions.  On August 29, 2018, a federal arrest warrant was issued for Tan Wee Beng in the United States District Court, Southern District of New York, New York, New York, after he was charged with conspiracy to violate the IEEPA, bank fraud, conspiracy to commit bank fraud, money laundering, conspiracy to commit money laundering, and conspiracy to defraud the United States.</p>\r\n<p>.</p>",
-      "race_raw": "Asian",
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "1ef7b9c988984e4aa6d87a8557fbbf1f",
-      "weight_min": 157,
-      "poster_classification": "default",
-      "languages": null,
-      "hair": "black",
-      "aliases": [
-        "\"WB\"",
-        "Wee Beng Tan",
-        "Marcus Tan",
-        "Weebeng Tan"
-      ],
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng/@@images/image",
-          "large": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Conspiracy to Violate the International Emergency Economic Powers Act (IEEPA); Bank Fraud; Conspiracy to Commit Bank Fraud; Money Laundering; Conspiracy to Commit Money Laundering; Conspiracy to Defraud the United States",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": "Approximately 157 pounds",
-      "path": "/wanted/counterintelligence/tan-wee-beng",
-      "locations": null,
-      "ncic": "W004707803",
-      "dates_of_birth_used": [
-        "February 14, 1977"
-      ],
-      "details": null,
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:23:53+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng/download.pdf",
-          "name": "English"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng/tanweebengchinese.pdf/@@download/file/TanWeeBengChinese.pdf",
-          "name": ""
-        }
-      ],
-      "weight_max": 157,
-      "url": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng",
-      "coordinates": [],
-      "hair_raw": "Black",
-      "eyes_raw": "Brown",
-      "nationality": "Singaporean",
-      "reward_text": null,
-      "eyes": "brown",
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/1ef7b9c988984e4aa6d87a8557fbbf1f"
-    },
-    {
       "race": "white",
       "occupations": [
         "Real Estate Development",
@@ -7966,6 +7979,91 @@
       "eyes": "brown",
       "place_of_birth": "Ukraine",
       "pathId": "https://api.fbi.gov/@wanted-person/ba916f70bdcd4ee8872b6e6f76643be1"
+    },
+    {
+      "race": "asian",
+      "occupations": [
+        "Commodities Broker"
+      ],
+      "possible_countries": null,
+      "subjects": [
+        "Counterintelligence"
+      ],
+      "field_offices": [
+        "newyork"
+      ],
+      "suspects": null,
+      "title": "TAN WEE BENG",
+      "publication": "2018-10-23T09:19:00",
+      "warning_message": null,
+      "height_min": 68,
+      "legat_names": null,
+      "height_max": 68,
+      "complexion": null,
+      "sex": "Male",
+      "build": null,
+      "remarks": "<p>Tan Wee Beng is known to live in Singapore.</p>",
+      "caution": "<p>Tan Wee Beng is wanted for allegedly conspiring to violate the International Emergency Economic Powers Act (IEEPA) by doing business with North Korean proliferation entities.  Tan Wee Beng is the director and major shareholder of Wee Tiong (S) Pte Ltd, a Singapore-based commodities trading company.  Over several years, dating back to at least 2011, Tan Wee Beng and others in his company allegedly fulfilled millions of dollars in commodities contracts for North Korea.  To do so, Tan Wee Beng allegedly made a concerted effort to launder money through the United States and Singaporean financial systems by concealing payment origins and structuring transactions to avoid regulator scrutiny.  In some cases, when wire payments were rejected, Tan Wee Beng and Wee Tiong (S) Pte Ltd orchestrated payment in bulk cash, often hand-delivered by North Koreans.  Over this period, Tan Wee Beng and his co-conspirators also allegedly knew of and took efforts to evade financial sanctions.  On August 29, 2018, a federal arrest warrant was issued for Tan Wee Beng in the United States District Court, Southern District of New York, New York, New York, after he was charged with conspiracy to violate the IEEPA, bank fraud, conspiracy to commit bank fraud, money laundering, conspiracy to commit money laundering, and conspiracy to defraud the United States.</p>\r\n<p>.</p>",
+      "race_raw": "Asian",
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "1ef7b9c988984e4aa6d87a8557fbbf1f",
+      "weight_min": 157,
+      "poster_classification": "default",
+      "languages": null,
+      "hair": "black",
+      "aliases": [
+        "\"WB\"",
+        "Wee Beng Tan",
+        "Marcus Tan",
+        "Weebeng Tan"
+      ],
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng/@@images/image",
+          "large": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Conspiracy to Violate the International Emergency Economic Powers Act (IEEPA); Bank Fraud; Conspiracy to Commit Bank Fraud; Money Laundering; Conspiracy to Commit Money Laundering; Conspiracy to Defraud the United States",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": "Approximately 157 pounds",
+      "path": "/wanted/counterintelligence/tan-wee-beng",
+      "locations": null,
+      "ncic": "W004707803",
+      "dates_of_birth_used": [
+        "February 14, 1977"
+      ],
+      "details": null,
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:23:53+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng/download.pdf",
+          "name": "English"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng/tanweebengchinese.pdf/@@download/file/TanWeeBengChinese.pdf",
+          "name": ""
+        }
+      ],
+      "weight_max": 157,
+      "url": "https://www.fbi.gov/wanted/counterintelligence/tan-wee-beng",
+      "coordinates": [],
+      "hair_raw": "Black",
+      "eyes_raw": "Brown",
+      "nationality": "Singaporean",
+      "reward_text": null,
+      "eyes": "brown",
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/1ef7b9c988984e4aa6d87a8557fbbf1f"
     },
     {
       "race": "white",
@@ -8334,90 +8432,6 @@
       "eyes": null,
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/e745257f911142f49fbf7970573785d2"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Seeking Information"
-      ],
-      "field_offices": [
-        "sandiego"
-      ],
-      "suspects": null,
-      "title": "YUNIQUE MARIE PUCKETT",
-      "publication": "2026-03-02T13:23:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "33f7ffee746b4d69a65ac2864b6fc19a",
-      "weight_min": null,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett/puckett2.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett/puckett2.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett/puckett2.jpg/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett/puckett3.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett/puckett3.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett/puckett3.jpg/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Murder Victim\r\nImperial, California\r\nJanuary 17, 2017",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/seeking-info/yunique-marie-puckett",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>The Federal Bureau of Investigation in San Diego, California, is seeking information regarding the death of Yunique Marie Puckett.  On January 17, 2017, at approximately 5:00 a.m., law enforcement responded to a reported fire at a residential home in Imperial, California.  After the fire was extinguished, authorities located one deceased female in the residence who was later identified as Puckett.  She had been shot multiple times.</p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:23:49+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/seeking-info/yunique-marie-puckett",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": "The FBI is offering a reward of up to $10,000 for information leading to the location, arrest, and conviction of individuals involved in the death of Yunique Marie Puckett.",
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/33f7ffee746b4d69a65ac2864b6fc19a"
     },
     {
       "race": null,
@@ -31511,6 +31525,84 @@
       "occupations": null,
       "possible_countries": null,
       "subjects": [
+        "Cyber's Most Wanted"
+      ],
+      "field_offices": [
+        "sanfrancisco"
+      ],
+      "suspects": null,
+      "title": "RUSLAN ALEKSANDROVICH PERETYATKO",
+      "publication": "2023-11-14T08:17:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": "Male",
+      "build": null,
+      "remarks": null,
+      "caution": "<p>Ruslan Aleksandrovich Peretyatko, a Russian Federal Security Service (FSB) officer, and his co-conspirator <a href=\"https://www.fbi.gov/wanted/cyber/andrey-stanislavovich-korinets\" data-urltype=\"/view\" data-linktype=\"external\" data-val=\"https://www.fbi.gov/wanted/cyber/andrey-stanislavovich-korinets\">Andrey Stanislavovich Korinets</a> are wanted for their alleged involvement in a spear phishing campaign in the United States that was specifically designed to gain unauthorized access to the email account credentials of their targeted victims in order to gather valuable intelligence related to United States defense, foreign affairs, security policies, and nuclear energy related research and development.  On December 5, 2023, a grand jury, sitting in the United States District Court, Northern District of California, San Francisco Division, indicted the two men on charges of Conspiracy to Commit Computer Fraud and Abuse, and Forfeiture Allegation.</p>\r\n<p> </p>",
+      "race_raw": "White",
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "04659e8a301446b395019d9b17818fa8",
+      "weight_min": null,
+      "poster_classification": "default",
+      "languages": null,
+      "hair": null,
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko/@@images/image",
+          "large": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Conspiracy to Commit Computer Fraud and Abuse; Forfeiture Allegation",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/cyber/ruslan-aleksandrovich-peretyatko",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": [
+        "August 3, 1985"
+      ],
+      "details": null,
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:18:14+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko/download.pdf",
+          "name": "English"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko/peretyatko-russian-final.pdf/@@download/file/peretyatko.Russian.final.pdf",
+          "name": " "
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": null,
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/04659e8a301446b395019d9b17818fa8"
+    },
+    {
+      "race": "white",
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
         "ViCAP Unidentified Persons"
       ],
       "field_offices": null,
@@ -31593,84 +31685,6 @@
       "eyes": null,
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/1b4045c775954ab0b294553bc4bebe3f"
-    },
-    {
-      "race": "white",
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Cyber's Most Wanted"
-      ],
-      "field_offices": [
-        "sanfrancisco"
-      ],
-      "suspects": null,
-      "title": "RUSLAN ALEKSANDROVICH PERETYATKO",
-      "publication": "2023-11-14T08:17:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": "Male",
-      "build": null,
-      "remarks": null,
-      "caution": "<p>Ruslan Aleksandrovich Peretyatko, a Russian Federal Security Service (FSB) officer, and his co-conspirator <a href=\"https://www.fbi.gov/wanted/cyber/andrey-stanislavovich-korinets\" data-urltype=\"/view\" data-linktype=\"external\" data-val=\"https://www.fbi.gov/wanted/cyber/andrey-stanislavovich-korinets\">Andrey Stanislavovich Korinets</a> are wanted for their alleged involvement in a spear phishing campaign in the United States that was specifically designed to gain unauthorized access to the email account credentials of their targeted victims in order to gather valuable intelligence related to United States defense, foreign affairs, security policies, and nuclear energy related research and development.  On December 5, 2023, a grand jury, sitting in the United States District Court, Northern District of California, San Francisco Division, indicted the two men on charges of Conspiracy to Commit Computer Fraud and Abuse, and Forfeiture Allegation.</p>\r\n<p> </p>",
-      "race_raw": "White",
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "04659e8a301446b395019d9b17818fa8",
-      "weight_min": null,
-      "poster_classification": "default",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko/@@images/image",
-          "large": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Conspiracy to Commit Computer Fraud and Abuse; Forfeiture Allegation",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/cyber/ruslan-aleksandrovich-peretyatko",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": [
-        "August 3, 1985"
-      ],
-      "details": null,
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:18:14+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko/download.pdf",
-          "name": "English"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko/peretyatko-russian-final.pdf/@@download/file/peretyatko.Russian.final.pdf",
-          "name": " "
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/cyber/ruslan-aleksandrovich-peretyatko",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": null,
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/04659e8a301446b395019d9b17818fa8"
     },
     {
       "race": null,
@@ -32903,6 +32917,84 @@
       "pathId": "https://api.fbi.gov/@wanted-person/2ff9b54c1a0945709192675d72bad5e1"
     },
     {
+      "race": null,
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Seeking Information"
+      ],
+      "field_offices": [
+        "neworleans"
+      ],
+      "suspects": null,
+      "title": "SHAMIA LITTLE",
+      "publication": "2022-04-26T13:36:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": null,
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": null,
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "7b1d8205777349be9419fb85d154d15d",
+      "weight_min": null,
+      "poster_classification": "information",
+      "languages": null,
+      "hair": null,
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/shamia-little/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/shamia-little/@@images/image",
+          "large": "https://www.fbi.gov/wanted/seeking-info/shamia-little/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/shamia-little/little2.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/shamia-little/little2.jpg",
+          "large": "https://www.fbi.gov/wanted/seeking-info/shamia-little/little2.jpg/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Homicide Victim\r\nShreveport, Louisiana\r\nJuly 6, 2021",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/seeking-info/shamia-little",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>The Federal Bureau of Investigation's New Orleans Field Office is seeking information regarding the death of Shamia Little.  The 17-year-old student was last seen alive the night of July 6, 2021, at approximately 10 p.m., at Douglas Williams Park (Kennedy Drive and Jacob Street) in Shreveport, Louisiana.  Her body was discovered approximately ¼ mile northwest of the park on July 12, 2021.  Little died from a gunshot wound.</p>\r\n<p> </p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:17:58+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/shamia-little/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/seeking-info/shamia-little",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": "The FBI is offering a reward of up to $50,000 for information leading to the identification, arrest, and conviction of the individual(s) responsible for the homicide of Shamia Little.",
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/7b1d8205777349be9419fb85d154d15d"
+    },
+    {
       "race": "white",
       "occupations": null,
       "possible_countries": null,
@@ -33051,84 +33143,6 @@
       "eyes": null,
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/86b3cf3b61a04c959179883a80975401"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Seeking Information"
-      ],
-      "field_offices": [
-        "neworleans"
-      ],
-      "suspects": null,
-      "title": "SHAMIA LITTLE",
-      "publication": "2022-04-26T13:36:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "7b1d8205777349be9419fb85d154d15d",
-      "weight_min": null,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/shamia-little/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/shamia-little/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/shamia-little/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/shamia-little/little2.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/shamia-little/little2.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/shamia-little/little2.jpg/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Homicide Victim\r\nShreveport, Louisiana\r\nJuly 6, 2021",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/seeking-info/shamia-little",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>The Federal Bureau of Investigation's New Orleans Field Office is seeking information regarding the death of Shamia Little.  The 17-year-old student was last seen alive the night of July 6, 2021, at approximately 10 p.m., at Douglas Williams Park (Kennedy Drive and Jacob Street) in Shreveport, Louisiana.  Her body was discovered approximately ¼ mile northwest of the park on July 12, 2021.  Little died from a gunshot wound.</p>\r\n<p> </p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:17:58+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/shamia-little/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/seeking-info/shamia-little",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": "The FBI is offering a reward of up to $50,000 for information leading to the identification, arrest, and conviction of the individual(s) responsible for the homicide of Shamia Little.",
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/7b1d8205777349be9419fb85d154d15d"
     },
     {
       "race": null,
@@ -33573,6 +33587,76 @@
       "occupations": null,
       "possible_countries": null,
       "subjects": [
+        "ViCAP Homicides and Sexual Assaults"
+      ],
+      "field_offices": null,
+      "suspects": null,
+      "title": "UNSOLVED SHOOTINGS - LARIMER COUNTY, COLORADO",
+      "publication": "2019-02-05T13:08:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": null,
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": null,
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "9a7bdccdb77b40e7a03b11ce579b76b1",
+      "weight_min": null,
+      "poster_classification": "default",
+      "languages": null,
+      "hair": null,
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado/@@images/image",
+          "large": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "UNSOLVED SHOOTINGS",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>The Larimer County Sheriff’s Office, CO, is currently investigating two shootings that have occurred in<br />Larimer and Weld Counties. The shootings have been linked through forensic evidence (handgun).</p>\r\n<p><br />1) On April 22, 2015, at approximately 11:15 pm, Victim 1 reported she had been involved in a traffic<br />accident as she was merging onto southbound Interstate 25 from Harmony Road in Larimer County. It<br />was later determined that Ms. Romero had been shot in the neck with a firearm while she was driving.</p>\r\n<p><br />2) On May 18, 2015, at approximately 10:15 am, Victim 2 was shot and killed while riding his bicycle<br />near the intersection of Weld County Road 15 and Weld County Road 72 in Windsor.</p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:17:51+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado/unsolved-shootings-larimer-county-colorado.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": null,
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/9a7bdccdb77b40e7a03b11ce579b76b1"
+    },
+    {
+      "race": null,
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
         "Seeking Information"
       ],
       "field_offices": [
@@ -33651,76 +33735,6 @@
       "eyes": null,
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/58a2e8335e2646738fe86191d38e9a5b"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "ViCAP Homicides and Sexual Assaults"
-      ],
-      "field_offices": null,
-      "suspects": null,
-      "title": "UNSOLVED SHOOTINGS - LARIMER COUNTY, COLORADO",
-      "publication": "2019-02-05T13:08:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "9a7bdccdb77b40e7a03b11ce579b76b1",
-      "weight_min": null,
-      "poster_classification": "default",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado/@@images/image",
-          "large": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "UNSOLVED SHOOTINGS",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>The Larimer County Sheriff’s Office, CO, is currently investigating two shootings that have occurred in<br />Larimer and Weld Counties. The shootings have been linked through forensic evidence (handgun).</p>\r\n<p><br />1) On April 22, 2015, at approximately 11:15 pm, Victim 1 reported she had been involved in a traffic<br />accident as she was merging onto southbound Interstate 25 from Harmony Road in Larimer County. It<br />was later determined that Ms. Romero had been shot in the neck with a firearm while she was driving.</p>\r\n<p><br />2) On May 18, 2015, at approximately 10:15 am, Victim 2 was shot and killed while riding his bicycle<br />near the intersection of Weld County Road 15 and Weld County Road 72 in Windsor.</p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:17:51+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado/unsolved-shootings-larimer-county-colorado.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unsolved-shootings---larimer-county-colorado",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": null,
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/9a7bdccdb77b40e7a03b11ce579b76b1"
     },
     {
       "race": "hispanic",
@@ -34280,90 +34294,6 @@
       "pathId": "https://api.fbi.gov/@wanted-person/5b2cc53a060b47c0af3dba28edd6a085"
     },
     {
-      "race": "white",
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Counterintelligence"
-      ],
-      "field_offices": [
-        "washingtondc"
-      ],
-      "suspects": null,
-      "title": "ALEKSANDRA YURYEVNA KRYLOVA",
-      "publication": "2020-06-08T10:14:00",
-      "warning_message": "SHOULD BE CONSIDERED AN INTERNATIONAL FLIGHT RISK",
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": "Female",
-      "build": null,
-      "remarks": "<p>Krylova speaks Russian and English.  She has ties to Russia, Qatar, and Indonesia.</p>",
-      "caution": "<p>Aleksandra Yuryevna Krylova is wanted by the FBI for her alleged involvement in a <a href=\"https://www.fbi.gov/wanted/counterintelligence/2016-election-interference\" data-urltype=\"/view\" data-linktype=\"external\" data-val=\"https://www.fbi.gov/wanted/counterintelligence/2016-election-interference\">conspiracy to defraud the United States</a> by impairing, obstructing, and defeating the lawful functions of the Federal Election Commission, the United States Department of Justice, and the United States Department of State.  This occurred in Washington, D.C., from September of 2013 to November of 2014.  Krylova operated as Director of the St. Petersburg-based Internet Research Agency (IRA), an organization allegedly engaged in political and electoral interference operations in the United States which included the purchase of American computer server space, the creation of hundreds of fictitious online personas, and the use of stolen identities of persons from the United States.  These alleged actions were taken to reach significant numbers of Americans for the purposes of interfering with the United States political system, including the 2016 Presidential Election.  Krylova, serving as the IRA’s third highest ranking employee, also allegedly withheld employment information on her United States visa application and traveled to the United States in June of 2014 to collect information and inform future IRA operations.</p>\r\n<p> </p>\r\n<p>On February 16, 2018, a federal arrest warrant was issued for Aleksandra Yuryevna Krylova in the United States District Court for the District of Columbia after she was charged with conspiracy to defraud the United States.</p>\r\n<p> </p>",
-      "race_raw": "White",
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "d01fe0d3a4694d6b9e124b36213fb1de",
-      "weight_min": null,
-      "poster_classification": "default",
-      "languages": null,
-      "hair": "brown",
-      "aliases": [
-        "\"Sasha\""
-      ],
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/@@images/image",
-          "large": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Conspiracy to Defraud the United States",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/counterintelligence/aleksandra-yuryevna-krylova",
-      "locations": null,
-      "ncic": "W763125459",
-      "dates_of_birth_used": [
-        "July 1, 1986"
-      ],
-      "details": null,
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:17:45+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/aleksandra-yuryevna-krylova.pdf",
-          "name": "English"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/krylovarussian.pdf/@@download/file/KrylovaRussian.pdf",
-          "name": " "
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/krylovaukrainian.pdf/@@download/file/KrylovaUkrainian.pdf",
-          "name": "  "
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova",
-      "coordinates": [],
-      "hair_raw": "Brown",
-      "eyes_raw": "Brown",
-      "nationality": "Russian",
-      "reward_text": "The FBI is offering a reward of up to $75,000 for information leading to the arrest of Aleksandra Yuryevna Krylova.",
-      "eyes": "brown",
-      "place_of_birth": "Saint Petersburg, Russia",
-      "pathId": "https://api.fbi.gov/@wanted-person/d01fe0d3a4694d6b9e124b36213fb1de"
-    },
-    {
       "race": "black",
       "occupations": null,
       "possible_countries": null,
@@ -34446,6 +34376,90 @@
       "eyes": "brown",
       "place_of_birth": "Nigeria",
       "pathId": "https://api.fbi.gov/@wanted-person/4affb19b7c814ccf8c182297de33e1df"
+    },
+    {
+      "race": "white",
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Counterintelligence"
+      ],
+      "field_offices": [
+        "washingtondc"
+      ],
+      "suspects": null,
+      "title": "ALEKSANDRA YURYEVNA KRYLOVA",
+      "publication": "2020-06-08T10:14:00",
+      "warning_message": "SHOULD BE CONSIDERED AN INTERNATIONAL FLIGHT RISK",
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": "Female",
+      "build": null,
+      "remarks": "<p>Krylova speaks Russian and English.  She has ties to Russia, Qatar, and Indonesia.</p>",
+      "caution": "<p>Aleksandra Yuryevna Krylova is wanted by the FBI for her alleged involvement in a <a href=\"https://www.fbi.gov/wanted/counterintelligence/2016-election-interference\" data-urltype=\"/view\" data-linktype=\"external\" data-val=\"https://www.fbi.gov/wanted/counterintelligence/2016-election-interference\">conspiracy to defraud the United States</a> by impairing, obstructing, and defeating the lawful functions of the Federal Election Commission, the United States Department of Justice, and the United States Department of State.  This occurred in Washington, D.C., from September of 2013 to November of 2014.  Krylova operated as Director of the St. Petersburg-based Internet Research Agency (IRA), an organization allegedly engaged in political and electoral interference operations in the United States which included the purchase of American computer server space, the creation of hundreds of fictitious online personas, and the use of stolen identities of persons from the United States.  These alleged actions were taken to reach significant numbers of Americans for the purposes of interfering with the United States political system, including the 2016 Presidential Election.  Krylova, serving as the IRA’s third highest ranking employee, also allegedly withheld employment information on her United States visa application and traveled to the United States in June of 2014 to collect information and inform future IRA operations.</p>\r\n<p> </p>\r\n<p>On February 16, 2018, a federal arrest warrant was issued for Aleksandra Yuryevna Krylova in the United States District Court for the District of Columbia after she was charged with conspiracy to defraud the United States.</p>\r\n<p> </p>",
+      "race_raw": "White",
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "d01fe0d3a4694d6b9e124b36213fb1de",
+      "weight_min": null,
+      "poster_classification": "default",
+      "languages": null,
+      "hair": "brown",
+      "aliases": [
+        "\"Sasha\""
+      ],
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/@@images/image",
+          "large": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Conspiracy to Defraud the United States",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/counterintelligence/aleksandra-yuryevna-krylova",
+      "locations": null,
+      "ncic": "W763125459",
+      "dates_of_birth_used": [
+        "July 1, 1986"
+      ],
+      "details": null,
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:17:45+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/aleksandra-yuryevna-krylova.pdf",
+          "name": "English"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/krylovarussian.pdf/@@download/file/KrylovaRussian.pdf",
+          "name": " "
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova/krylovaukrainian.pdf/@@download/file/KrylovaUkrainian.pdf",
+          "name": "  "
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/counterintelligence/aleksandra-yuryevna-krylova",
+      "coordinates": [],
+      "hair_raw": "Brown",
+      "eyes_raw": "Brown",
+      "nationality": "Russian",
+      "reward_text": "The FBI is offering a reward of up to $75,000 for information leading to the arrest of Aleksandra Yuryevna Krylova.",
+      "eyes": "brown",
+      "place_of_birth": "Saint Petersburg, Russia",
+      "pathId": "https://api.fbi.gov/@wanted-person/d01fe0d3a4694d6b9e124b36213fb1de"
     },
     {
       "race": "asian",
@@ -34620,6 +34634,89 @@
       "pathId": "https://api.fbi.gov/@wanted-person/b6c310550e8447538f8560f39f92c246"
     },
     {
+      "race": "hispanic",
+      "occupations": [
+        "Migrant worker"
+      ],
+      "possible_countries": null,
+      "subjects": [
+        "Crimes Against Children"
+      ],
+      "field_offices": [
+        "indianapolis"
+      ],
+      "suspects": null,
+      "title": "GUSTAVO CRUZ",
+      "publication": "2018-03-12T10:36:00",
+      "warning_message": null,
+      "height_min": 71,
+      "legat_names": null,
+      "height_max": 71,
+      "complexion": null,
+      "sex": "Male",
+      "build": null,
+      "remarks": "<p>Cruz is believed to possibly be residing in Mexico.</p>",
+      "caution": "<p>Gustavo Cruz is wanted for allegedly molesting an 11-year old child and recording the alleged molestation on his cell phone in Indianapolis, Indiana from January 1, 2016 to March 29, 2017.  A federal arrest warrant was issued for Cruz in the United States District Court for the Southern District of Indiana, Indianapolis, Indiana, on March 31, 2017.</p>\r\n<p> </p>",
+      "race_raw": "White (Hispanic)",
+      "scars_and_marks": "Cruz has a mole on his right cheek.",
+      "person_classification": "Main",
+      "uid": "45f1dbb058834b4583d735d285bb8984",
+      "weight_min": 210,
+      "poster_classification": "crimes-against-children",
+      "languages": null,
+      "hair": "black",
+      "aliases": [
+        "Gustavo Adolfo Cruz-Hernandez",
+        "Gustavo Cruz-Aguilar"
+      ],
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/cac/gustavo-cruz/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/cac/gustavo-cruz/@@images/image",
+          "large": "https://www.fbi.gov/wanted/cac/gustavo-cruz/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Sexual  Exploitation of a Child",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": "210 pounds",
+      "path": "/wanted/cac/gustavo-cruz",
+      "locations": null,
+      "ncic": "W180780752",
+      "dates_of_birth_used": [
+        "October 27, 1975"
+      ],
+      "details": null,
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:17:42+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/cac/gustavo-cruz/download.pdf",
+          "name": "English"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/cac/gustavo-cruz/gustavo-cruz-spanish-final.pdf/@@download/file/gustavo-cruz.Spanish.final.pdf",
+          "name": "EN ESPAOL"
+        }
+      ],
+      "weight_max": 210,
+      "url": "https://www.fbi.gov/wanted/cac/gustavo-cruz",
+      "coordinates": [],
+      "hair_raw": "Black",
+      "eyes_raw": "Brown",
+      "nationality": "Mexican",
+      "reward_text": null,
+      "eyes": "brown",
+      "place_of_birth": "Veracruz, Mexico",
+      "pathId": "https://api.fbi.gov/@wanted-person/45f1dbb058834b4583d735d285bb8984"
+    },
+    {
       "race": "black",
       "occupations": [
         "Auto Mechanic"
@@ -34710,89 +34807,6 @@
       "eyes": "brown",
       "place_of_birth": "Virginia",
       "pathId": "https://api.fbi.gov/@wanted-person/870b8e7fda934930881dedb2e43bb1b9"
-    },
-    {
-      "race": "hispanic",
-      "occupations": [
-        "Migrant worker"
-      ],
-      "possible_countries": null,
-      "subjects": [
-        "Crimes Against Children"
-      ],
-      "field_offices": [
-        "indianapolis"
-      ],
-      "suspects": null,
-      "title": "GUSTAVO CRUZ",
-      "publication": "2018-03-12T10:36:00",
-      "warning_message": null,
-      "height_min": 71,
-      "legat_names": null,
-      "height_max": 71,
-      "complexion": null,
-      "sex": "Male",
-      "build": null,
-      "remarks": "<p>Cruz is believed to possibly be residing in Mexico.</p>",
-      "caution": "<p>Gustavo Cruz is wanted for allegedly molesting an 11-year old child and recording the alleged molestation on his cell phone in Indianapolis, Indiana from January 1, 2016 to March 29, 2017.  A federal arrest warrant was issued for Cruz in the United States District Court for the Southern District of Indiana, Indianapolis, Indiana, on March 31, 2017.</p>\r\n<p> </p>",
-      "race_raw": "White (Hispanic)",
-      "scars_and_marks": "Cruz has a mole on his right cheek.",
-      "person_classification": "Main",
-      "uid": "45f1dbb058834b4583d735d285bb8984",
-      "weight_min": 210,
-      "poster_classification": "crimes-against-children",
-      "languages": null,
-      "hair": "black",
-      "aliases": [
-        "Gustavo Adolfo Cruz-Hernandez",
-        "Gustavo Cruz-Aguilar"
-      ],
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/cac/gustavo-cruz/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/cac/gustavo-cruz/@@images/image",
-          "large": "https://www.fbi.gov/wanted/cac/gustavo-cruz/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Sexual  Exploitation of a Child",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": "210 pounds",
-      "path": "/wanted/cac/gustavo-cruz",
-      "locations": null,
-      "ncic": "W180780752",
-      "dates_of_birth_used": [
-        "October 27, 1975"
-      ],
-      "details": null,
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:17:42+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/cac/gustavo-cruz/download.pdf",
-          "name": "English"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/cac/gustavo-cruz/gustavo-cruz-spanish-final.pdf/@@download/file/gustavo-cruz.Spanish.final.pdf",
-          "name": "EN ESPAOL"
-        }
-      ],
-      "weight_max": 210,
-      "url": "https://www.fbi.gov/wanted/cac/gustavo-cruz",
-      "coordinates": [],
-      "hair_raw": "Black",
-      "eyes_raw": "Brown",
-      "nationality": "Mexican",
-      "reward_text": null,
-      "eyes": "brown",
-      "place_of_birth": "Veracruz, Mexico",
-      "pathId": "https://api.fbi.gov/@wanted-person/45f1dbb058834b4583d735d285bb8984"
     },
     {
       "race": null,
@@ -36107,84 +36121,6 @@
         "Seeking Information"
       ],
       "field_offices": [
-        "atlanta"
-      ],
-      "suspects": null,
-      "title": "UNKNOWN BANK ROBBER",
-      "publication": "2024-07-09T15:38:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "d486c4ad4bff41fe85f1c2687bc0d96c",
-      "weight_min": null,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/unsubbr3.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/unsubbr3.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/unsubbr3.jpg/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Barwick, Georgia\r\nOctober 31, 2023",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/seeking-info/unknown-bank-robber",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>The FBI's Atlanta Field Office, Valdosta Resident Agency, is seeking the public's assistance in identifying an unknown bank robber.</p>\r\n<p> </p>\r\n<p>On October 31, 2023, at approximately 11:30 a.m., an unknown male suspect robbed the Barwick Banking Company in Barwick, Georgia (Brooks County). The unknown suspect arrived and departed the bank on a bicycle.</p>\r\n<p> </p>\r\n<p> </p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:17:29+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": "The FBI is offering a reward of up to $3,000 for information leading to the arrest and conviction of the individual(s) involved in the robbery.",
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/d486c4ad4bff41fe85f1c2687bc0d96c"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Seeking Information"
-      ],
-      "field_offices": [
         "philadelphia"
       ],
       "suspects": null,
@@ -36354,6 +36290,84 @@
       "pathId": "https://api.fbi.gov/@wanted-person/ef41358152ae490d879d1c58dedf724b"
     },
     {
+      "race": null,
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Seeking Information"
+      ],
+      "field_offices": [
+        "atlanta"
+      ],
+      "suspects": null,
+      "title": "UNKNOWN BANK ROBBER",
+      "publication": "2024-07-09T15:38:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": null,
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": null,
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "d486c4ad4bff41fe85f1c2687bc0d96c",
+      "weight_min": null,
+      "poster_classification": "information",
+      "languages": null,
+      "hair": null,
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/@@images/image",
+          "large": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/unsubbr3.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/unsubbr3.jpg",
+          "large": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/unsubbr3.jpg/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Barwick, Georgia\r\nOctober 31, 2023",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/seeking-info/unknown-bank-robber",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>The FBI's Atlanta Field Office, Valdosta Resident Agency, is seeking the public's assistance in identifying an unknown bank robber.</p>\r\n<p> </p>\r\n<p>On October 31, 2023, at approximately 11:30 a.m., an unknown male suspect robbed the Barwick Banking Company in Barwick, Georgia (Brooks County). The unknown suspect arrived and departed the bank on a bicycle.</p>\r\n<p> </p>\r\n<p> </p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:17:29+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/seeking-info/unknown-bank-robber",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": "The FBI is offering a reward of up to $3,000 for information leading to the arrest and conviction of the individual(s) involved in the robbery.",
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/d486c4ad4bff41fe85f1c2687bc0d96c"
+    },
+    {
       "race": "white",
       "occupations": null,
       "possible_countries": null,
@@ -36509,6 +36523,82 @@
       ],
       "field_offices": null,
       "suspects": null,
+      "title": "ZHANG SHILONG",
+      "publication": "2018-12-06T11:02:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": null,
+      "build": null,
+      "remarks": null,
+      "caution": "<p>On December 17, 2018, a grand jury in the United States District Court for the Southern District of New York indicted ZHANG SHILONG, aka “Baobeilong,” aka “Zhang Jianguo,” aka “Atreexp,\" and <a href=\"https://www.fbi.gov/wanted/cyber/zhu-hua\" data-urltype=\"/view\" data-linktype=\"external\" data-val=\"https://www.fbi.gov/wanted/cyber/zhu-hua\">ZHU HUA</a>, aka “Afwar,” aka “CVNX,” aka “Alayos,” aka “Godkiller,” two members of a hacking group operating in China known in the cybersecurity community as Advanced Persistent Threat 10 (the “<a href=\"https://www.fbi.gov/wanted/cyber/apt-10-group\" data-urltype=\"/view\" data-linktype=\"external\" data-val=\"https://www.fbi.gov/wanted/cyber/apt-10-group\">APT 10 Group</a>”), with conspiracy to commit computer intrusion, conspiracy to commit wire fraud, and aggravated identity theft.  The defendants worked for Huaying Haitai Science and Technology Development Company located in Tianjin, China, and they acted in association with the Chinese Ministry of State Security’s Tianjin State Security Bureau.</p>\r\n<p> </p>\r\n<p>As alleged in the Indictment, from at least 2006 through 2018, the defendants conducted extensive campaigns of global intrusions into computer systems aiming to steal, among other data, intellectual property and confidential business and technological information from more than at least 45 commercial and defense technology companies in at least a dozen states, managed service providers (“MSP”), which are companies that remotely manage the information technology infrastructure of businesses and governments around the world, and U.S. government agencies.  The victim companies targeted by ZHANG SHILONG and ZHU HUA were involved in a diverse array of commercial activity, industries, and technologies, including aviation, space and satellite technology, manufacturing technology, oil and gas exploration, production technology, communications technology, computer processor technology, and maritime technology.  In addition, for example, the APT 10 Group’s campaign compromised the data of an MSP and certain of its clients located in at least 12 countries including Brazil, Canada, Finland, France, Germany, India, Japan, Sweden, Switzerland, the United Arab Emirates, the United Kingdom, and the United States.  The APT 10 group also compromised computer systems containing information regarding the United States Department of the Navy and stole the personally identifiable information of more than 100,000 Navy personnel.</p>\r\n<p> </p>",
+      "race_raw": null,
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "f30dda7744994945b6fabe615bf7745a",
+      "weight_min": null,
+      "poster_classification": "default",
+      "languages": null,
+      "hair": null,
+      "aliases": [
+        "Zhang Shi Long",
+        "\"Baobeilong\"",
+        "\"Zhang Jianguo\"",
+        "“Atreexp\""
+      ],
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/cyber/zhang-shilong/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/cyber/zhang-shilong/@@images/image",
+          "large": "https://www.fbi.gov/wanted/cyber/zhang-shilong/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Conspiracy to Commit Computer Intrusions; Conspiracy to Commit Wire Fraud; Aggravated Identity Theft",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/cyber/zhang-shilong",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": null,
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:17:26+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/cyber/zhang-shilong/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/cyber/zhang-shilong",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": null,
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/f30dda7744994945b6fabe615bf7745a"
+    },
+    {
+      "race": null,
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Cyber's Most Wanted",
+        "China Threat"
+      ],
+      "field_offices": null,
+      "suspects": null,
       "title": "APT 10 GROUP",
       "publication": "2018-12-07T07:26:00",
       "warning_message": null,
@@ -36581,82 +36671,6 @@
       "eyes": null,
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/1970e6ef6b13414c89124abf472bc0b2"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Cyber's Most Wanted",
-        "China Threat"
-      ],
-      "field_offices": null,
-      "suspects": null,
-      "title": "ZHANG SHILONG",
-      "publication": "2018-12-06T11:02:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": "<p>On December 17, 2018, a grand jury in the United States District Court for the Southern District of New York indicted ZHANG SHILONG, aka “Baobeilong,” aka “Zhang Jianguo,” aka “Atreexp,\" and <a href=\"https://www.fbi.gov/wanted/cyber/zhu-hua\" data-urltype=\"/view\" data-linktype=\"external\" data-val=\"https://www.fbi.gov/wanted/cyber/zhu-hua\">ZHU HUA</a>, aka “Afwar,” aka “CVNX,” aka “Alayos,” aka “Godkiller,” two members of a hacking group operating in China known in the cybersecurity community as Advanced Persistent Threat 10 (the “<a href=\"https://www.fbi.gov/wanted/cyber/apt-10-group\" data-urltype=\"/view\" data-linktype=\"external\" data-val=\"https://www.fbi.gov/wanted/cyber/apt-10-group\">APT 10 Group</a>”), with conspiracy to commit computer intrusion, conspiracy to commit wire fraud, and aggravated identity theft.  The defendants worked for Huaying Haitai Science and Technology Development Company located in Tianjin, China, and they acted in association with the Chinese Ministry of State Security’s Tianjin State Security Bureau.</p>\r\n<p> </p>\r\n<p>As alleged in the Indictment, from at least 2006 through 2018, the defendants conducted extensive campaigns of global intrusions into computer systems aiming to steal, among other data, intellectual property and confidential business and technological information from more than at least 45 commercial and defense technology companies in at least a dozen states, managed service providers (“MSP”), which are companies that remotely manage the information technology infrastructure of businesses and governments around the world, and U.S. government agencies.  The victim companies targeted by ZHANG SHILONG and ZHU HUA were involved in a diverse array of commercial activity, industries, and technologies, including aviation, space and satellite technology, manufacturing technology, oil and gas exploration, production technology, communications technology, computer processor technology, and maritime technology.  In addition, for example, the APT 10 Group’s campaign compromised the data of an MSP and certain of its clients located in at least 12 countries including Brazil, Canada, Finland, France, Germany, India, Japan, Sweden, Switzerland, the United Arab Emirates, the United Kingdom, and the United States.  The APT 10 group also compromised computer systems containing information regarding the United States Department of the Navy and stole the personally identifiable information of more than 100,000 Navy personnel.</p>\r\n<p> </p>",
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "f30dda7744994945b6fabe615bf7745a",
-      "weight_min": null,
-      "poster_classification": "default",
-      "languages": null,
-      "hair": null,
-      "aliases": [
-        "Zhang Shi Long",
-        "\"Baobeilong\"",
-        "\"Zhang Jianguo\"",
-        "“Atreexp\""
-      ],
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/cyber/zhang-shilong/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/cyber/zhang-shilong/@@images/image",
-          "large": "https://www.fbi.gov/wanted/cyber/zhang-shilong/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Conspiracy to Commit Computer Intrusions; Conspiracy to Commit Wire Fraud; Aggravated Identity Theft",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/cyber/zhang-shilong",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": null,
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:17:26+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/cyber/zhang-shilong/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/cyber/zhang-shilong",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": null,
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/f30dda7744994945b6fabe615bf7745a"
     },
     {
       "race": "white",
@@ -37651,76 +37665,6 @@
       "pathId": "https://api.fbi.gov/@wanted-person/fd3ab5c138124a9489026a8b4e8c0383"
     },
     {
-      "race": "white",
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "ViCAP Missing Persons"
-      ],
-      "field_offices": null,
-      "suspects": null,
-      "title": "JOSHUA G. HOSMER - SACRAMENTO, CALIFORNIA",
-      "publication": "2021-10-05T11:41:00",
-      "warning_message": null,
-      "height_min": 70,
-      "legat_names": null,
-      "height_max": 70,
-      "complexion": null,
-      "sex": "Male",
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": "White",
-      "scars_and_marks": "Hosmer has a metal rod with three screws in his left ankle, a coral implant in his skull from a vehicle accident, mild scoliosis, and a prior broken nose.  He also has multiple tattoos on his body.",
-      "person_classification": "Main",
-      "uid": "20f06030009c48bf828fc1f275f5c233",
-      "weight_min": 300,
-      "poster_classification": "default",
-      "languages": null,
-      "hair": "brown",
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california/@@images/image",
-          "large": "https://www.fbi.gov/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "May 31, 2016\r\nSacramento, California",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": "300 to 350 pounds",
-      "path": "/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>Joshua G. Hosmer was last seen in the early morning hours of May 31, 2016, at his sister’s residence in Sacramento, California. He left the residence with two unknown males, in an unknown vehicle. According to his mother, Hosmer called her a few weeks later and claimed he had been abandoned in Tennessee and needed money. Hosmer’s mother wired him money and that was the last communication any family members have had with him. Hosmer lived a transient lifestyle and was not working at the time of his disappearance. He was an avid fan of the Grateful Dead and would travel all over the country to attend their concerts.</p>\r\n<p> </p>",
-      "age_min": 41,
-      "age_range": "41 (at time of disappearance)",
-      "possible_states": null,
-      "modified": "2026-03-15T00:17:12+00:00",
-      "age_max": 41,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california/hosmer.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": 350,
-      "url": "https://www.fbi.gov/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california",
-      "coordinates": [],
-      "hair_raw": "Brown, Collar Length",
-      "eyes_raw": "Brown",
-      "nationality": null,
-      "reward_text": null,
-      "eyes": "brown",
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/20f06030009c48bf828fc1f275f5c233"
-    },
-    {
       "race": null,
       "occupations": null,
       "possible_countries": null,
@@ -37809,6 +37753,76 @@
       "eyes": null,
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/b84b51fecec1472fb28d9600972997aa"
+    },
+    {
+      "race": "white",
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "ViCAP Missing Persons"
+      ],
+      "field_offices": null,
+      "suspects": null,
+      "title": "JOSHUA G. HOSMER - SACRAMENTO, CALIFORNIA",
+      "publication": "2021-10-05T11:41:00",
+      "warning_message": null,
+      "height_min": 70,
+      "legat_names": null,
+      "height_max": 70,
+      "complexion": null,
+      "sex": "Male",
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": "White",
+      "scars_and_marks": "Hosmer has a metal rod with three screws in his left ankle, a coral implant in his skull from a vehicle accident, mild scoliosis, and a prior broken nose.  He also has multiple tattoos on his body.",
+      "person_classification": "Main",
+      "uid": "20f06030009c48bf828fc1f275f5c233",
+      "weight_min": 300,
+      "poster_classification": "default",
+      "languages": null,
+      "hair": "brown",
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california/@@images/image",
+          "large": "https://www.fbi.gov/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "May 31, 2016\r\nSacramento, California",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": "300 to 350 pounds",
+      "path": "/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>Joshua G. Hosmer was last seen in the early morning hours of May 31, 2016, at his sister’s residence in Sacramento, California. He left the residence with two unknown males, in an unknown vehicle. According to his mother, Hosmer called her a few weeks later and claimed he had been abandoned in Tennessee and needed money. Hosmer’s mother wired him money and that was the last communication any family members have had with him. Hosmer lived a transient lifestyle and was not working at the time of his disappearance. He was an avid fan of the Grateful Dead and would travel all over the country to attend their concerts.</p>\r\n<p> </p>",
+      "age_min": 41,
+      "age_range": "41 (at time of disappearance)",
+      "possible_states": null,
+      "modified": "2026-03-15T00:17:12+00:00",
+      "age_max": 41,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california/hosmer.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": 350,
+      "url": "https://www.fbi.gov/wanted/vicap/missing-persons/joshua-g-hosmer---sacramento-california",
+      "coordinates": [],
+      "hair_raw": "Brown, Collar Length",
+      "eyes_raw": "Brown",
+      "nationality": null,
+      "reward_text": null,
+      "eyes": "brown",
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/20f06030009c48bf828fc1f275f5c233"
     },
     {
       "race": "hispanic",
@@ -38188,6 +38202,97 @@
       "pathId": "https://api.fbi.gov/@wanted-person/366a7873e2a747fdad80b905abe3fd88"
     },
     {
+      "race": "hispanic",
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Ten Most Wanted Fugitives"
+      ],
+      "field_offices": [
+        "houston"
+      ],
+      "suspects": null,
+      "title": "WILVER VILLEGAS-PALOMINO",
+      "publication": "2020-08-18T08:56:00",
+      "warning_message": "SHOULD BE CONSIDERED ARMED AND DANGEROUS",
+      "height_min": 67,
+      "legat_names": null,
+      "height_max": 69,
+      "complexion": null,
+      "sex": "Male",
+      "build": null,
+      "remarks": null,
+      "caution": "<p>Wilver Villegas-Palomino is a ranking member of the National Liberation Army (ELN) and is wanted for drug-trafficking activities for the ELN Northeastern War Front in the Catatumbo region of Colombia and in Venezuela. A federal arrest warrant was issued for Villegas-Palomino in the United States District Court, Southern District of Texas, Houston Division, on February 13, 2020, after he was charged with narco-terrorism, international cocaine distribution conspiracy, and international cocaine distribution.</p>\r\n<p> </p>",
+      "race_raw": "White (Hispanic)",
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "7dfc149563914609928516b895ad5d4e",
+      "weight_min": 190,
+      "poster_classification": "ten",
+      "languages": [
+        "Spanish"
+      ],
+      "hair": "black",
+      "aliases": [
+        "Carlos El Puerco",
+        "El Puerco",
+        "Wilver Villegas",
+        "Wilver Palomino"
+      ],
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/@@images/image",
+          "large": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/palomino2.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/palomino2.jpg",
+          "large": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/palomino2.jpg/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Narco-Terrorism; International Cocaine Distribution Conspiracy; International Cocaine Distribution",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": "Approximately 190 pounds",
+      "path": "/wanted/topten/wilver-villegas-palomino",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": [
+        "October 21, 1981"
+      ],
+      "details": null,
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:17:05+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/download.pdf",
+          "name": "English"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/palominotoptenspanishweb.pdf/@@download/file/palominotoptenSpanishweb.pdf",
+          "name": "EN ESPAOL"
+        }
+      ],
+      "weight_max": 190,
+      "url": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino",
+      "coordinates": [],
+      "hair_raw": "Black",
+      "eyes_raw": "Brown",
+      "nationality": "Colombian",
+      "reward_text": "The United States Department of State's Narcotics Rewards Program is offering a reward of up to $5 million for information leading to the arrest and/or conviction of Wilver Villegas-Palomino.",
+      "eyes": "brown",
+      "place_of_birth": "Curumani, Colombia",
+      "pathId": "https://api.fbi.gov/@wanted-person/7dfc149563914609928516b895ad5d4e"
+    },
+    {
       "race": "black",
       "occupations": null,
       "possible_countries": null,
@@ -38278,97 +38383,6 @@
       "eyes": "brown",
       "place_of_birth": "New Jersey",
       "pathId": "https://api.fbi.gov/@wanted-person/39ee4223ec05483488efa2d05d812cc2"
-    },
-    {
-      "race": "hispanic",
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Ten Most Wanted Fugitives"
-      ],
-      "field_offices": [
-        "houston"
-      ],
-      "suspects": null,
-      "title": "WILVER VILLEGAS-PALOMINO",
-      "publication": "2020-08-18T08:56:00",
-      "warning_message": "SHOULD BE CONSIDERED ARMED AND DANGEROUS",
-      "height_min": 67,
-      "legat_names": null,
-      "height_max": 69,
-      "complexion": null,
-      "sex": "Male",
-      "build": null,
-      "remarks": null,
-      "caution": "<p>Wilver Villegas-Palomino is a ranking member of the National Liberation Army (ELN) and is wanted for drug-trafficking activities for the ELN Northeastern War Front in the Catatumbo region of Colombia and in Venezuela. A federal arrest warrant was issued for Villegas-Palomino in the United States District Court, Southern District of Texas, Houston Division, on February 13, 2020, after he was charged with narco-terrorism, international cocaine distribution conspiracy, and international cocaine distribution.</p>\r\n<p> </p>",
-      "race_raw": "White (Hispanic)",
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "7dfc149563914609928516b895ad5d4e",
-      "weight_min": 190,
-      "poster_classification": "ten",
-      "languages": [
-        "Spanish"
-      ],
-      "hair": "black",
-      "aliases": [
-        "Carlos El Puerco",
-        "El Puerco",
-        "Wilver Villegas",
-        "Wilver Palomino"
-      ],
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/@@images/image",
-          "large": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/palomino2.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/palomino2.jpg",
-          "large": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/palomino2.jpg/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Narco-Terrorism; International Cocaine Distribution Conspiracy; International Cocaine Distribution",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": "Approximately 190 pounds",
-      "path": "/wanted/topten/wilver-villegas-palomino",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": [
-        "October 21, 1981"
-      ],
-      "details": null,
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:17:05+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/download.pdf",
-          "name": "English"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino/palominotoptenspanishweb.pdf/@@download/file/palominotoptenSpanishweb.pdf",
-          "name": "EN ESPAOL"
-        }
-      ],
-      "weight_max": 190,
-      "url": "https://www.fbi.gov/wanted/topten/wilver-villegas-palomino",
-      "coordinates": [],
-      "hair_raw": "Black",
-      "eyes_raw": "Brown",
-      "nationality": "Colombian",
-      "reward_text": "The United States Department of State's Narcotics Rewards Program is offering a reward of up to $5 million for information leading to the arrest and/or conviction of Wilver Villegas-Palomino.",
-      "eyes": "brown",
-      "place_of_birth": "Curumani, Colombia",
-      "pathId": "https://api.fbi.gov/@wanted-person/7dfc149563914609928516b895ad5d4e"
     },
     {
       "race": null,
@@ -39338,93 +39352,6 @@
     },
     {
       "race": "hispanic",
-      "occupations": [
-        "Painter",
-        "Construction Worker"
-      ],
-      "possible_countries": null,
-      "subjects": [
-        "Violent Crime - Murders"
-      ],
-      "field_offices": [
-        "philadelphia"
-      ],
-      "suspects": null,
-      "title": "MIGUEL ANGEL AGUILAR OJEDA",
-      "publication": "2025-04-03T11:36:00",
-      "warning_message": "SHOULD BE CONSIDERED ARMED AND DANGEROUS",
-      "height_min": 64,
-      "legat_names": null,
-      "height_max": 64,
-      "complexion": null,
-      "sex": "Male",
-      "build": null,
-      "remarks": "<p>Ojeda has ties to Camden, New Jersey; Philadelphia, Pennsylvania; and Mexico.</p>",
-      "caution": "<p>Miguel Angel Aguilar Ojeda is wanted for allegedly killing his wife on October 27, 2024, in Philadelphia, Pennsylvania.  On October 30, 2024, the Commonwealth of Pennsylvania, County of Philadelphia, issued an arrest warrant for Ojeda after he was charged with Murder, Possessing Instruments of Crime, Abuse of Corpse, and Tampering with Evidence.  On November 21, 2024, a federal arrest warrant was issued for Ojeda in the United States District Court, Eastern District of Pennsylvania, Philadelphia, Pennsylvania, after he was charged with Unlawful Flight to Avoid Prosecution. </p>\r\n<p> </p>",
-      "race_raw": "White (Hispanic)",
-      "scars_and_marks": "Ojeda has tattoos on both of his wrists, including the name \"Miguelito\" in black script with a yellow crown on his right wrist.",
-      "person_classification": "Main",
-      "uid": "9f9cc060851c445a99afee99bdada94b",
-      "weight_min": 240,
-      "poster_classification": "default",
-      "languages": [
-        "Spanish",
-        "English"
-      ],
-      "hair": "black",
-      "aliases": [
-        "Miguel Aguilar",
-        "\"Cara Gorda\""
-      ],
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda/@@images/image",
-          "large": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Unlawful Flight to Avoid Prosecution - Murder, Possessing Instruments of Crime, Abuse of Corpse, Tampering with Evidence",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": "240 pounds",
-      "path": "/wanted/murders/miguel-angel-aguilar-ojeda",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": [
-        "August 5, 1990"
-      ],
-      "details": null,
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:16:55+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda/download.pdf",
-          "name": "English"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda/ojedaspanish2.pdf/@@download/file/OjedaSpanish2.pdf",
-          "name": "EN ESPAOL"
-        }
-      ],
-      "weight_max": 240,
-      "url": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda",
-      "coordinates": [],
-      "hair_raw": "Black",
-      "eyes_raw": "Brown",
-      "nationality": "Mexican",
-      "reward_text": "The FBI is offering a reward of up to $25,000 for information leading to the location and arrest of Miguel Angel Aguilar Ojeda.",
-      "eyes": "brown",
-      "place_of_birth": "Mexico",
-      "pathId": "https://api.fbi.gov/@wanted-person/9f9cc060851c445a99afee99bdada94b"
-    },
-    {
-      "race": "hispanic",
       "occupations": null,
       "possible_countries": null,
       "subjects": [
@@ -39521,6 +39448,93 @@
       "eyes": "brown",
       "place_of_birth": "Tepatitlan de Morelos, Jalisco, Mexico",
       "pathId": "https://api.fbi.gov/@wanted-person/5187b47ed74c4cd69afeef4fe8e01ccf"
+    },
+    {
+      "race": "hispanic",
+      "occupations": [
+        "Painter",
+        "Construction Worker"
+      ],
+      "possible_countries": null,
+      "subjects": [
+        "Violent Crime - Murders"
+      ],
+      "field_offices": [
+        "philadelphia"
+      ],
+      "suspects": null,
+      "title": "MIGUEL ANGEL AGUILAR OJEDA",
+      "publication": "2025-04-03T11:36:00",
+      "warning_message": "SHOULD BE CONSIDERED ARMED AND DANGEROUS",
+      "height_min": 64,
+      "legat_names": null,
+      "height_max": 64,
+      "complexion": null,
+      "sex": "Male",
+      "build": null,
+      "remarks": "<p>Ojeda has ties to Camden, New Jersey; Philadelphia, Pennsylvania; and Mexico.</p>",
+      "caution": "<p>Miguel Angel Aguilar Ojeda is wanted for allegedly killing his wife on October 27, 2024, in Philadelphia, Pennsylvania.  On October 30, 2024, the Commonwealth of Pennsylvania, County of Philadelphia, issued an arrest warrant for Ojeda after he was charged with Murder, Possessing Instruments of Crime, Abuse of Corpse, and Tampering with Evidence.  On November 21, 2024, a federal arrest warrant was issued for Ojeda in the United States District Court, Eastern District of Pennsylvania, Philadelphia, Pennsylvania, after he was charged with Unlawful Flight to Avoid Prosecution. </p>\r\n<p> </p>",
+      "race_raw": "White (Hispanic)",
+      "scars_and_marks": "Ojeda has tattoos on both of his wrists, including the name \"Miguelito\" in black script with a yellow crown on his right wrist.",
+      "person_classification": "Main",
+      "uid": "9f9cc060851c445a99afee99bdada94b",
+      "weight_min": 240,
+      "poster_classification": "default",
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "hair": "black",
+      "aliases": [
+        "Miguel Aguilar",
+        "\"Cara Gorda\""
+      ],
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda/@@images/image",
+          "large": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Unlawful Flight to Avoid Prosecution - Murder, Possessing Instruments of Crime, Abuse of Corpse, Tampering with Evidence",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": "240 pounds",
+      "path": "/wanted/murders/miguel-angel-aguilar-ojeda",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": [
+        "August 5, 1990"
+      ],
+      "details": null,
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:16:55+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda/download.pdf",
+          "name": "English"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda/ojedaspanish2.pdf/@@download/file/OjedaSpanish2.pdf",
+          "name": "EN ESPAOL"
+        }
+      ],
+      "weight_max": 240,
+      "url": "https://www.fbi.gov/wanted/murders/miguel-angel-aguilar-ojeda",
+      "coordinates": [],
+      "hair_raw": "Black",
+      "eyes_raw": "Brown",
+      "nationality": "Mexican",
+      "reward_text": "The FBI is offering a reward of up to $25,000 for information leading to the location and arrest of Miguel Angel Aguilar Ojeda.",
+      "eyes": "brown",
+      "place_of_birth": "Mexico",
+      "pathId": "https://api.fbi.gov/@wanted-person/9f9cc060851c445a99afee99bdada94b"
     },
     {
       "race": "hispanic",
@@ -39669,86 +39683,6 @@
       "pathId": "https://api.fbi.gov/@wanted-person/fb7fd266e7154ed6991c86fa0f9b0ee9"
     },
     {
-      "race": "white",
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Seeking Information"
-      ],
-      "field_offices": [
-        "detroit"
-      ],
-      "suspects": null,
-      "title": "KELLY BOYCE-HURLBERT",
-      "publication": "2018-06-20T11:19:00",
-      "warning_message": null,
-      "height_min": 62,
-      "legat_names": null,
-      "height_max": 62,
-      "complexion": null,
-      "sex": "Female",
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": "White",
-      "scars_and_marks": null,
-      "person_classification": "Victim",
-      "uid": "39d379c6c3f2440ca32410e27240c171",
-      "weight_min": 132,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": "brown",
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/kelly-boyce-hurlbert-pic-3.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/kelly-boyce-hurlbert-pic-3.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/kelly-boyce-hurlbert-pic-3.jpg/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Murder Victim\r\nTraverse City, Michigan\r\nJuly 5, 2013",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": "132 pounds",
-      "path": "/wanted/seeking-info/kelly-boyce-hurlbert",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": [
-        "January 30, 1984"
-      ],
-      "details": "<p>On July 5, 2013, shortly before 2:00 a.m., Kelly Boyce-Hurlbert was riding her bicycle on the 600 block of Washington Street, Traverse City, Michigan, when she was struck and killed by an unknown vehicle.  </p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:16:52+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": 132,
-      "url": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert",
-      "coordinates": [],
-      "hair_raw": "Brown",
-      "eyes_raw": "Blue",
-      "nationality": null,
-      "reward_text": "The FBI is offering a reward of up to $25,000 for information leading to the arrest and conviction of the person responsible for Boyce-Hurlbert's death.",
-      "eyes": "blue",
-      "place_of_birth": "Michigan",
-      "pathId": "https://api.fbi.gov/@wanted-person/39d379c6c3f2440ca32410e27240c171"
-    },
-    {
       "race": "asian",
       "occupations": [
         "Engineer"
@@ -39833,6 +39767,86 @@
       "eyes": null,
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/8fec8d2b90ef48789a8bc223effa6e1f"
+    },
+    {
+      "race": "white",
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Seeking Information"
+      ],
+      "field_offices": [
+        "detroit"
+      ],
+      "suspects": null,
+      "title": "KELLY BOYCE-HURLBERT",
+      "publication": "2018-06-20T11:19:00",
+      "warning_message": null,
+      "height_min": 62,
+      "legat_names": null,
+      "height_max": 62,
+      "complexion": null,
+      "sex": "Female",
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": "White",
+      "scars_and_marks": null,
+      "person_classification": "Victim",
+      "uid": "39d379c6c3f2440ca32410e27240c171",
+      "weight_min": 132,
+      "poster_classification": "information",
+      "languages": null,
+      "hair": "brown",
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/@@images/image",
+          "large": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/kelly-boyce-hurlbert-pic-3.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/kelly-boyce-hurlbert-pic-3.jpg",
+          "large": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/kelly-boyce-hurlbert-pic-3.jpg/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Murder Victim\r\nTraverse City, Michigan\r\nJuly 5, 2013",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": "132 pounds",
+      "path": "/wanted/seeking-info/kelly-boyce-hurlbert",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": [
+        "January 30, 1984"
+      ],
+      "details": "<p>On July 5, 2013, shortly before 2:00 a.m., Kelly Boyce-Hurlbert was riding her bicycle on the 600 block of Washington Street, Traverse City, Michigan, when she was struck and killed by an unknown vehicle.  </p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:16:52+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": 132,
+      "url": "https://www.fbi.gov/wanted/seeking-info/kelly-boyce-hurlbert",
+      "coordinates": [],
+      "hair_raw": "Brown",
+      "eyes_raw": "Blue",
+      "nationality": null,
+      "reward_text": "The FBI is offering a reward of up to $25,000 for information leading to the arrest and conviction of the person responsible for Boyce-Hurlbert's death.",
+      "eyes": "blue",
+      "place_of_birth": "Michigan",
+      "pathId": "https://api.fbi.gov/@wanted-person/39d379c6c3f2440ca32410e27240c171"
     },
     {
       "race": "white",
@@ -40860,90 +40874,6 @@
     },
     {
       "race": "white",
-      "occupations": [
-        "Paula Ann Wade was working for Sam's Club at the time of her disappearance."
-      ],
-      "possible_countries": null,
-      "subjects": [
-        "Kidnappings and Missing Persons"
-      ],
-      "field_offices": [
-        "atlanta"
-      ],
-      "suspects": null,
-      "title": "PAULA ANN WADE",
-      "publication": "2023-08-16T12:33:00",
-      "warning_message": null,
-      "height_min": 67,
-      "legat_names": null,
-      "height_max": 67,
-      "complexion": null,
-      "sex": "Female",
-      "build": null,
-      "remarks": "<p>Paula Ann Wade may be wearing corrective lenses or glasses. She also uses an inhaler for asthma. </p>",
-      "caution": null,
-      "race_raw": "White",
-      "scars_and_marks": "Paula Ann Wade has a birthmark on the upper part of one of her legs. Her top canine teeth protrude in front of her other top teeth.",
-      "person_classification": "Main",
-      "uid": "357791ddd4a04f6392beee551cf36d74",
-      "weight_min": 150,
-      "poster_classification": "missing",
-      "languages": null,
-      "hair": "brown",
-      "aliases": [
-        "Paula Ann McGrath"
-      ],
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/@@images/image",
-          "large": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/@@images/image/large"
-        },
-        {
-          "caption": "Photograph age-progressed to 45 years old",
-          "thumb": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/paulawadeageprogressed.png/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/paulawadeageprogressed.png",
-          "large": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/paulawadeageprogressed.png/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "October 14, 2002\r\nValdosta, Georgia",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": "150 pounds",
-      "path": "/wanted/kidnap/paula-ann-wade",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": [
-        "October 30, 1976"
-      ],
-      "details": "<p>The FBI's Atlanta Field Office and the Valdosta Police Department in Georgia are asking for the public's assistance in locating Paula Ann Wade and her son <a href=\"https://www.fbi.gov/wanted/kidnap/brandon-lee-wade\" data-urltype=\"/view\" data-linktype=\"external\" data-val=\"https://www.fbi.gov/wanted/kidnap/brandon-lee-wade\">Brandon Lee Wade</a>. Paula and Brandon were reported missing on October 14, 2002, after Paula failed to report to work at Sam's Club in Valdosta, Georgia. </p>\r\n<p> </p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:16:39+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": 150,
-      "url": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade",
-      "coordinates": [],
-      "hair_raw": "Brown",
-      "eyes_raw": "Brown",
-      "nationality": null,
-      "reward_text": null,
-      "eyes": "brown",
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/357791ddd4a04f6392beee551cf36d74"
-    },
-    {
-      "race": "white",
       "occupations": null,
       "possible_countries": null,
       "subjects": [
@@ -41033,6 +40963,90 @@
       "eyes": "blue",
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/5b9f9e6ffd3a44e1815a404b254f2a43"
+    },
+    {
+      "race": "white",
+      "occupations": [
+        "Paula Ann Wade was working for Sam's Club at the time of her disappearance."
+      ],
+      "possible_countries": null,
+      "subjects": [
+        "Kidnappings and Missing Persons"
+      ],
+      "field_offices": [
+        "atlanta"
+      ],
+      "suspects": null,
+      "title": "PAULA ANN WADE",
+      "publication": "2023-08-16T12:33:00",
+      "warning_message": null,
+      "height_min": 67,
+      "legat_names": null,
+      "height_max": 67,
+      "complexion": null,
+      "sex": "Female",
+      "build": null,
+      "remarks": "<p>Paula Ann Wade may be wearing corrective lenses or glasses. She also uses an inhaler for asthma. </p>",
+      "caution": null,
+      "race_raw": "White",
+      "scars_and_marks": "Paula Ann Wade has a birthmark on the upper part of one of her legs. Her top canine teeth protrude in front of her other top teeth.",
+      "person_classification": "Main",
+      "uid": "357791ddd4a04f6392beee551cf36d74",
+      "weight_min": 150,
+      "poster_classification": "missing",
+      "languages": null,
+      "hair": "brown",
+      "aliases": [
+        "Paula Ann McGrath"
+      ],
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/@@images/image",
+          "large": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/@@images/image/large"
+        },
+        {
+          "caption": "Photograph age-progressed to 45 years old",
+          "thumb": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/paulawadeageprogressed.png/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/paulawadeageprogressed.png",
+          "large": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/paulawadeageprogressed.png/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "October 14, 2002\r\nValdosta, Georgia",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": "150 pounds",
+      "path": "/wanted/kidnap/paula-ann-wade",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": [
+        "October 30, 1976"
+      ],
+      "details": "<p>The FBI's Atlanta Field Office and the Valdosta Police Department in Georgia are asking for the public's assistance in locating Paula Ann Wade and her son <a href=\"https://www.fbi.gov/wanted/kidnap/brandon-lee-wade\" data-urltype=\"/view\" data-linktype=\"external\" data-val=\"https://www.fbi.gov/wanted/kidnap/brandon-lee-wade\">Brandon Lee Wade</a>. Paula and Brandon were reported missing on October 14, 2002, after Paula failed to report to work at Sam's Club in Valdosta, Georgia. </p>\r\n<p> </p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:16:39+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": 150,
+      "url": "https://www.fbi.gov/wanted/kidnap/paula-ann-wade",
+      "coordinates": [],
+      "hair_raw": "Brown",
+      "eyes_raw": "Brown",
+      "nationality": null,
+      "reward_text": null,
+      "eyes": "brown",
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/357791ddd4a04f6392beee551cf36d74"
     },
     {
       "race": null,
@@ -70192,78 +70206,6 @@
         "Seeking Information"
       ],
       "field_offices": [
-        "portland"
-      ],
-      "suspects": null,
-      "title": "ADAU DUOP",
-      "publication": "2023-04-11T06:41:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "bf56f0ed337b4a9abdd3a5b7d4699c1e",
-      "weight_min": null,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/adau-duop/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/adau-duop/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/adau-duop/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Homicide Victim\r\nPortland, Oregon\r\nFebruary 20, 2022",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/seeking-info/adau-duop",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>The Federal Bureau of Investigation’s Portland Field Office is asking for the public’s help in identifying the individual(s) responsible for the shooting death of 25-year-old Adau Duop. On Sunday, February 20, 2022, at approximately 10:35 p.m., a shooting occurred in the area of SE 128th Avenue and SE Foster Road in Portland, Oregon. When police arrived, they identified a family of four, to include two children, all of which were injured by gunfire. The mother, Adau Duop, died at the scene as a result of a gunshot wound.</p>\r\n<p> </p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:09:19+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/adau-duop/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/seeking-info/adau-duop",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": "The FBI is offering a reward of up to $25,000 for information leading to the arrest and conviction of the  individual(s) responsible for the murder of Adau Duop.",
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/bf56f0ed337b4a9abdd3a5b7d4699c1e"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Seeking Information"
-      ],
-      "field_offices": [
         "minneapolis"
       ],
       "suspects": null,
@@ -70345,6 +70287,78 @@
       "eyes": null,
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/dc6055d01d554d97a8ea6b2f403bbb15"
+    },
+    {
+      "race": null,
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Seeking Information"
+      ],
+      "field_offices": [
+        "portland"
+      ],
+      "suspects": null,
+      "title": "ADAU DUOP",
+      "publication": "2023-04-11T06:41:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": null,
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": null,
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "bf56f0ed337b4a9abdd3a5b7d4699c1e",
+      "weight_min": null,
+      "poster_classification": "information",
+      "languages": null,
+      "hair": null,
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/adau-duop/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/adau-duop/@@images/image",
+          "large": "https://www.fbi.gov/wanted/seeking-info/adau-duop/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Homicide Victim\r\nPortland, Oregon\r\nFebruary 20, 2022",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/seeking-info/adau-duop",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>The Federal Bureau of Investigation’s Portland Field Office is asking for the public’s help in identifying the individual(s) responsible for the shooting death of 25-year-old Adau Duop. On Sunday, February 20, 2022, at approximately 10:35 p.m., a shooting occurred in the area of SE 128th Avenue and SE Foster Road in Portland, Oregon. When police arrived, they identified a family of four, to include two children, all of which were injured by gunfire. The mother, Adau Duop, died at the scene as a result of a gunshot wound.</p>\r\n<p> </p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:09:19+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/adau-duop/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/seeking-info/adau-duop",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": "The FBI is offering a reward of up to $25,000 for information leading to the arrest and conviction of the  individual(s) responsible for the murder of Adau Duop.",
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/bf56f0ed337b4a9abdd3a5b7d4699c1e"
     },
     {
       "race": null,
@@ -71307,99 +71321,6 @@
     },
     {
       "race": "asian",
-      "occupations": [
-        "Owner and Senior Executive of a Foreign Tobacco Company"
-      ],
-      "possible_countries": null,
-      "subjects": [
-        "Counterintelligence"
-      ],
-      "field_offices": [
-        "phoenix"
-      ],
-      "suspects": null,
-      "title": "QIN GUOMING",
-      "publication": "2023-03-14T10:44:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": "Male",
-      "build": null,
-      "remarks": "<p>Qin Guoming has ties to or may visit China, the United Arab Emirates, and Australia.</p>",
-      "caution": "<p>Qin Guoming is a Chinese national who allegedly served in a supervisory capacity of an illicit procurement network for tobacco and other goods on behalf of the Democratic People's Republic of Korea. It is alleged that Qin was a pivotal component in the creation and registration of numerous front companies to prolong this procurement scheme and ultimately evade U.S. sanctions.</p>\r\n<p> </p>\r\n<p>On March 21, 2023, a federal arrest warrant was issued for Qin Gouming in the United States District Court for the District of Columbia, Washington, D.C., after being charged with Conspiracy to Commit Bank Fraud, Conspiracy to Violate and Violations of International Emergency Economic Powers Act, North Korean Sanctions Regulations, Conspiracy to Launder Monetary Instruments, and Laundering Monetary Instruments.</p>",
-      "race_raw": "Asian",
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "1262695223794ebcbce6b545226ab0b2",
-      "weight_min": null,
-      "poster_classification": "default",
-      "languages": [
-        "Chinese",
-        "English"
-      ],
-      "hair": "black",
-      "aliases": null,
-      "images": [
-        {
-          "caption": "Photograph taken in July 2005",
-          "thumb": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/@@images/image",
-          "large": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/qin2.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/qin2.jpg",
-          "large": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/qin2.jpg/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Conspiracy to Commit Bank Fraud; Conspiracy to Violate and Violations of International Emergency Economic Powers Act; North Korean Sanctions Regulations; Conspiracy to Launder Monetary Instruments; Laundering Monetary Instruments",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/counterintelligence/qin-guoming",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": [
-        "February 26, 1963"
-      ],
-      "details": null,
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:09:02+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/download.pdf",
-          "name": "English"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/chinese_qin.pdf/@@download/file/Chinese_QIN.pdf",
-          "name": " Chinese (Simplified)"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/qinguoming_korean_final.pdf/@@download/file/qinguoming_korean_final.pdf",
-          "name": ""
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming",
-      "coordinates": [],
-      "hair_raw": "Black",
-      "eyes_raw": "Brown",
-      "nationality": "Chinese",
-      "reward_text": "The United States Department of State’s Transnational Organized Crime Rewards Program is offering a reward of up to $500,000 for information leading to the arrest and conviction of Qin Guoming.",
-      "eyes": "brown",
-      "place_of_birth": "Liaoning, China",
-      "pathId": "https://api.fbi.gov/@wanted-person/1262695223794ebcbce6b545226ab0b2"
-    },
-    {
-      "race": "asian",
       "occupations": null,
       "possible_countries": null,
       "subjects": [
@@ -71522,6 +71443,99 @@
       "eyes": "brown",
       "place_of_birth": "Quang Binh Province, Vietnam",
       "pathId": "https://api.fbi.gov/@wanted-person/f5366fcb9ba64d7880a4c6f8f680effb"
+    },
+    {
+      "race": "asian",
+      "occupations": [
+        "Owner and Senior Executive of a Foreign Tobacco Company"
+      ],
+      "possible_countries": null,
+      "subjects": [
+        "Counterintelligence"
+      ],
+      "field_offices": [
+        "phoenix"
+      ],
+      "suspects": null,
+      "title": "QIN GUOMING",
+      "publication": "2023-03-14T10:44:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": "Male",
+      "build": null,
+      "remarks": "<p>Qin Guoming has ties to or may visit China, the United Arab Emirates, and Australia.</p>",
+      "caution": "<p>Qin Guoming is a Chinese national who allegedly served in a supervisory capacity of an illicit procurement network for tobacco and other goods on behalf of the Democratic People's Republic of Korea. It is alleged that Qin was a pivotal component in the creation and registration of numerous front companies to prolong this procurement scheme and ultimately evade U.S. sanctions.</p>\r\n<p> </p>\r\n<p>On March 21, 2023, a federal arrest warrant was issued for Qin Gouming in the United States District Court for the District of Columbia, Washington, D.C., after being charged with Conspiracy to Commit Bank Fraud, Conspiracy to Violate and Violations of International Emergency Economic Powers Act, North Korean Sanctions Regulations, Conspiracy to Launder Monetary Instruments, and Laundering Monetary Instruments.</p>",
+      "race_raw": "Asian",
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "1262695223794ebcbce6b545226ab0b2",
+      "weight_min": null,
+      "poster_classification": "default",
+      "languages": [
+        "Chinese",
+        "English"
+      ],
+      "hair": "black",
+      "aliases": null,
+      "images": [
+        {
+          "caption": "Photograph taken in July 2005",
+          "thumb": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/@@images/image",
+          "large": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/qin2.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/qin2.jpg",
+          "large": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/qin2.jpg/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Conspiracy to Commit Bank Fraud; Conspiracy to Violate and Violations of International Emergency Economic Powers Act; North Korean Sanctions Regulations; Conspiracy to Launder Monetary Instruments; Laundering Monetary Instruments",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/counterintelligence/qin-guoming",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": [
+        "February 26, 1963"
+      ],
+      "details": null,
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:09:02+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/download.pdf",
+          "name": "English"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/chinese_qin.pdf/@@download/file/Chinese_QIN.pdf",
+          "name": " Chinese (Simplified)"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming/qinguoming_korean_final.pdf/@@download/file/qinguoming_korean_final.pdf",
+          "name": ""
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/counterintelligence/qin-guoming",
+      "coordinates": [],
+      "hair_raw": "Black",
+      "eyes_raw": "Brown",
+      "nationality": "Chinese",
+      "reward_text": "The United States Department of State’s Transnational Organized Crime Rewards Program is offering a reward of up to $500,000 for information leading to the arrest and conviction of Qin Guoming.",
+      "eyes": "brown",
+      "place_of_birth": "Liaoning, China",
+      "pathId": "https://api.fbi.gov/@wanted-person/1262695223794ebcbce6b545226ab0b2"
     },
     {
       "race": "white",
@@ -71796,78 +71810,6 @@
       "occupations": null,
       "possible_countries": null,
       "subjects": [
-        "Seeking Information"
-      ],
-      "field_offices": [
-        "portland"
-      ],
-      "suspects": null,
-      "title": "GEAVAUNTAE SHERMAN",
-      "publication": "2023-04-27T07:53:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "866ad95c8f544b51be2a64d21e5797b2",
-      "weight_min": null,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/geavauntae-sherman/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/geavauntae-sherman/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/geavauntae-sherman/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Homicide Victim\r\nPortland, Oregon\r\nJune 20, 2022",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/seeking-info/geavauntae-sherman",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>The Federal Bureau of Investigation’s Portland Field Office is asking for the public’s help in identifying the individual(s) responsible for the shooting death of 22-year-old Geavauntae Sherman. On June 20, 2022, Sherman was shot and killed at Raymond City Park in Portland, Oregon, while attending his sister’s birthday party.</p>\r\n<p> </p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:08:55+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/geavauntae-sherman/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/seeking-info/geavauntae-sherman",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": "The FBI is offering a reward of up to $15,000 for information leading to the arrest and conviction of the individual(s) responsible for the murder of Geavauntae Sherman.",
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/866ad95c8f544b51be2a64d21e5797b2"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
         "Cyber's Most Wanted"
       ],
       "field_offices": [
@@ -71945,6 +71887,78 @@
       "eyes": "brown",
       "place_of_birth": "Iran",
       "pathId": "https://api.fbi.gov/@wanted-person/c8ce560240db44c6a8645110031c28c9"
+    },
+    {
+      "race": null,
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Seeking Information"
+      ],
+      "field_offices": [
+        "portland"
+      ],
+      "suspects": null,
+      "title": "GEAVAUNTAE SHERMAN",
+      "publication": "2023-04-27T07:53:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": null,
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": null,
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "866ad95c8f544b51be2a64d21e5797b2",
+      "weight_min": null,
+      "poster_classification": "information",
+      "languages": null,
+      "hair": null,
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/geavauntae-sherman/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/geavauntae-sherman/@@images/image",
+          "large": "https://www.fbi.gov/wanted/seeking-info/geavauntae-sherman/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Homicide Victim\r\nPortland, Oregon\r\nJune 20, 2022",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/seeking-info/geavauntae-sherman",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>The Federal Bureau of Investigation’s Portland Field Office is asking for the public’s help in identifying the individual(s) responsible for the shooting death of 22-year-old Geavauntae Sherman. On June 20, 2022, Sherman was shot and killed at Raymond City Park in Portland, Oregon, while attending his sister’s birthday party.</p>\r\n<p> </p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:08:55+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/geavauntae-sherman/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/seeking-info/geavauntae-sherman",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": "The FBI is offering a reward of up to $15,000 for information leading to the arrest and conviction of the individual(s) responsible for the murder of Geavauntae Sherman.",
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/866ad95c8f544b51be2a64d21e5797b2"
     },
     {
       "race": null,
@@ -72113,76 +72127,6 @@
       "occupations": null,
       "possible_countries": null,
       "subjects": [
-        "ViCAP Missing Persons"
-      ],
-      "field_offices": null,
-      "suspects": null,
-      "title": "MARCUS RUTLEDGE - NASHVILLE, TENNESSEE",
-      "publication": "2022-03-22T13:17:00",
-      "warning_message": null,
-      "height_min": 72,
-      "legat_names": null,
-      "height_max": 72,
-      "complexion": null,
-      "sex": "Male",
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": "Black",
-      "scars_and_marks": "Rutledge has a scar on his right finger knuckle.",
-      "person_classification": "Main",
-      "uid": "66dc08bf423e4a2b91562dcd83ed21cf",
-      "weight_min": 190,
-      "poster_classification": "default",
-      "languages": null,
-      "hair": "black",
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee/@@images/image",
-          "large": "https://www.fbi.gov/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "June 8, 1998\r\nNashville, Tennessee",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": "190 pounds",
-      "path": "/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>Marcus Rutledge was last seen on June 8, 1998, at his home in Nashville, Tennessee.  At the time of his disappearance, his 1995 red 4-door Plymouth Neon, Michigan license plate PEX755, was also missing; however, it was later recovered from the parking lot of the Riverwood apartments approximately 21 miles west of Rutledge’s home.  Rutledge has not been seen or heard from since.</p>\r\n<p> </p>",
-      "age_min": 23,
-      "age_range": "23 years old (at time of disappearance)",
-      "possible_states": null,
-      "modified": "2026-03-15T00:08:52+00:00",
-      "age_max": 23,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee/rutledge2.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": 190,
-      "url": "https://www.fbi.gov/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee",
-      "coordinates": [],
-      "hair_raw": "Black",
-      "eyes_raw": "Brown",
-      "nationality": null,
-      "reward_text": null,
-      "eyes": "brown",
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/66dc08bf423e4a2b91562dcd83ed21cf"
-    },
-    {
-      "race": "black",
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
         "Additional Violent Crimes"
       ],
       "field_offices": [
@@ -72263,6 +72207,76 @@
       "eyes": "brown",
       "place_of_birth": "Haiti",
       "pathId": "https://api.fbi.gov/@wanted-person/9c4293ddbdb54b0a9505be2a3c34ae81"
+    },
+    {
+      "race": "black",
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "ViCAP Missing Persons"
+      ],
+      "field_offices": null,
+      "suspects": null,
+      "title": "MARCUS RUTLEDGE - NASHVILLE, TENNESSEE",
+      "publication": "2022-03-22T13:17:00",
+      "warning_message": null,
+      "height_min": 72,
+      "legat_names": null,
+      "height_max": 72,
+      "complexion": null,
+      "sex": "Male",
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": "Black",
+      "scars_and_marks": "Rutledge has a scar on his right finger knuckle.",
+      "person_classification": "Main",
+      "uid": "66dc08bf423e4a2b91562dcd83ed21cf",
+      "weight_min": 190,
+      "poster_classification": "default",
+      "languages": null,
+      "hair": "black",
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee/@@images/image",
+          "large": "https://www.fbi.gov/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "June 8, 1998\r\nNashville, Tennessee",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": "190 pounds",
+      "path": "/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>Marcus Rutledge was last seen on June 8, 1998, at his home in Nashville, Tennessee.  At the time of his disappearance, his 1995 red 4-door Plymouth Neon, Michigan license plate PEX755, was also missing; however, it was later recovered from the parking lot of the Riverwood apartments approximately 21 miles west of Rutledge’s home.  Rutledge has not been seen or heard from since.</p>\r\n<p> </p>",
+      "age_min": 23,
+      "age_range": "23 years old (at time of disappearance)",
+      "possible_states": null,
+      "modified": "2026-03-15T00:08:52+00:00",
+      "age_max": 23,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee/rutledge2.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": 190,
+      "url": "https://www.fbi.gov/wanted/vicap/missing-persons/marcus-rutledge---nashville-tennessee",
+      "coordinates": [],
+      "hair_raw": "Black",
+      "eyes_raw": "Brown",
+      "nationality": null,
+      "reward_text": null,
+      "eyes": "brown",
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/66dc08bf423e4a2b91562dcd83ed21cf"
     },
     {
       "race": null,
@@ -72347,6 +72361,78 @@
       "pathId": "https://api.fbi.gov/@wanted-person/3ccb9ee8e3bf4215897c7eaf7664376c"
     },
     {
+      "race": null,
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Seeking Information"
+      ],
+      "field_offices": [
+        "atlanta"
+      ],
+      "suspects": null,
+      "title": "RUSSELL JOSEPH DERMOND AND SHIRLEY WILCOX DERMOND",
+      "publication": "2024-04-29T10:05:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": null,
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": null,
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "8a6f426d7d744433986f4a0652b31602",
+      "weight_min": null,
+      "poster_classification": "information",
+      "languages": null,
+      "hair": null,
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond/@@images/image",
+          "large": "https://www.fbi.gov/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "May 6, 2014\r\nEatonton, Georgia",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>The FBI's Atlanta Field Office and the Putnam County Sheriff’s Office in Georgia, are asking for the public’s assistance in locating the individual(s) responsible for the deaths of Russell Joseph Dermond and his wife, Shirley Wilcox Dermond. On May 6, 2014, Russell Dermond was found dead in his home in Eatonton, Georgia.  He had been decapitated.  At that time, Shirley Wilcox could not be located.  Ten days later, on May 16, 2014, Shirley’s body was found by fishermen in Lake Oconee in Georgia.</p>\r\n<p> </p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:08:50+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": "The FBI is offering a reward of up to $20,000 for information leading to the arrest and conviction of the individual(s) responsible for the deaths of Russell and Shirley Dermond.",
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/8a6f426d7d744433986f4a0652b31602"
+    },
+    {
       "race": "white",
       "occupations": [
         "Former officer in the Russian Federation's Main Intelligence Directorate of the General Staff (GRU)"
@@ -72429,78 +72515,6 @@
       "eyes": "brown",
       "place_of_birth": "Khaborovsk, Russia",
       "pathId": "https://api.fbi.gov/@wanted-person/7c93987cc2454ee88611a9a2c1d50114"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Seeking Information"
-      ],
-      "field_offices": [
-        "atlanta"
-      ],
-      "suspects": null,
-      "title": "RUSSELL JOSEPH DERMOND AND SHIRLEY WILCOX DERMOND",
-      "publication": "2024-04-29T10:05:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "8a6f426d7d744433986f4a0652b31602",
-      "weight_min": null,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "May 6, 2014\r\nEatonton, Georgia",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>The FBI's Atlanta Field Office and the Putnam County Sheriff’s Office in Georgia, are asking for the public’s assistance in locating the individual(s) responsible for the deaths of Russell Joseph Dermond and his wife, Shirley Wilcox Dermond. On May 6, 2014, Russell Dermond was found dead in his home in Eatonton, Georgia.  He had been decapitated.  At that time, Shirley Wilcox could not be located.  Ten days later, on May 16, 2014, Shirley’s body was found by fishermen in Lake Oconee in Georgia.</p>\r\n<p> </p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:08:50+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/seeking-info/russell-joseph-dermond-and-shirley-wilcox-dermond",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": "The FBI is offering a reward of up to $20,000 for information leading to the arrest and conviction of the individual(s) responsible for the deaths of Russell and Shirley Dermond.",
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/8a6f426d7d744433986f4a0652b31602"
     },
     {
       "race": null,
@@ -72663,89 +72677,6 @@
       "pathId": "https://api.fbi.gov/@wanted-person/e358e380e683492084587163072103c1"
     },
     {
-      "race": "black",
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "White-Collar Crime"
-      ],
-      "field_offices": [
-        "tampa"
-      ],
-      "suspects": null,
-      "title": "BRANDON JAMES THOMAS",
-      "publication": "2025-12-11T09:15:00",
-      "warning_message": null,
-      "height_min": 69,
-      "legat_names": null,
-      "height_max": 69,
-      "complexion": null,
-      "sex": "Male",
-      "build": null,
-      "remarks": "<p>Thomas has ties to West Palm Beach, Davenport, and Broward County in Florida.</p>",
-      "caution": "<p>Brandon James Thomas is wanted for his alleged involvement in the fraudulent application for, and receipt of, Payment Protection Program (PPP) loans and Economic Injury Disaster Loans (EIDL) which are administered by the Small Business Administration (SBA).  In total, Thomas and others allegedly applied for and received 17 PPP and 9 EIDL loans resulting in a loss of over $2 million to the SBA.  On November 7, 2025, a federal arrest warrant was issued for Thomas in the United States District Court, Middle District of Florida, Tampa, Florida, after he was charged with Conspiracy to Commit Wire Fraud and Wire Fraud.</p>",
-      "race_raw": "Black",
-      "scars_and_marks": "Thomas has multiple tattoos on his body including a tattoo sleeve on his left arm, a spider web on his right elbow, and other tattoos on his abdomen and chest.",
-      "person_classification": "Main",
-      "uid": "c7d476f27ce04d82aad8878c259463a3",
-      "weight_min": 145,
-      "poster_classification": "default",
-      "languages": null,
-      "hair": "brown",
-      "aliases": [
-        "Brandon Thomas",
-        "Brandon J. Thomas"
-      ],
-      "images": [
-        {
-          "caption": "Photograph taken in 2020",
-          "thumb": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/@@images/image",
-          "large": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/thomasb1.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/thomasb1.jpg",
-          "large": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/thomasb1.jpg/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Conspiracy to Commit Wire Fraud; Wire Fraud",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": "145 pounds",
-      "path": "/wanted/wcc/brandon-james-thomas",
-      "locations": null,
-      "ncic": "W233616935",
-      "dates_of_birth_used": [
-        "May 16, 1986"
-      ],
-      "details": null,
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:08:45+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": 145,
-      "url": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas",
-      "coordinates": [],
-      "hair_raw": "Dark Brown",
-      "eyes_raw": "Brown",
-      "nationality": "American",
-      "reward_text": null,
-      "eyes": "brown",
-      "place_of_birth": "Florida",
-      "pathId": "https://api.fbi.gov/@wanted-person/c7d476f27ce04d82aad8878c259463a3"
-    },
-    {
       "race": "white",
       "occupations": [
         "Restaurant Server"
@@ -72838,6 +72769,89 @@
       "eyes": "blue",
       "place_of_birth": "Birmingham, Alabama",
       "pathId": "https://api.fbi.gov/@wanted-person/a537b52c90ed446c87d35702a882cf7f"
+    },
+    {
+      "race": "black",
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "White-Collar Crime"
+      ],
+      "field_offices": [
+        "tampa"
+      ],
+      "suspects": null,
+      "title": "BRANDON JAMES THOMAS",
+      "publication": "2025-12-11T09:15:00",
+      "warning_message": null,
+      "height_min": 69,
+      "legat_names": null,
+      "height_max": 69,
+      "complexion": null,
+      "sex": "Male",
+      "build": null,
+      "remarks": "<p>Thomas has ties to West Palm Beach, Davenport, and Broward County in Florida.</p>",
+      "caution": "<p>Brandon James Thomas is wanted for his alleged involvement in the fraudulent application for, and receipt of, Payment Protection Program (PPP) loans and Economic Injury Disaster Loans (EIDL) which are administered by the Small Business Administration (SBA).  In total, Thomas and others allegedly applied for and received 17 PPP and 9 EIDL loans resulting in a loss of over $2 million to the SBA.  On November 7, 2025, a federal arrest warrant was issued for Thomas in the United States District Court, Middle District of Florida, Tampa, Florida, after he was charged with Conspiracy to Commit Wire Fraud and Wire Fraud.</p>",
+      "race_raw": "Black",
+      "scars_and_marks": "Thomas has multiple tattoos on his body including a tattoo sleeve on his left arm, a spider web on his right elbow, and other tattoos on his abdomen and chest.",
+      "person_classification": "Main",
+      "uid": "c7d476f27ce04d82aad8878c259463a3",
+      "weight_min": 145,
+      "poster_classification": "default",
+      "languages": null,
+      "hair": "brown",
+      "aliases": [
+        "Brandon Thomas",
+        "Brandon J. Thomas"
+      ],
+      "images": [
+        {
+          "caption": "Photograph taken in 2020",
+          "thumb": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/@@images/image",
+          "large": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/thomasb1.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/thomasb1.jpg",
+          "large": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/thomasb1.jpg/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Conspiracy to Commit Wire Fraud; Wire Fraud",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": "145 pounds",
+      "path": "/wanted/wcc/brandon-james-thomas",
+      "locations": null,
+      "ncic": "W233616935",
+      "dates_of_birth_used": [
+        "May 16, 1986"
+      ],
+      "details": null,
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:08:45+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": 145,
+      "url": "https://www.fbi.gov/wanted/wcc/brandon-james-thomas",
+      "coordinates": [],
+      "hair_raw": "Dark Brown",
+      "eyes_raw": "Brown",
+      "nationality": "American",
+      "reward_text": null,
+      "eyes": "brown",
+      "place_of_birth": "Florida",
+      "pathId": "https://api.fbi.gov/@wanted-person/c7d476f27ce04d82aad8878c259463a3"
     },
     {
       "race": "white",
@@ -77711,106 +77725,6 @@
         "losangeles"
       ],
       "suspects": null,
-      "title": "EL MONTE CHURCH BOMBING",
-      "publication": "2021-03-01T10:33:00",
-      "warning_message": null,
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "86f4a5b42f9e42818b4e6599b2bc307c",
-      "weight_min": null,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/male_subject_glareremoved_edgeehanced-1.png/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/male_subject_glareremoved_edgeehanced-1.png",
-          "large": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/male_subject_glareremoved_edgeehanced-1.png/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-2462.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-2462.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-2462.jpg/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-62.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-62.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-62.jpg/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/photo-1.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/photo-1.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/photo-1.jpg/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Unknown Suspects\r\nEl Monte, California\r\nJanuary 23, 2021",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/seeking-info/el-monte-church-bombing",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>The FBI is asking for the public's assistance in identifying the individuals responsible for the bombing of the First Works Baptist Church in El Monte, California, on January 23, 2021.</p>\r\n<p> </p>\r\n<p>At approximately 1:00 a.m., the El Monte Police Department received its first 9-1-1 call regarding an explosion at the First Works Baptist Church, located at 2600 Tyler Avenue in El Monte. The police department responded and discovered a post-blast scene at the church.</p>\r\n<p> </p>\r\n<p>It is reported that a male and female suspect were observed smashing a church window, then lighting an object and throwing it inside the church shortly before the explosion. The suspects then fled on foot to a vehicle, which they entered before fleeing the scene.</p>\r\n<p> </p>\r\n<p>The male suspect was described as Hispanic, between 5’8” and 6’1”, and weighing approximately 170 to 180 pounds. The female suspect was described as Hispanic, between 5’3” and 5’5”, and weighing approximately 125 to 135 pounds.</p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:07:46+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/download.pdf",
-          "name": "English"
-        },
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/el-monte-church-bombing-spanish-final2024.pdf/@@download/file/el-monte-church-bombing.Spanish.final2024.pdf",
-          "name": "EN ESPAOL"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": null,
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/86f4a5b42f9e42818b4e6599b2bc307c"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
-        "Seeking Information"
-      ],
-      "field_offices": [
-        "losangeles"
-      ],
-      "suspects": null,
       "title": "CIVIL DISORDER 1",
       "publication": "2025-10-28T07:33:00",
       "warning_message": null,
@@ -77925,6 +77839,106 @@
       "eyes": null,
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/b15f7d94e47a4b318f797952902f3f80"
+    },
+    {
+      "race": null,
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Seeking Information"
+      ],
+      "field_offices": [
+        "losangeles"
+      ],
+      "suspects": null,
+      "title": "EL MONTE CHURCH BOMBING",
+      "publication": "2021-03-01T10:33:00",
+      "warning_message": null,
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": null,
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": null,
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "86f4a5b42f9e42818b4e6599b2bc307c",
+      "weight_min": null,
+      "poster_classification": "information",
+      "languages": null,
+      "hair": null,
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/@@images/image",
+          "large": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/male_subject_glareremoved_edgeehanced-1.png/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/male_subject_glareremoved_edgeehanced-1.png",
+          "large": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/male_subject_glareremoved_edgeehanced-1.png/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-2462.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-2462.jpg",
+          "large": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-2462.jpg/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-62.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-62.jpg",
+          "large": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/front-door-1201-to-1226-mp4-times-frame-62.jpg/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/photo-1.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/photo-1.jpg",
+          "large": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/photo-1.jpg/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Unknown Suspects\r\nEl Monte, California\r\nJanuary 23, 2021",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/seeking-info/el-monte-church-bombing",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>The FBI is asking for the public's assistance in identifying the individuals responsible for the bombing of the First Works Baptist Church in El Monte, California, on January 23, 2021.</p>\r\n<p> </p>\r\n<p>At approximately 1:00 a.m., the El Monte Police Department received its first 9-1-1 call regarding an explosion at the First Works Baptist Church, located at 2600 Tyler Avenue in El Monte. The police department responded and discovered a post-blast scene at the church.</p>\r\n<p> </p>\r\n<p>It is reported that a male and female suspect were observed smashing a church window, then lighting an object and throwing it inside the church shortly before the explosion. The suspects then fled on foot to a vehicle, which they entered before fleeing the scene.</p>\r\n<p> </p>\r\n<p>The male suspect was described as Hispanic, between 5’8” and 6’1”, and weighing approximately 170 to 180 pounds. The female suspect was described as Hispanic, between 5’3” and 5’5”, and weighing approximately 125 to 135 pounds.</p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:07:46+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/download.pdf",
+          "name": "English"
+        },
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing/el-monte-church-bombing-spanish-final2024.pdf/@@download/file/el-monte-church-bombing.Spanish.final2024.pdf",
+          "name": "EN ESPAOL"
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/seeking-info/el-monte-church-bombing",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": null,
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/86f4a5b42f9e42818b4e6599b2bc307c"
     },
     {
       "race": "native",
@@ -80935,84 +80949,6 @@
       "occupations": null,
       "possible_countries": null,
       "subjects": [
-        "Seeking Information"
-      ],
-      "field_offices": [
-        "lasvegas"
-      ],
-      "suspects": null,
-      "title": "CASINO ROBBERY",
-      "publication": "2025-12-01T10:39:00",
-      "warning_message": "SHOULD BE CONSIDERED ARMED AND DANGEROUS",
-      "height_min": null,
-      "legat_names": null,
-      "height_max": null,
-      "complexion": null,
-      "sex": null,
-      "build": null,
-      "remarks": null,
-      "caution": null,
-      "race_raw": null,
-      "scars_and_marks": null,
-      "person_classification": "Main",
-      "uid": "3531e4b774be49eeb3c05c9de8d07e41",
-      "weight_min": null,
-      "poster_classification": "information",
-      "languages": null,
-      "hair": null,
-      "aliases": null,
-      "images": [
-        {
-          "caption": null,
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/@@images/image",
-          "large": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/@@images/image/large"
-        },
-        {
-          "caption": "",
-          "thumb": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/rampart2.jpg/@@images/image/thumb",
-          "original": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/rampart2.jpg",
-          "large": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/rampart2.jpg/@@images/image/large"
-        }
-      ],
-      "reward_min": 0,
-      "status": "na",
-      "description": "Unknown Suspect\r\nLas Vegas, Nevada\r\nNovember 13, 2025",
-      "additional_information": null,
-      "reward_max": 0,
-      "weight": null,
-      "path": "/wanted/seeking-info/casino-robbery",
-      "locations": null,
-      "ncic": null,
-      "dates_of_birth_used": null,
-      "details": "<p>The FBI's Las Vegas Field Office is seeking information regarding the robbery of the Rampart Casino in Las Vegas, Nevada, on the evening of November 13, 2025.  At approximately 10:30 p.m., an unknown armed individual entered the casino on foot through the parking garage and walked to the casino floor.  He went to the cashier's cage and was confronted by security guards.  The suspect pointed a black, AR-style rifle at the guards, threatened to kill them, and demanded money.  The suspect was given U.S. currency and left in the same manner in which he entered.</p>\r\n<p> </p>\r\n<p>The suspect is described as a male, possible White or Hispanic, approximately 5'6\" with a thin build.  He was wearing a black riot-style helmet, blue goggles, a black balaclava mask, and a dark-colored trench coat with high fluorescent yellow sides and the words \"SECURITY Here to assist you\" written in yellow fluorescent letters on the back.  The front of the jacket had the numbers #1759 written on the left chest area.  The suspect was also wearing black pants, black tennis shoes or boots, black gloves, and may have worn a TAC-style vest underneath the trench coat.</p>",
-      "age_min": null,
-      "age_range": null,
-      "possible_states": null,
-      "modified": "2026-03-15T00:07:12+00:00",
-      "age_max": null,
-      "files": [
-        {
-          "url": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/download.pdf",
-          "name": "English"
-        }
-      ],
-      "weight_max": null,
-      "url": "https://www.fbi.gov/wanted/seeking-info/casino-robbery",
-      "coordinates": [],
-      "hair_raw": null,
-      "eyes_raw": null,
-      "nationality": null,
-      "reward_text": "The FBI is offering a reward of up to $5,000 for information leading to the arrest and conviction of the unknown suspect responsible for the casino robbery.",
-      "eyes": null,
-      "place_of_birth": null,
-      "pathId": "https://api.fbi.gov/@wanted-person/3531e4b774be49eeb3c05c9de8d07e41"
-    },
-    {
-      "race": null,
-      "occupations": null,
-      "possible_countries": null,
-      "subjects": [
         "Kidnappings and Missing Persons"
       ],
       "field_offices": [
@@ -81101,6 +81037,84 @@
       "eyes": "brown",
       "place_of_birth": null,
       "pathId": "https://api.fbi.gov/@wanted-person/1d893904fe0e490ca83366e632ef3f86"
+    },
+    {
+      "race": null,
+      "occupations": null,
+      "possible_countries": null,
+      "subjects": [
+        "Seeking Information"
+      ],
+      "field_offices": [
+        "lasvegas"
+      ],
+      "suspects": null,
+      "title": "CASINO ROBBERY",
+      "publication": "2025-12-01T10:39:00",
+      "warning_message": "SHOULD BE CONSIDERED ARMED AND DANGEROUS",
+      "height_min": null,
+      "legat_names": null,
+      "height_max": null,
+      "complexion": null,
+      "sex": null,
+      "build": null,
+      "remarks": null,
+      "caution": null,
+      "race_raw": null,
+      "scars_and_marks": null,
+      "person_classification": "Main",
+      "uid": "3531e4b774be49eeb3c05c9de8d07e41",
+      "weight_min": null,
+      "poster_classification": "information",
+      "languages": null,
+      "hair": null,
+      "aliases": null,
+      "images": [
+        {
+          "caption": null,
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/@@images/image",
+          "large": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/@@images/image/large"
+        },
+        {
+          "caption": "",
+          "thumb": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/rampart2.jpg/@@images/image/thumb",
+          "original": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/rampart2.jpg",
+          "large": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/rampart2.jpg/@@images/image/large"
+        }
+      ],
+      "reward_min": 0,
+      "status": "na",
+      "description": "Unknown Suspect\r\nLas Vegas, Nevada\r\nNovember 13, 2025",
+      "additional_information": null,
+      "reward_max": 0,
+      "weight": null,
+      "path": "/wanted/seeking-info/casino-robbery",
+      "locations": null,
+      "ncic": null,
+      "dates_of_birth_used": null,
+      "details": "<p>The FBI's Las Vegas Field Office is seeking information regarding the robbery of the Rampart Casino in Las Vegas, Nevada, on the evening of November 13, 2025.  At approximately 10:30 p.m., an unknown armed individual entered the casino on foot through the parking garage and walked to the casino floor.  He went to the cashier's cage and was confronted by security guards.  The suspect pointed a black, AR-style rifle at the guards, threatened to kill them, and demanded money.  The suspect was given U.S. currency and left in the same manner in which he entered.</p>\r\n<p> </p>\r\n<p>The suspect is described as a male, possible White or Hispanic, approximately 5'6\" with a thin build.  He was wearing a black riot-style helmet, blue goggles, a black balaclava mask, and a dark-colored trench coat with high fluorescent yellow sides and the words \"SECURITY Here to assist you\" written in yellow fluorescent letters on the back.  The front of the jacket had the numbers #1759 written on the left chest area.  The suspect was also wearing black pants, black tennis shoes or boots, black gloves, and may have worn a TAC-style vest underneath the trench coat.</p>",
+      "age_min": null,
+      "age_range": null,
+      "possible_states": null,
+      "modified": "2026-03-15T00:07:12+00:00",
+      "age_max": null,
+      "files": [
+        {
+          "url": "https://www.fbi.gov/wanted/seeking-info/casino-robbery/download.pdf",
+          "name": "English"
+        }
+      ],
+      "weight_max": null,
+      "url": "https://www.fbi.gov/wanted/seeking-info/casino-robbery",
+      "coordinates": [],
+      "hair_raw": null,
+      "eyes_raw": null,
+      "nationality": null,
+      "reward_text": "The FBI is offering a reward of up to $5,000 for information leading to the arrest and conviction of the unknown suspect responsible for the casino robbery.",
+      "eyes": null,
+      "place_of_birth": null,
+      "pathId": "https://api.fbi.gov/@wanted-person/3531e4b774be49eeb3c05c9de8d07e41"
     },
     {
       "race": "white",

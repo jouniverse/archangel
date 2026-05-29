@@ -1,5 +1,5 @@
 {
-  "built": "2026-05-27T08:00:57.174Z",
+  "built": "2026-05-29T08:14:09.000Z",
   "rows": [
     {
       "iso2": "AF",
@@ -490,7 +490,7 @@
     {
       "iso2": "IL",
       "notice_type": "red",
-      "total": 26,
+      "total": 25,
       "error": null
     },
     {
@@ -502,7 +502,7 @@
     {
       "iso2": "JM",
       "notice_type": "red",
-      "total": 51,
+      "total": 50,
       "error": null
     },
     {
@@ -676,7 +676,7 @@
     {
       "iso2": "MD",
       "notice_type": "red",
-      "total": 21,
+      "total": 20,
       "error": null
     },
     {
@@ -850,7 +850,7 @@
     {
       "iso2": "RU",
       "notice_type": "red",
-      "total": 3014,
+      "total": 3017,
       "error": null
     },
     {
@@ -1240,13 +1240,13 @@
     {
       "iso2": "BY",
       "notice_type": "yellow",
-      "total": 176,
+      "total": 175,
       "error": null
     },
     {
       "iso2": "BE",
       "notice_type": "yellow",
-      "total": 23,
+      "total": 22,
       "error": null
     },
     {
@@ -1288,7 +1288,7 @@
     {
       "iso2": "BR",
       "notice_type": "yellow",
-      "total": 83,
+      "total": 84,
       "error": null
     },
     {
@@ -1336,7 +1336,7 @@
     {
       "iso2": "CA",
       "notice_type": "yellow",
-      "total": 88,
+      "total": 89,
       "error": null
     },
     {
@@ -1354,7 +1354,7 @@
     {
       "iso2": "CL",
       "notice_type": "yellow",
-      "total": 68,
+      "total": 69,
       "error": null
     },
     {
@@ -1366,7 +1366,7 @@
     {
       "iso2": "CO",
       "notice_type": "yellow",
-      "total": 1179,
+      "total": 1178,
       "error": null
     },
     {
@@ -1534,7 +1534,7 @@
     {
       "iso2": "GE",
       "notice_type": "yellow",
-      "total": 22,
+      "total": 21,
       "error": null
     },
     {
@@ -1564,7 +1564,7 @@
     {
       "iso2": "GT",
       "notice_type": "yellow",
-      "total": 617,
+      "total": 615,
       "error": null
     },
     {
@@ -1594,13 +1594,13 @@
     {
       "iso2": "HN",
       "notice_type": "yellow",
-      "total": 791,
+      "total": 790,
       "error": null
     },
     {
       "iso2": "HU",
       "notice_type": "yellow",
-      "total": 16,
+      "total": 15,
       "error": null
     },
     {
@@ -1774,7 +1774,7 @@
     {
       "iso2": "MY",
       "notice_type": "yellow",
-      "total": 17,
+      "total": 16,
       "error": null
     },
     {
@@ -1816,7 +1816,7 @@
     {
       "iso2": "MX",
       "notice_type": "yellow",
-      "total": 2494,
+      "total": 2514,
       "error": null
     },
     {
@@ -1888,7 +1888,7 @@
     {
       "iso2": "NL",
       "notice_type": "yellow",
-      "total": 166,
+      "total": 165,
       "error": null
     },
     {
@@ -2002,7 +2002,7 @@
     {
       "iso2": "RU",
       "notice_type": "yellow",
-      "total": 67,
+      "total": 65,
       "error": null
     },
     {
@@ -2122,7 +2122,7 @@
     {
       "iso2": "ES",
       "notice_type": "yellow",
-      "total": 77,
+      "total": 78,
       "error": null
     },
     {
@@ -2236,7 +2236,7 @@
     {
       "iso2": "UA",
       "notice_type": "yellow",
-      "total": 115,
+      "total": 116,
       "error": null
     },
     {
@@ -2254,7 +2254,7 @@
     {
       "iso2": "US",
       "notice_type": "yellow",
-      "total": 215,
+      "total": 221,
       "error": null
     },
     {
