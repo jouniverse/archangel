@@ -568,7 +568,7 @@ function renderShell() {
   <!-- Security Situation — collapsible, closed by default -->
   <div class="collapsible-section oracle-section">
     <button class="collapsible-header" id="collapse-security" aria-expanded="false" aria-controls="body-security">
-      <span class="oracle-section__title">▶ SECURITY SITUATION</span>
+      <span class="oracle-section__title">>> SECURITY SITUATION</span>
     </button>
     <div class="collapsible-body hidden" id="body-security">
       <div class="module" id="oracle-security">
@@ -587,7 +587,7 @@ function renderShell() {
   <!-- Most Wanted Intelligence (collapsible, closed by default) -->
   <div class="collapsible-section oracle-section">
     <button class="collapsible-header" id="collapse-fugitive" aria-expanded="false" aria-controls="body-fugitive">
-      <span class="oracle-section__title">▶ MOST WANTED INTELLIGENCE</span>
+      <span class="oracle-section__title">>> MOST WANTED INTELLIGENCE</span>
     </button>
     <div class="collapsible-body hidden" id="body-fugitive">
       <!-- FBI + Interpol + UN stat counters -->
@@ -671,7 +671,7 @@ function renderShell() {
   <!-- Intentional Homicide (collapsed) -->
   <div class="collapsible-section oracle-section">
     <button class="collapsible-header" id="collapse-homicide" aria-expanded="false" aria-controls="body-homicide">
-      <span class="oracle-section__title">▶ INTENTIONAL HOMICIDE — WORLD BANK</span>
+      <span class="oracle-section__title">>> INTENTIONAL HOMICIDE — WORLD BANK</span>
     </button>
     <div class="collapsible-body hidden" id="body-homicide">
       <div class="module" id="oracle-homicide">
@@ -690,7 +690,7 @@ function renderShell() {
   <!-- Drug Use (collapsed) -->
   <div class="collapsible-section oracle-section">
     <button class="collapsible-header" id="collapse-drugs" aria-expanded="false" aria-controls="body-drugs">
-      <span class="oracle-section__title">▶ DRUG USE AND CRIMES — UNODC</span>
+      <span class="oracle-section__title">>> DRUG USE AND CRIMES — UNODC</span>
     </button>
     <div class="collapsible-body hidden" id="body-drugs">
       <div class="module" id="oracle-drugs">
@@ -720,7 +720,7 @@ function renderShell() {
   <!-- Sexual & Violent Crimes (collapsed) -->
   <div class="collapsible-section oracle-section">
     <button class="collapsible-header" id="collapse-violent" aria-expanded="false" aria-controls="body-violent">
-      <span class="oracle-section__title">▶ SEXUAL &amp; VIOLENT CRIMES — UNODC</span>
+      <span class="oracle-section__title">>> SEXUAL &amp; VIOLENT CRIMES — UNODC</span>
     </button>
     <div class="collapsible-body hidden" id="body-violent">
       <div class="module" id="oracle-violent">
@@ -769,7 +769,7 @@ function renderShell() {
   <!-- Corruption & Other Crimes (collapsed) -->
   <div class="collapsible-section oracle-section">
     <button class="collapsible-header" id="collapse-corruption" aria-expanded="false" aria-controls="body-corruption">
-      <span class="oracle-section__title">▶ CORRUPTION &amp; OTHER CRIMES — UNODC</span>
+      <span class="oracle-section__title">>> CORRUPTION &amp; OTHER CRIMES — UNODC</span>
     </button>
     <div class="collapsible-body hidden" id="body-corruption">
       <div class="module" id="oracle-corruption">
@@ -817,7 +817,7 @@ function renderShell() {
   <!-- Access to Justice (collapsed) -->
   <div class="collapsible-section oracle-section">
     <button class="collapsible-header" id="collapse-justice" aria-expanded="false" aria-controls="body-justice">
-      <span class="oracle-section__title">▶ ACCESS TO JUSTICE — UNODC</span>
+      <span class="oracle-section__title">>> ACCESS TO JUSTICE — UNODC</span>
     </button>
     <div class="collapsible-body hidden" id="body-justice">
       <div class="module" id="oracle-justice">
@@ -868,7 +868,7 @@ function renderShell() {
   <!-- Trafficking (collapsed) -->
   <div class="collapsible-section oracle-section" style="margin-bottom:3rem">
     <button class="collapsible-header" id="collapse-trafficking" aria-expanded="false" aria-controls="body-trafficking">
-      <span class="oracle-section__title">▶ TRAFFICKING — UNODC</span>
+      <span class="oracle-section__title">>> TRAFFICKING — UNODC</span>
     </button>
     <div class="collapsible-body hidden" id="body-trafficking">
       <div class="module" id="oracle-trafficking">
@@ -5419,19 +5419,78 @@ export async function mount(container) {
     updateTrafSection(iso2, iso3, name);
   });
 
+  function toggleCollapsibleAnimated(body, expand) {
+    if (!body) return;
+
+    const prefersReducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+    if (prefersReducedMotion) {
+      body.classList.toggle('hidden', !expand);
+      return;
+    }
+
+    body.classList.add('is-animating');
+    body.style.overflow = 'hidden';
+    body.style.display = 'flex';
+
+    if (expand) {
+      body.classList.remove('hidden');
+      body.style.maxHeight = '0px';
+      body.style.opacity = '0';
+      body.style.transform = 'translateY(-4px)';
+      void body.offsetHeight;
+      body.style.transition = 'max-height 220ms ease, opacity 160ms ease, transform 180ms ease';
+      body.style.maxHeight = `${body.scrollHeight}px`;
+      body.style.opacity = '1';
+      body.style.transform = 'translateY(0)';
+
+      const onEnd = () => {
+        body.style.transition = '';
+        body.style.maxHeight = '';
+        body.style.opacity = '';
+        body.style.transform = '';
+        body.style.overflow = '';
+        body.style.display = '';
+        body.classList.remove('is-animating');
+      };
+      body.addEventListener('transitionend', onEnd, { once: true });
+      return;
+    }
+
+    body.style.maxHeight = `${body.scrollHeight}px`;
+    body.style.opacity = '1';
+    body.style.transform = 'translateY(0)';
+    void body.offsetHeight;
+    body.style.transition = 'max-height 220ms ease, opacity 140ms ease, transform 160ms ease';
+    body.style.maxHeight = '0px';
+    body.style.opacity = '0';
+    body.style.transform = 'translateY(-4px)';
+
+    const onEnd = () => {
+      body.classList.add('hidden');
+      body.style.transition = '';
+      body.style.maxHeight = '';
+      body.style.opacity = '';
+      body.style.transform = '';
+      body.style.overflow = '';
+      body.style.display = '';
+      body.classList.remove('is-animating');
+    };
+    body.addEventListener('transitionend', onEnd, { once: true });
+  }
+
   // ── Collapsible section toggle ──
   container.querySelectorAll('.collapsible-header').forEach(header => {
     header.addEventListener('click', () => {
       const expanded = header.getAttribute('aria-expanded') === 'true';
       const bodyId   = header.id.replace('collapse-', 'body-');
       const body     = container.querySelector(`#${bodyId}`);
-      if (body) body.classList.toggle('hidden');
+      if (body) toggleCollapsibleAnimated(body, !expanded);
       header.setAttribute('aria-expanded', expanded ? 'false' : 'true');
       const titleSpan = header.querySelector('.oracle-section__title');
       if (titleSpan) {
-        titleSpan.textContent = titleSpan.textContent.startsWith('▼')
-          ? titleSpan.textContent.replace('▼', '▶')
-          : titleSpan.textContent.replace('▶', '▼');
+        titleSpan.textContent = titleSpan.textContent.startsWith('<<')
+          ? titleSpan.textContent.replace('<<', '>>')
+          : titleSpan.textContent.replace('>>', '<<');
       }
       // Scramble the module title inside when opening
       if (!expanded && body) {

@@ -1792,6 +1792,19 @@ input:focus {
   gap: var(--space-4);
 }
 
+.collapsible-body.is-animating,
+#ctx-body-natintel.is-animating {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collapsible-body,
+  #ctx-body-natintel {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
 /* Oracle stat sub-label */
 .stat__sub {
   font-size: var(--text-xs);

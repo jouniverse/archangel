@@ -581,7 +581,7 @@ function renderCountrySection(iso2, crimeData, countryInfo, extraData = {}) {
 <div class="divider"></div>
 <div class="collapsible-section">
   <button class="collapsible-header" id="ctx-collapse-natintel" aria-expanded="true" aria-controls="ctx-body-natintel" style="width:100%;text-align:left">
-    <span class="oracle-section__title" style="font-size:14px;letter-spacing:.1em">▼ NATIONAL INTELLIGENCE</span>
+    <span class="oracle-section__title" style="font-size:14px;letter-spacing:.1em"><< NATIONAL INTELLIGENCE</span>
   </button>
   <div id="ctx-body-natintel">
     ${economicHtml}
@@ -1335,19 +1335,78 @@ export async function mount(container, params = {}) {
       });
     }
 
+    function toggleCollapsibleAnimated(body, expand) {
+      if (!body) return;
+
+      const prefersReducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+      if (prefersReducedMotion) {
+        body.classList.toggle('hidden', !expand);
+        return;
+      }
+
+      body.classList.add('is-animating');
+      body.style.overflow = 'hidden';
+      body.style.display = 'block';
+
+      if (expand) {
+        body.classList.remove('hidden');
+        body.style.maxHeight = '0px';
+        body.style.opacity = '0';
+        body.style.transform = 'translateY(-4px)';
+        void body.offsetHeight;
+        body.style.transition = 'max-height 220ms ease, opacity 160ms ease, transform 180ms ease';
+        body.style.maxHeight = `${body.scrollHeight}px`;
+        body.style.opacity = '1';
+        body.style.transform = 'translateY(0)';
+
+        const onEnd = () => {
+          body.style.transition = '';
+          body.style.maxHeight = '';
+          body.style.opacity = '';
+          body.style.transform = '';
+          body.style.overflow = '';
+          body.style.display = '';
+          body.classList.remove('is-animating');
+        };
+        body.addEventListener('transitionend', onEnd, { once: true });
+        return;
+      }
+
+      body.style.maxHeight = `${body.scrollHeight}px`;
+      body.style.opacity = '1';
+      body.style.transform = 'translateY(0)';
+      void body.offsetHeight;
+      body.style.transition = 'max-height 220ms ease, opacity 140ms ease, transform 160ms ease';
+      body.style.maxHeight = '0px';
+      body.style.opacity = '0';
+      body.style.transform = 'translateY(-4px)';
+
+      const onEnd = () => {
+        body.classList.add('hidden');
+        body.style.transition = '';
+        body.style.maxHeight = '';
+        body.style.opacity = '';
+        body.style.transform = '';
+        body.style.overflow = '';
+        body.style.display = '';
+        body.classList.remove('is-animating');
+      };
+      body.addEventListener('transitionend', onEnd, { once: true });
+    }
+
     // Collapsible sections
     container.querySelectorAll('.collapsible-header').forEach(header => {
       header.addEventListener('click', () => {
         const expanded = header.getAttribute('aria-expanded') === 'true';
         const bodyId   = header.getAttribute('aria-controls');
         const body     = container.querySelector(`#${bodyId}`);
-        if (body) body.classList.toggle('hidden');
+        if (body) toggleCollapsibleAnimated(body, !expanded);
         header.setAttribute('aria-expanded', expanded ? 'false' : 'true');
         const titleSpan = header.querySelector('.oracle-section__title');
         if (titleSpan) {
-          titleSpan.textContent = titleSpan.textContent.startsWith('▼')
-            ? titleSpan.textContent.replace('▼', '▶')
-            : titleSpan.textContent.replace('▶', '▼');
+          titleSpan.textContent = titleSpan.textContent.startsWith('<<')
+            ? titleSpan.textContent.replace('<<', '>>')
+            : titleSpan.textContent.replace('>>', '<<');
         }
       });
     });
